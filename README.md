@@ -122,7 +122,7 @@ Custom domain configured via `CNAME` file.
 ## Contact
 
 **Business Inquiries:**
-- 📧 Email: flowextractapi@outlook.com
+- 📧 Email: support@flowextractapi.com
 - 🐦 Twitter: [@FlowExtractAPI](https://x.com/FlowExtractAPI)
 - 💼 LinkedIn: [FlowExtract API](https://www.linkedin.com/in/flowextract-api/)
 
