@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-18T11:05:15.769Z",
+  "fetchedAt": "2026-11-27T11:46:46.471Z",
   "owner": "dz_omar",
   "actors": [
     {
@@ -11,11 +11,18 @@
       "storeUrl": "https://apify.com/dz_omar/ai-lead-extractor?fpr=smcx63",
       "icon": "/icons/ai-lead-extractor.webp",
       "apifyCategories": [
-        "AI",
-        "MCP_SERVERS",
-        "SEO_TOOLS"
+        "GENERATE_LEADS",
+        "LEAD_ENRICHMENT_AND_VALIDATION",
+        "AI_AND_ML",
+        "B2B_AND_COMPANY_DATA",
+        "GENERIC_SCRAPERS",
+        "COMPANY_DATA",
+        "CONTACT_DETAILS",
+        "PROFILES",
+        "AI_TOOLS",
+        "RUN"
       ],
-      "usersRank": 188,
+      "usersRank": 190,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -174,9 +181,17 @@
       "storeUrl": "https://apify.com/dz_omar/autotrader-uk-scraper?fpr=smcx63",
       "icon": "/icons/autotrader-uk-scraper.webp",
       "apifyCategories": [
-        "ECOMMERCE",
-        "LEAD_GENERATION",
-        "AUTOMATION"
+        "GENERATE_LEADS",
+        "TRACK_PRODUCTS_AND_PRICES",
+        "EXTRACT_VEHICLE_LISTINGS_AND_AUTOMOTIVE_DATA",
+        "AUTOMOTIVE",
+        "COMPANY_DATA",
+        "CONTACT_DETAILS",
+        "PLACES",
+        "PRODUCTS",
+        "PROFILES",
+        "SEARCH_RESULTS",
+        "RUN"
       ],
       "usersRank": 2,
       "pricing": {
@@ -264,11 +279,16 @@
       "storeUrl": "https://apify.com/dz_omar/bing-copilot-ai-mode-scraper?fpr=smcx63",
       "icon": "/icons/bing-copilot-ai-mode-scraper.webp",
       "apifyCategories": [
-        "SEO_TOOLS",
-        "AI",
-        "DEVELOPER_TOOLS"
+        "ANALYZE_SEO_AND_MARKETING",
+        "BRAND_MONITORING",
+        "AI_AND_ML",
+        "SEARCH_ENGINES_AND_SEO",
+        "BING",
+        "SEARCH_RESULTS",
+        "SEO_ANALYTICS",
+        "RUN"
       ],
-      "usersRank": 2,
+      "usersRank": 3,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -398,11 +418,16 @@
       "storeUrl": "https://apify.com/dz_omar/bing-flights-scraper?fpr=smcx63",
       "icon": "/icons/bing-flights-scraper.webp",
       "apifyCategories": [
-        "TRAVEL",
-        "AUTOMATION",
-        "DEVELOPER_TOOLS"
+        "TRACK_PRODUCTS_AND_PRICES",
+        "EXTRACT_TRAVEL_AND_HOSPITALITY_PRICING",
+        "SEARCH_ENGINES_AND_SEO",
+        "TRAVEL_AND_HOSPITALITY",
+        "BING",
+        "PRODUCTS",
+        "SEARCH_RESULTS",
+        "RUN"
       ],
-      "usersRank": 3,
+      "usersRank": 1,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -931,11 +956,17 @@
       "storeUrl": "https://apify.com/dz_omar/bing-images-scraper?fpr=smcx63",
       "icon": "/icons/bing-images-scraper.webp",
       "apifyCategories": [
-        "SEO_TOOLS",
-        "AI",
-        "DEVELOPER_TOOLS"
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "BUILD_AI_TRAINING_DATA",
+        "DOWNLOAD_AND_ARCHIVE_MEDIA",
+        "SEARCH_ENGINES_AND_SEO",
+        "BING",
+        "SEARCH_RESULTS",
+        "SEO_ANALYTICS",
+        "AI_TOOLS",
+        "RUN"
       ],
-      "usersRank": 3,
+      "usersRank": 1,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -1181,10 +1212,17 @@
       "storeUrl": "https://apify.com/dz_omar/bing-reverse-image-search?fpr=smcx63",
       "icon": "/icons/bing-reverse-image-search.webp",
       "apifyCategories": [
-        "SEO_TOOLS",
-        "DEVELOPER_TOOLS"
+        "ANALYZE_SEO_AND_MARKETING",
+        "BRAND_MONITORING",
+        "DEVELOPER_TOOLS",
+        "PROCESS_AND_CONVERT_MEDIA",
+        "SEARCH_ENGINES_AND_SEO",
+        "BING",
+        "SEARCH_RESULTS",
+        "SEO_ANALYTICS",
+        "RUN"
       ],
-      "usersRank": 3,
+      "usersRank": 1,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -1611,11 +1649,17 @@
       "storeUrl": "https://apify.com/dz_omar/california-bizfile-scraper?fpr=smcx63",
       "icon": "/icons/california-bizfile-scraper.webp",
       "apifyCategories": [
-        "LEAD_GENERATION",
-        "BUSINESS",
-        "AUTOMATION"
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "PROFILE_COMPANIES_AND_DUE_DILIGENCE",
+        "GET_COMPANY_REGISTRIES_AND_FILINGS",
+        "B2B_AND_COMPANY_DATA",
+        "GOVERNMENT_AND_PUBLIC_DATA",
+        "COMPANY_DATA",
+        "CONTACT_DETAILS",
+        "PROFILES",
+        "RUN"
       ],
-      "usersRank": 65,
+      "usersRank": 75,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -2214,11 +2258,17 @@
       "storeUrl": "https://apify.com/dz_omar/carsales-scraper?fpr=smcx63",
       "icon": "/icons/carsales-scraper.webp",
       "apifyCategories": [
+        "GENERATE_LEADS",
+        "TRACK_PRODUCTS_AND_PRICES",
+        "AUTOMOTIVE",
         "ECOMMERCE",
-        "LEAD_GENERATION",
-        "AUTOMATION"
+        "CONTACT_DETAILS",
+        "PRODUCTS",
+        "PROFILES",
+        "SEARCH_RESULTS",
+        "RUN"
       ],
-      "usersRank": 3,
+      "usersRank": 5,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -2441,10 +2491,18 @@
       "storeUrl": "https://apify.com/dz_omar/crexi-scraper?fpr=smcx63",
       "icon": "/icons/crexi-scraper.webp",
       "apifyCategories": [
+        "GENERATE_LEADS",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "B2B_AND_COMPANY_DATA",
         "REAL_ESTATE",
-        "LEAD_GENERATION"
+        "COMPANY_DATA",
+        "CONTACT_DETAILS",
+        "PLACES",
+        "PROFILES",
+        "REAL_ESTATE_LISTINGS",
+        "RUN"
       ],
-      "usersRank": 2,
+      "usersRank": 3,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -2708,8 +2766,14 @@
       "storeUrl": "https://apify.com/dz_omar/delaware-corporations-scraper?fpr=smcx63",
       "icon": "/icons/delaware-corporations-scraper.webp",
       "apifyCategories": [
-        "LEAD_GENERATION",
-        "AUTOMATION"
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "PROFILE_COMPANIES_AND_DUE_DILIGENCE",
+        "GET_COMPANY_REGISTRIES_AND_FILINGS",
+        "B2B_AND_COMPANY_DATA",
+        "GOVERNMENT_AND_PUBLIC_DATA",
+        "COMPANY_DATA",
+        "CONTACT_DETAILS",
+        "RUN"
       ],
       "usersRank": 9,
       "pricing": {
@@ -2939,11 +3003,16 @@
       "storeUrl": "https://apify.com/dz_omar/domain-scraper?fpr=smcx63",
       "icon": "/icons/domain-scraper.webp",
       "apifyCategories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "TRACK_PRODUCTS_AND_PRICES",
+        "BUILD_MARKET_DATASETS",
+        "SCRAPE_CLASSIFIEDS_AND_P2P_MARKETPLACE_LISTINGS",
         "REAL_ESTATE",
-        "LEAD_GENERATION",
-        "AUTOMATION"
+        "CONTACT_DETAILS",
+        "REAL_ESTATE_LISTINGS",
+        "RUN"
       ],
-      "usersRank": 87,
+      "usersRank": 92,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -3224,11 +3293,13 @@
       "storeUrl": "https://apify.com/dz_omar/doordash-review-scraper?fpr=smcx63",
       "icon": "/icons/doordash-review-scraper.webp",
       "apifyCategories": [
-        "ECOMMERCE",
-        "AUTOMATION",
-        "DEVELOPER_TOOLS"
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "COLLECT_AND_ANALYZE_CUSTOMER_REVIEWS",
+        "REVIEW_SITES",
+        "REVIEWS",
+        "RUN"
       ],
-      "usersRank": 12,
+      "usersRank": 13,
       "pricing": {
         "model": "FREE",
         "events": []
@@ -3411,11 +3482,18 @@
       "storeUrl": "https://apify.com/dz_omar/doordash-scraper?fpr=smcx63",
       "icon": "/icons/doordash-scraper.webp",
       "apifyCategories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "TRACK_PRODUCTS_AND_PRICES",
+        "COLLECT_AND_ANALYZE_CUSTOMER_REVIEWS",
+        "SCRAPE_GROCERY_PRICES_AND_FOOD_DELIVERY_MENUS",
         "ECOMMERCE",
-        "AUTOMATION",
-        "LEAD_GENERATION"
+        "MAPS_AND_LOCAL_BUSINESSES",
+        "PLACES",
+        "PRODUCTS",
+        "REVIEWS",
+        "RUN"
       ],
-      "usersRank": 134,
+      "usersRank": 143,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -3693,11 +3771,18 @@
       "storeUrl": "https://apify.com/dz_omar/etsy-product-reviews-scraper?fpr=smcx63",
       "icon": "/icons/etsy-product-reviews-scraper.webp",
       "apifyCategories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "TRACK_PRODUCTS_AND_PRICES",
+        "COLLECT_AND_ANALYZE_CUSTOMER_REVIEWS",
+        "CLASSIFIEDS_AND_PEER_TO_PEER",
         "ECOMMERCE",
-        "AUTOMATION",
-        "DEVELOPER_TOOLS"
+        "ETSY",
+        "PRODUCTS",
+        "PROFILES",
+        "REVIEWS",
+        "RUN"
       ],
-      "usersRank": 109,
+      "usersRank": 115,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -4149,7 +4234,13 @@
       "storeUrl": "https://apify.com/dz_omar/etsy-search-scraper?fpr=smcx63",
       "icon": "/icons/etsy-search-scraper.webp",
       "apifyCategories": [
-        "ECOMMERCE"
+        "TRACK_PRODUCTS_AND_PRICES",
+        "ECOMMERCE",
+        "ETSY",
+        "PRODUCTS",
+        "PROFILES",
+        "SEARCH_RESULTS",
+        "RUN"
       ],
       "usersRank": 4,
       "pricing": {
@@ -5123,7 +5214,14 @@
       "storeUrl": "https://apify.com/dz_omar/etsy-shop-scraper?fpr=smcx63",
       "icon": "/icons/etsy-shop-scraper.webp",
       "apifyCategories": [
-        "ECOMMERCE"
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "TRACK_PRODUCTS_AND_PRICES",
+        "ECOMMERCE",
+        "ETSY",
+        "PRODUCTS",
+        "PROFILES",
+        "REVIEWS",
+        "RUN"
       ],
       "usersRank": 3,
       "pricing": {
@@ -5790,11 +5888,16 @@
       "storeUrl": "https://apify.com/dz_omar/facebook-ads-scraper-pro?fpr=smcx63",
       "icon": "/icons/facebook-ads-scraper-pro.webp",
       "apifyCategories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "TRACK_COMPETITORS",
         "SOCIAL_MEDIA",
-        "LEAD_GENERATION",
-        "SEO_TOOLS"
+        "FACEBOOK",
+        "COMPANY_DATA",
+        "SOCIAL_POSTS",
+        "VIDEOS",
+        "SINGLE_TENANT_SERVER"
       ],
-      "usersRank": 1592,
+      "usersRank": 1604,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -6236,10 +6339,19 @@
       "storeUrl": "https://apify.com/dz_omar/facebook-ads-url?fpr=smcx63",
       "icon": "/icons/facebook-ads-url.webp",
       "apifyCategories": [
+        "GENERATE_LEADS",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "B2B_AND_COMPANY_DATA",
+        "JOB_PLATFORMS",
         "SOCIAL_MEDIA",
-        "LEAD_GENERATION"
+        "LINKEDIN",
+        "COMPANY_DATA",
+        "CONTACT_DETAILS",
+        "JOB_LISTINGS",
+        "PROFILES",
+        "RUN"
       ],
-      "usersRank": 18,
+      "usersRank": 19,
       "pricing": {
         "model": "FREE",
         "events": []
@@ -6416,11 +6528,16 @@
       "storeUrl": "https://apify.com/dz_omar/facebook-comment-scraper?fpr=smcx63",
       "icon": "/icons/facebook-comment-scraper.webp",
       "apifyCategories": [
+        "BRAND_MONITORING",
+        "ANALYZE_SENTIMENT",
+        "TRACK_ONLINE_CONVERSATIONS_AND_ENGAGEMENT",
         "SOCIAL_MEDIA",
-        "AUTOMATION",
-        "SEO_TOOLS"
+        "FACEBOOK",
+        "COMMENTS",
+        "PROFILES",
+        "RUN"
       ],
-      "usersRank": 615,
+      "usersRank": 633,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -6532,11 +6649,21 @@
       "storeUrl": "https://apify.com/dz_omar/facebook-marketplace-scraper?fpr=smcx63",
       "icon": "/icons/facebook-marketplace-scraper.webp",
       "apifyCategories": [
-        "ECOMMERCE",
-        "LEAD_GENERATION",
-        "REAL_ESTATE"
+        "TRACK_PRODUCTS_AND_PRICES",
+        "SCRAPE_CLASSIFIEDS_AND_P2P_MARKETPLACE_LISTINGS",
+        "AUTOMOTIVE",
+        "CLASSIFIEDS_AND_PEER_TO_PEER",
+        "REAL_ESTATE",
+        "SOCIAL_MEDIA",
+        "FACEBOOK",
+        "PLACES",
+        "PRODUCTS",
+        "PROFILES",
+        "REAL_ESTATE_LISTINGS",
+        "SEARCH_RESULTS",
+        "RUN"
       ],
-      "usersRank": 11,
+      "usersRank": 12,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -7194,10 +7321,19 @@
       "storeUrl": "https://apify.com/dz_omar/facebook-posts-scraper?fpr=smcx63",
       "icon": "/icons/facebook-posts-scraper.webp",
       "apifyCategories": [
+        "BRAND_MONITORING",
+        "TRACK_ONLINE_CONVERSATIONS_AND_ENGAGEMENT",
         "SOCIAL_MEDIA",
-        "AUTOMATION"
+        "FACEBOOK",
+        "COMMENTS",
+        "EVENTS",
+        "PROFILES",
+        "SOCIAL_POSTS",
+        "VIDEOS",
+        "AI_TOOLS",
+        "RUN"
       ],
-      "usersRank": 10,
+      "usersRank": 11,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -7443,9 +7579,15 @@
       "storeUrl": "https://apify.com/dz_omar/facebook-reviews-scraper?fpr=smcx63",
       "icon": "/icons/facebook-reviews-scraper.webp",
       "apifyCategories": [
+        "BRAND_MONITORING",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "COLLECT_AND_ANALYZE_CUSTOMER_REVIEWS",
         "SOCIAL_MEDIA",
-        "ECOMMERCE",
-        "AUTOMATION"
+        "FACEBOOK",
+        "COMMENTS",
+        "PROFILES",
+        "REVIEWS",
+        "RUN"
       ],
       "usersRank": 1,
       "pricing": {
@@ -7689,11 +7831,15 @@
       "storeUrl": "https://apify.com/dz_omar/google-ads-scraper?fpr=smcx63",
       "icon": "/icons/google-ads-scraper.webp",
       "apifyCategories": [
-        "SEO_TOOLS",
-        "LEAD_GENERATION",
-        "DEVELOPER_TOOLS"
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "TRACK_COMPETITORS",
+        "SEARCH_ENGINES_AND_SEO",
+        "GOOGLE",
+        "COMPANY_DATA",
+        "SEO_ANALYTICS",
+        "RUN"
       ],
-      "usersRank": 828,
+      "usersRank": 832,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -7903,11 +8049,14 @@
       "storeUrl": "https://apify.com/dz_omar/google-flights-scraper?fpr=smcx63",
       "icon": "/icons/google-flights-scraper.webp",
       "apifyCategories": [
-        "TRAVEL",
-        "AUTOMATION",
-        "DEVELOPER_TOOLS"
+        "TRACK_PRODUCTS_AND_PRICES",
+        "EXTRACT_TRAVEL_AND_HOSPITALITY_PRICING",
+        "TRAVEL_AND_HOSPITALITY",
+        "GOOGLE",
+        "SEARCH_RESULTS",
+        "RUN"
       ],
-      "usersRank": 69,
+      "usersRank": 75,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -8447,8 +8596,15 @@
       "storeUrl": "https://apify.com/dz_omar/google-trends-scraper?fpr=smcx63",
       "icon": "/icons/google-trends-scraper.webp",
       "apifyCategories": [
-        "SEO_TOOLS",
-        "AI"
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "TRACK_TRENDS",
+        "RESEARCH_KEYWORDS_AND_SEARCH_DEMAND",
+        "SEARCH_ENGINES_AND_SEO",
+        "GOOGLE",
+        "NEWS_ARTICLES",
+        "SEARCH_RESULTS",
+        "SEO_ANALYTICS",
+        "RUN"
       ],
       "usersRank": 3,
       "pricing": {
@@ -9067,10 +9223,16 @@
       "storeUrl": "https://apify.com/dz_omar/idealista-scraper?fpr=smcx63",
       "icon": "/icons/idealista-scraper.webp",
       "apifyCategories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "TRACK_PRODUCTS_AND_PRICES",
+        "BUILD_MARKET_DATASETS",
+        "SCRAPE_CLASSIFIEDS_AND_P2P_MARKETPLACE_LISTINGS",
         "REAL_ESTATE",
-        "LEAD_GENERATION"
+        "CONTACT_DETAILS",
+        "REAL_ESTATE_LISTINGS",
+        "RUN"
       ],
-      "usersRank": 285,
+      "usersRank": 289,
       "pricing": {
         "model": "FREE",
         "events": []
@@ -9945,15 +10107,20 @@
       "pageSlug": "idealista-scraper-api",
       "id": "oJTRDX4iyfR3erNnv",
       "storeTitle": "Idealista Scraper API 🏠 Any Search URL, No Result Cap & France",
-      "storeDescription": "Scrape Idealista property listings from Spain, Portugal, Italy and France. Paste any Idealista URL — property page, search, drawn map area, map pin or multi-zone — and get prices, photos, contacts, GPS and features. Big areas are collected without the usual result cap. Real-time Standby API.",
+      "storeDescription": "Scrape Idealista property listings from Spain, Portugal, Italy and France. Paste any Idealista URL — property page, search, drawn map area, map pin or multi-zone — and get prices, photos, contacts, GPS and features. Big areas are collected without the usual result cap. Real-time Server Actor API.",
       "storeUrl": "https://apify.com/dz_omar/idealista-scraper-api?fpr=smcx63",
       "icon": "/icons/idealista-scraper-api.webp",
       "apifyCategories": [
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "BUILD_FEEDS_AND_DIRECTORIES",
         "REAL_ESTATE",
-        "AUTOMATION",
-        "DEVELOPER_TOOLS"
+        "CONTACT_DETAILS",
+        "PLACES",
+        "REAL_ESTATE_LISTINGS",
+        "MULTI_TENANT_SERVER"
       ],
-      "usersRank": 1428,
+      "usersRank": 1452,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -10201,10 +10368,14 @@
       "storeUrl": "https://apify.com/dz_omar/immobilienscout24-scraper?fpr=smcx63",
       "icon": "/icons/immobilienscout24-scraper.webp",
       "apifyCategories": [
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
         "REAL_ESTATE",
-        "LEAD_GENERATION"
+        "CONTACT_DETAILS",
+        "REAL_ESTATE_LISTINGS",
+        "RUN"
       ],
-      "usersRank": 6,
+      "usersRank": 8,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -10621,11 +10792,16 @@
       "storeUrl": "https://apify.com/dz_omar/instagram-comment-scraper?fpr=smcx63",
       "icon": "/icons/instagram-comment-scraper.webp",
       "apifyCategories": [
+        "BRAND_MONITORING",
+        "ANALYZE_SENTIMENT",
+        "TRACK_ONLINE_CONVERSATIONS_AND_ENGAGEMENT",
         "SOCIAL_MEDIA",
-        "LEAD_GENERATION",
-        "AUTOMATION"
+        "INSTAGRAM",
+        "COMMENTS",
+        "PROFILES",
+        "RUN"
       ],
-      "usersRank": 675,
+      "usersRank": 693,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -10734,11 +10910,16 @@
       "storeUrl": "https://apify.com/dz_omar/instagram-story-downloader?fpr=smcx63",
       "icon": "/icons/instagram-story-downloader.webp",
       "apifyCategories": [
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "DOWNLOAD_AND_ARCHIVE_MEDIA",
         "SOCIAL_MEDIA",
+        "INSTAGRAM",
+        "PROFILES",
+        "SOCIAL_POSTS",
         "VIDEOS",
-        "AUTOMATION"
+        "RUN"
       ],
-      "usersRank": 5,
+      "usersRank": 6,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -11039,11 +11220,22 @@
       "storeUrl": "https://apify.com/dz_omar/kleinanzeigen-scraper?fpr=smcx63",
       "icon": "/icons/kleinanzeigen-scraper.webp",
       "apifyCategories": [
-        "ECOMMERCE",
-        "LEAD_GENERATION",
-        "REAL_ESTATE"
+        "GENERATE_LEADS",
+        "TRACK_PRODUCTS_AND_PRICES",
+        "AUTOMOTIVE",
+        "CLASSIFIEDS_AND_PEER_TO_PEER",
+        "JOB_PLATFORMS",
+        "REAL_ESTATE",
+        "COMPANY_DATA",
+        "CONTACT_DETAILS",
+        "JOB_LISTINGS",
+        "PRODUCTS",
+        "PROFILES",
+        "REAL_ESTATE_LISTINGS",
+        "SEARCH_RESULTS",
+        "RUN"
       ],
-      "usersRank": 2,
+      "usersRank": 4,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -11491,8 +11683,14 @@
       "storeUrl": "https://apify.com/dz_omar/kw-scraper?fpr=smcx63",
       "icon": "/icons/kw-scraper.webp",
       "apifyCategories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "BUILD_MARKET_DATASETS",
         "REAL_ESTATE",
-        "LEAD_GENERATION"
+        "CONTACT_DETAILS",
+        "PLACES",
+        "PROFILES",
+        "REAL_ESTATE_LISTINGS",
+        "RUN"
       ],
       "usersRank": 3,
       "pricing": {
@@ -12092,11 +12290,20 @@
       "storeUrl": "https://apify.com/dz_omar/leboncoin-scraper?fpr=smcx63",
       "icon": "/icons/leboncoin-scraper.webp",
       "apifyCategories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "TRACK_PRODUCTS_AND_PRICES",
+        "BUILD_MARKET_DATASETS",
+        "SCRAPE_CLASSIFIEDS_AND_P2P_MARKETPLACE_LISTINGS",
+        "AUTOMOTIVE",
+        "CLASSIFIEDS_AND_PEER_TO_PEER",
         "REAL_ESTATE",
-        "ECOMMERCE",
-        "LEAD_GENERATION"
+        "CONTACT_DETAILS",
+        "PLACES",
+        "PRODUCTS",
+        "REAL_ESTATE_LISTINGS",
+        "RUN"
       ],
-      "usersRank": 76,
+      "usersRank": 77,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -12455,11 +12662,17 @@
       "storeUrl": "https://apify.com/dz_omar/linkedin-ads-scraper?fpr=smcx63",
       "icon": "/icons/linkedin-ads-scraper.webp",
       "apifyCategories": [
-        "LEAD_GENERATION",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "TRACK_COMPETITORS",
+        "B2B_AND_COMPANY_DATA",
         "SOCIAL_MEDIA",
-        "SEO_TOOLS"
+        "LINKEDIN",
+        "COMPANY_DATA",
+        "SOCIAL_POSTS",
+        "VIDEOS",
+        "RUN"
       ],
-      "usersRank": 187,
+      "usersRank": 192,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -12603,8 +12816,18 @@
       "storeUrl": "https://apify.com/dz_omar/linkedin-company-scraper?fpr=smcx63",
       "icon": "/icons/linkedin-company-scraper.webp",
       "apifyCategories": [
-        "LEAD_GENERATION",
-        "SOCIAL_MEDIA"
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "PROFILE_COMPANIES_AND_DUE_DILIGENCE",
+        "ENRICH_COMPANY_PROFILES",
+        "B2B_AND_COMPANY_DATA",
+        "SOCIAL_MEDIA",
+        "LINKEDIN",
+        "COMPANY_DATA",
+        "CONTACT_DETAILS",
+        "PLACES",
+        "PROFILES",
+        "SOCIAL_POSTS",
+        "RUN"
       ],
       "usersRank": 6,
       "pricing": {
@@ -12834,10 +13057,15 @@
       "storeUrl": "https://apify.com/dz_omar/linkedin-jobs-scraper?fpr=smcx63",
       "icon": "/icons/linkedin-jobs-scraper.webp",
       "apifyCategories": [
-        "JOBS",
-        "LEAD_GENERATION"
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "TRACK_COMPETITORS",
+        "SOCIAL_MEDIA",
+        "FACEBOOK",
+        "PROFILES",
+        "SOCIAL_POSTS",
+        "RUN"
       ],
-      "usersRank": 92,
+      "usersRank": 93,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -13345,11 +13573,17 @@
       "storeUrl": "https://apify.com/dz_omar/loom-video-scraper?fpr=smcx63",
       "icon": "/icons/loom-video-scraper.webp",
       "apifyCategories": [
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "BUILD_AI_TRAINING_DATA",
+        "DOWNLOAD_AND_ARCHIVE_MEDIA",
+        "EXTRACT_VIDEO_TRANSCRIPTS_AND_CAPTIONS",
+        "ENTERTAINMENT_AND_STREAMING",
+        "COMMENTS",
+        "TRANSCRIPTS",
         "VIDEOS",
-        "DEVELOPER_TOOLS",
-        "AUTOMATION"
+        "RUN"
       ],
-      "usersRank": 283,
+      "usersRank": 290,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -13631,9 +13865,12 @@
       "storeUrl": "https://apify.com/dz_omar/multilingual-data-transformer?fpr=smcx63",
       "icon": "/icons/multilingual-data-transformer.webp",
       "apifyCategories": [
-        "AI",
-        "AUTOMATION",
-        "ECOMMERCE"
+        "DEVELOPER_TOOLS",
+        "TRANSFORM_AND_PROCESS_DATA",
+        "AI_AND_ML",
+        "DEVELOPER_AND_TECH",
+        "AI_TOOLS",
+        "SINGLE_TENANT_SERVER"
       ],
       "usersRank": 97,
       "pricing": {
@@ -13706,8 +13943,9 @@
       "icon": "/icons/network-security-scanner.webp",
       "apifyCategories": [
         "DEVELOPER_TOOLS",
+        "DEVELOPER_AND_TECH",
         "AUTOMATION",
-        "SEO_TOOLS"
+        "RUN"
       ],
       "usersRank": 25,
       "pricing": {
@@ -13832,11 +14070,26 @@
       "storeUrl": "https://apify.com/dz_omar/product-hunt-pro?fpr=smcx63",
       "icon": "/icons/product-hunt-pro.webp",
       "apifyCategories": [
-        "LEAD_GENERATION",
-        "AUTOMATION",
-        "DEVELOPER_TOOLS"
+        "DEVELOPER_TOOLS",
+        "GENERATE_LEADS",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "TRANSFORM_AND_PROCESS_DATA",
+        "PREPARE_DATA_FOR_LLM_AND_RAG",
+        "DEVELOPER_AND_TECH",
+        "SOCIAL_MEDIA",
+        "GITHUB",
+        "LINKEDIN",
+        "X_TWITTER",
+        "COMMENTS",
+        "COMPANY_DATA",
+        "CONTACT_DETAILS",
+        "PRODUCTS",
+        "PROFILES",
+        "REVIEWS",
+        "SOCIAL_POSTS",
+        "RUN"
       ],
-      "usersRank": 8,
+      "usersRank": 11,
       "pricing": {
         "model": "FREE",
         "events": []
@@ -14400,11 +14653,17 @@
       "storeUrl": "https://apify.com/dz_omar/propertyfinder-scraper?fpr=smcx63",
       "icon": "/icons/propertyfinder-scraper.webp",
       "apifyCategories": [
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "MAP_BUSINESSES_BY_TYPE_AND_LOCATION",
         "REAL_ESTATE",
-        "MCP_SERVERS",
-        "DEVELOPER_TOOLS"
+        "COMPANY_DATA",
+        "CONTACT_DETAILS",
+        "PLACES",
+        "REAL_ESTATE_LISTINGS",
+        "RUN"
       ],
-      "usersRank": 51,
+      "usersRank": 52,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -14646,11 +14905,15 @@
       "storeUrl": "https://apify.com/dz_omar/quora-question-finder?fpr=smcx63",
       "icon": "/icons/quora-question-finder.webp",
       "apifyCategories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "TRACK_TRENDS",
+        "RESEARCH_KEYWORDS_AND_SEARCH_DEMAND",
         "SOCIAL_MEDIA",
-        "LEAD_GENERATION",
-        "AUTOMATION"
+        "SEO_ANALYTICS",
+        "SOCIAL_POSTS",
+        "RUN"
       ],
-      "usersRank": 3,
+      "usersRank": 1,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -14861,10 +15124,16 @@
       "storeUrl": "https://apify.com/dz_omar/realcommercial-com-au-scraper?fpr=smcx63",
       "icon": "/icons/realcommercial-com-au-scraper.webp",
       "apifyCategories": [
+        "GENERATE_LEADS",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
         "REAL_ESTATE",
-        "LEAD_GENERATION"
+        "COMPANY_DATA",
+        "CONTACT_DETAILS",
+        "PROFILES",
+        "REAL_ESTATE_LISTINGS",
+        "RUN"
       ],
-      "usersRank": 5,
+      "usersRank": 8,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -15286,11 +15555,18 @@
       "storeUrl": "https://apify.com/dz_omar/realestate-com-au-agents-scraper?fpr=smcx63",
       "icon": "/icons/realestate-com-au-agents-scraper.webp",
       "apifyCategories": [
+        "GENERATE_LEADS",
+        "LOCAL_BUSINESS_PROSPECTING",
+        "B2B_AND_COMPANY_DATA",
         "REAL_ESTATE",
-        "LEAD_GENERATION",
-        "AGENTS"
+        "COMPANY_DATA",
+        "CONTACT_DETAILS",
+        "PLACES",
+        "PROFILES",
+        "REAL_ESTATE_LISTINGS",
+        "RUN"
       ],
-      "usersRank": 18,
+      "usersRank": 23,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -15338,7 +15614,7 @@
           "title": "🔀 Listing types to search",
           "type": "array",
           "required": false,
-          "description": "location mode — which listing types to walk when finding agents."
+          "description": "Which listing types to walk when finding agents, in both modes."
         },
         {
           "name": "includeSurrounding",
@@ -15538,11 +15814,16 @@
       "storeUrl": "https://apify.com/dz_omar/realestate-com-au-scraper?fpr=smcx63",
       "icon": "/icons/realestate-com-au-scraper.webp",
       "apifyCategories": [
+        "GENERATE_LEADS",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "BUILD_MARKET_DATASETS",
+        "LOCAL_BUSINESS_PROSPECTING",
         "REAL_ESTATE",
-        "AUTOMATION",
-        "DEVELOPER_TOOLS"
+        "CONTACT_DETAILS",
+        "REAL_ESTATE_LISTINGS",
+        "RUN"
       ],
-      "usersRank": 53,
+      "usersRank": 64,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -15804,11 +16085,18 @@
       "storeUrl": "https://apify.com/dz_omar/realtor-scraper?fpr=smcx63",
       "icon": "/icons/realtor-scraper.webp",
       "apifyCategories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "TRACK_PRODUCTS_AND_PRICES",
+        "BUILD_MARKET_DATASETS",
+        "SCRAPE_CLASSIFIEDS_AND_P2P_MARKETPLACE_LISTINGS",
         "REAL_ESTATE",
-        "DEVELOPER_TOOLS",
-        "AUTOMATION"
+        "REALTOR_COM",
+        "COMPANY_DATA",
+        "CONTACT_DETAILS",
+        "REAL_ESTATE_LISTINGS",
+        "RUN"
       ],
-      "usersRank": 57,
+      "usersRank": 59,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -16616,10 +16904,13 @@
       "storeUrl": "https://apify.com/dz_omar/rent-com-scraper?fpr=smcx63",
       "icon": "/icons/rent-com-scraper.webp",
       "apifyCategories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
         "REAL_ESTATE",
-        "LEAD_GENERATION"
+        "CONTACT_DETAILS",
+        "REAL_ESTATE_LISTINGS",
+        "RUN"
       ],
-      "usersRank": 3,
+      "usersRank": 1,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -17080,11 +17371,14 @@
       "storeUrl": "https://apify.com/dz_omar/salvagebid-scraper?fpr=smcx63",
       "icon": "/icons/salvagebid-scraper.webp",
       "apifyCategories": [
-        "AUTOMATION",
-        "DEVELOPER_TOOLS",
-        "ECOMMERCE"
+        "TRACK_PRODUCTS_AND_PRICES",
+        "EXTRACT_VEHICLE_LISTINGS_AND_AUTOMOTIVE_DATA",
+        "FIND_RESALE_AND_ARBITRAGE_DEALS",
+        "AUTOMOTIVE",
+        "PRODUCTS",
+        "RUN"
       ],
-      "usersRank": 4,
+      "usersRank": 5,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -17500,11 +17794,14 @@
       "storeUrl": "https://apify.com/dz_omar/screenshot?fpr=smcx63",
       "icon": "/icons/screenshot.webp",
       "apifyCategories": [
-        "AUTOMATION",
         "DEVELOPER_TOOLS",
-        "SEO_TOOLS"
+        "MONITOR_AND_ALERT_ON_WEBSITE_CHANGES",
+        "PROCESS_AND_CONVERT_MEDIA",
+        "DEVELOPER_AND_TECH",
+        "GENERIC_SCRAPERS",
+        "RUN"
       ],
-      "usersRank": 341,
+      "usersRank": 346,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -17611,10 +17908,14 @@
       "storeUrl": "https://apify.com/dz_omar/shopee-reviews-scraper?fpr=smcx63",
       "icon": "/icons/shopee-reviews-scraper.webp",
       "apifyCategories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "COLLECT_AND_ANALYZE_CUSTOMER_REVIEWS",
         "ECOMMERCE",
-        "AUTOMATION"
+        "REVIEW_SITES",
+        "REVIEWS",
+        "RUN"
       ],
-      "usersRank": 9,
+      "usersRank": 15,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -17952,9 +18253,12 @@
       "storeUrl": "https://apify.com/dz_omar/skool-map-scraper?fpr=smcx63",
       "icon": "/icons/skool-map-scraper.webp",
       "apifyCategories": [
-        "LEAD_GENERATION",
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "GENERATE_LEADS",
+        "MAP_BUSINESSES_BY_TYPE_AND_LOCATION",
         "SOCIAL_MEDIA",
-        "AUTOMATION"
+        "PROFILES",
+        "RUN"
       ],
       "usersRank": 35,
       "pricing": {
@@ -18247,11 +18551,18 @@
       "storeUrl": "https://apify.com/dz_omar/skool-scraper-pro?fpr=smcx63",
       "icon": "/icons/skool-scraper-pro.webp",
       "apifyCategories": [
-        "AUTOMATION",
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "BUILD_AI_TRAINING_DATA",
+        "DOWNLOAD_AND_ARCHIVE_MEDIA",
+        "SCRAPE_FORUMS_AND_COMMUNITY_DISCUSSIONS",
+        "GENERIC_SCRAPERS",
+        "COMMENTS",
+        "PROFILES",
+        "SOCIAL_POSTS",
         "VIDEOS",
-        "SOCIAL_MEDIA"
+        "RUN"
       ],
-      "usersRank": 691,
+      "usersRank": 702,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -18850,6 +19161,445 @@
       ]
     },
     {
+      "slug": "texas-business-scraper",
+      "pageSlug": "texas-business-scraper",
+      "id": "Buzu13tlRNf2mRgXE",
+      "storeTitle": "Texas Business Search 🤠 Registered Agent, Officers & Locations",
+      "storeDescription": "Search Texas businesses by name, taxpayer number, EIN or Secretary of State file number, or build lead lists by type, status, registration date and place. Get the registered agent, officers and directors, franchise tax status and business locations.",
+      "storeUrl": "https://apify.com/dz_omar/texas-business-scraper?fpr=smcx63",
+      "icon": "/icons/texas-business-scraper.webp",
+      "apifyCategories": [
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "GENERATE_LEADS",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "MAP_BUSINESSES_BY_TYPE_AND_LOCATION",
+        "PROFILE_COMPANIES_AND_DUE_DILIGENCE",
+        "B2B_AND_COMPANY_DATA",
+        "GOVERNMENT_AND_PUBLIC_DATA",
+        "COMPANY_DATA",
+        "CONTACT_DETAILS",
+        "PLACES",
+        "SINGLE_TENANT_SERVER"
+      ],
+      "usersRank": 2,
+      "pricing": {
+        "model": "PAY_PER_EVENT",
+        "events": [
+          {
+            "id": "apify-actor-start",
+            "title": "Actor Start",
+            "description": "Charged when the Actor starts running.",
+            "oneTime": true,
+            "primary": false,
+            "priceFreePlanUsd": 0.003,
+            "priceLowestUsd": 0.002
+          },
+          {
+            "id": "entity-found",
+            "title": "Business found",
+            "description": "One Texas business delivered to your results with its name, taxpayer number, status and address.",
+            "oneTime": false,
+            "primary": true,
+            "priceFreePlanUsd": 0.001,
+            "priceLowestUsd": 0.0007
+          },
+          {
+            "id": "entity-details",
+            "title": "Agent and officers",
+            "description": "Add-on per business whose record was read: registered agent, registered office, officers and directors.",
+            "oneTime": false,
+            "primary": false,
+            "priceFreePlanUsd": 0.002,
+            "priceLowestUsd": 0.0014
+          },
+          {
+            "id": "entity-locations",
+            "title": "Business locations",
+            "description": "Add-on per business with at least one business location found (name, address, industry code, first-sales date).",
+            "oneTime": false,
+            "primary": false,
+            "priceFreePlanUsd": 0.001,
+            "priceLowestUsd": 0.0007
+          }
+        ]
+      },
+      "input": [
+        {
+          "name": "searchTerms",
+          "title": "🔎 Business names or numbers",
+          "type": "array",
+          "required": false,
+          "description": "Type one per line . Each line can be a business name (e.g."
+        },
+        {
+          "name": "businessTypes",
+          "title": "🏢 Type of business",
+          "type": "array",
+          "required": false,
+          "description": "Pick one or more. Leave empty for all types."
+        },
+        {
+          "name": "businessStatus",
+          "title": "✅ Status",
+          "type": "string",
+          "required": false,
+          "description": "Active = allowed to do business in Texas (the usual choice).",
+          "options": [
+            "active",
+            "not_active",
+            "all"
+          ]
+        },
+        {
+          "name": "registeredFrom",
+          "title": "📅 Registered in Texas from",
+          "type": "string",
+          "required": false,
+          "description": "A date, or how far back to look, e.g."
+        },
+        {
+          "name": "registeredTo",
+          "title": "📅 Registered in Texas until",
+          "type": "string",
+          "required": false,
+          "description": "A date, or how far back, e.g."
+        },
+        {
+          "name": "city",
+          "title": "📍 City",
+          "type": "string",
+          "required": false,
+          "description": "Mailing city of the business, e.g."
+        },
+        {
+          "name": "zipCode",
+          "title": "📍 ZIP code",
+          "type": "string",
+          "required": false,
+          "description": "A full ZIP code or its first digits, e.g."
+        },
+        {
+          "name": "county",
+          "title": "📍 County",
+          "type": "string",
+          "required": false,
+          "description": "A Texas county, e.g. Harris or Harris County ."
+        },
+        {
+          "name": "nameContains",
+          "title": "🏷️ Business name contains",
+          "type": "string",
+          "required": false,
+          "description": "A word that appears anywhere in the name, e.g."
+        },
+        {
+          "name": "includeDetails",
+          "title": "👤 Add registered agent and officers",
+          "type": "boolean",
+          "required": false,
+          "description": "Adds the registered agent, the registered office address and the officers or directors (names, titles, addresses) to every business."
+        },
+        {
+          "name": "includeLocations",
+          "title": "🏬 Add business locations",
+          "type": "boolean",
+          "required": false,
+          "description": "Adds the shops, offices and outlets that hold a Texas sales-tax permit (name, address, industry code, first-sales date)."
+        },
+        {
+          "name": "maxResults",
+          "title": "🔢 Maximum businesses",
+          "type": "integer",
+          "required": false,
+          "description": "Stop after this many businesses in total."
+        }
+      ],
+      "output": [
+        {
+          "name": "type",
+          "label": "Row type",
+          "type": "string",
+          "description": "business = a Texas business; notfound = a search matched nothing; invalidinput = a value that could not be searched; notice = something to know about this run."
+        },
+        {
+          "name": "name",
+          "label": "Name",
+          "type": "string",
+          "description": "Legal name as registered."
+        },
+        {
+          "name": "taxpayer_number",
+          "label": "Taxpayer number",
+          "type": "string",
+          "description": "11-digit Texas taxpayer number assigned by the Comptroller."
+        },
+        {
+          "name": "fei_number",
+          "label": "EIN",
+          "type": "string",
+          "description": "9-digit federal employer identification number, when the register shows one."
+        },
+        {
+          "name": "dba_name",
+          "label": "DBA name",
+          "type": "string",
+          "description": "Trade name (doing business as), when the register shows one."
+        },
+        {
+          "name": "entity_type",
+          "label": "Entity type",
+          "type": "string",
+          "description": "Kind of entity, e.g. TEXAS LIMITED LIABILITY COMPANY."
+        },
+        {
+          "name": "entity_type_code",
+          "label": "Entity type code",
+          "type": "string",
+          "description": "The register's code for the entity type, e.g."
+        },
+        {
+          "name": "sos_file_number",
+          "label": "SOS file number",
+          "type": "string",
+          "description": "Texas Secretary of State file number."
+        },
+        {
+          "name": "right_to_transact",
+          "label": "Right to transact business",
+          "type": "string",
+          "description": "Franchise tax account status as the Comptroller shows it, e.g."
+        },
+        {
+          "name": "right_to_transact_code",
+          "label": "Right to transact code",
+          "type": "string",
+          "description": "The register's code: A or D = active, N = forfeited, I = involuntarily ended, U = not established, empty = franchise tax ended."
+        },
+        {
+          "name": "sos_status",
+          "label": "Secretary of State status",
+          "type": "string",
+          "description": "Registration status with the Secretary of State, e.g."
+        },
+        {
+          "name": "sos_status_code",
+          "label": "SOS status code",
+          "type": "string",
+          "description": "The register's one-letter status code."
+        },
+        {
+          "name": "record_type",
+          "label": "Record type",
+          "type": "string",
+          "description": "Which kind of file number the business has."
+        },
+        {
+          "name": "texas_registration_date",
+          "label": "Registered in Texas",
+          "type": "string",
+          "description": "Date the business was chartered or registered in Texas (YYYY-MM-DD)."
+        },
+        {
+          "name": "sos_status_date",
+          "label": "Status date",
+          "type": "string",
+          "description": "Date of the current Secretary of State status (YYYY-MM-DD)."
+        },
+        {
+          "name": "state_of_formation",
+          "label": "State of formation",
+          "type": "string",
+          "description": "Where the business was formed (state code or country)."
+        },
+        {
+          "name": "mailing_address_street",
+          "label": "Mailing street",
+          "type": "string",
+          "description": "Mailing address, street line."
+        },
+        {
+          "name": "mailing_address_city",
+          "label": "Mailing city",
+          "type": "string",
+          "description": "Mailing address, city."
+        },
+        {
+          "name": "mailing_address_state",
+          "label": "Mailing state",
+          "type": "string",
+          "description": "Mailing address, state."
+        },
+        {
+          "name": "mailing_address_zip",
+          "label": "Mailing ZIP",
+          "type": "string",
+          "description": "Mailing address, ZIP code (or country for foreign addresses)."
+        },
+        {
+          "name": "mailing_address_zip4",
+          "label": "Mailing ZIP+4",
+          "type": "string",
+          "description": "The 4-digit ZIP extension, when the register shows one."
+        },
+        {
+          "name": "county",
+          "label": "County",
+          "type": "string",
+          "description": "Texas county of the mailing address."
+        },
+        {
+          "name": "county_code",
+          "label": "County code",
+          "type": "integer",
+          "description": "The Comptroller's county code (1-254)."
+        },
+        {
+          "name": "naics_code",
+          "label": "Industry code (NAICS)",
+          "type": "string",
+          "description": "North American Industry Classification code."
+        },
+        {
+          "name": "exempt_reason_code",
+          "label": "Exemption reason code",
+          "type": "string",
+          "description": "The Comptroller's code for why a business is exempt from franchise tax, when it is."
+        },
+        {
+          "name": "exempt_begin_date",
+          "label": "Exempt since",
+          "type": "string",
+          "description": "Date the franchise tax exemption began (YYYY-MM-DD)."
+        },
+        {
+          "name": "registered_agent_name",
+          "label": "Registered agent",
+          "type": "string",
+          "description": "Name of the registered agent."
+        },
+        {
+          "name": "registered_office_street",
+          "label": "Agent street",
+          "type": "string",
+          "description": "Registered office, street line."
+        },
+        {
+          "name": "registered_office_city",
+          "label": "Agent city",
+          "type": "string",
+          "description": "Registered office, city."
+        },
+        {
+          "name": "registered_office_state",
+          "label": "Agent state",
+          "type": "string",
+          "description": "Registered office, state."
+        },
+        {
+          "name": "registered_office_zip",
+          "label": "Agent ZIP",
+          "type": "string",
+          "description": "Registered office, ZIP code."
+        },
+        {
+          "name": "report_year",
+          "label": "Report year",
+          "type": "string",
+          "description": "Year of the Public Information Report the officers come from."
+        },
+        {
+          "name": "officer_count",
+          "label": "Officer count",
+          "type": "integer",
+          "description": "How many officers, directors or managers the register lists."
+        },
+        {
+          "name": "officers_summary",
+          "label": "Officers",
+          "type": "string",
+          "description": "Officers as one line, easy to read in a spreadsheet: Name (Title); Name (Title)."
+        },
+        {
+          "name": "officers",
+          "label": "Officers (detail)",
+          "type": "array",
+          "description": "Each officer, director or manager with title, address and report year."
+        },
+        {
+          "name": "location_count",
+          "label": "Location count",
+          "type": "integer",
+          "description": "How many business locations hold a sales-tax permit."
+        },
+        {
+          "name": "locations",
+          "label": "Locations",
+          "type": "array",
+          "description": "Business locations that hold a sales-tax permit (first 25), with address, industry code and first-sales date."
+        },
+        {
+          "name": "detail_status",
+          "label": "Details",
+          "type": "string",
+          "description": "ok = agent and officers included; notrequested = turned off; nofranchiserecord = the Comptroller lists this taxpayer but has no franchise tax record (typical for businesses that only hold sales-tax…"
+        },
+        {
+          "name": "search_term",
+          "label": "Found by",
+          "type": "string",
+          "description": "The search line or filters that found this business."
+        },
+        {
+          "name": "search_type",
+          "label": "Search type",
+          "type": "string",
+          "description": "name, taxpayernumber, sosfilenumber or filters."
+        },
+        {
+          "name": "expanded_from",
+          "label": "Listed from",
+          "type": "string",
+          "description": "For a very common name: the name you typed, which was listed in parts."
+        },
+        {
+          "name": "source_url",
+          "label": "Source",
+          "type": "string",
+          "description": "The Comptroller page for this business (or the page a notice refers to)."
+        },
+        {
+          "name": "source_as_of",
+          "label": "Register date",
+          "type": "string",
+          "description": "For filter lists: when the register file was last refreshed (ISO 8601, UTC)."
+        },
+        {
+          "name": "scraped_at",
+          "label": "Scraped at",
+          "type": "string",
+          "description": "When the business was read (ISO 8601, UTC)."
+        },
+        {
+          "name": "code",
+          "label": "Notice code",
+          "type": "string",
+          "description": "On notice rows: toobroad, incompleteexpansion or sourceunavailable."
+        },
+        {
+          "name": "message",
+          "label": "Message",
+          "type": "string",
+          "description": "On notfound, invalidinput and notice rows: what happened and what to do."
+        },
+        {
+          "name": "_source",
+          "label": "Source tag",
+          "type": "string",
+          "description": "Internal source tag of this Actor."
+        }
+      ]
+    },
+    {
       "slug": "tiktok-ad-library-scraper",
       "pageSlug": "tiktok-ad-library-scraper",
       "id": "AcFKjrJTmJrr3kN0p",
@@ -18858,11 +19608,18 @@
       "storeUrl": "https://apify.com/dz_omar/tiktok-ad-library-scraper?fpr=smcx63",
       "icon": "/icons/tiktok-ad-library-scraper.webp",
       "apifyCategories": [
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "DOWNLOAD_AND_ARCHIVE_MEDIA",
+        "TRACK_COMPETITORS",
         "SOCIAL_MEDIA",
-        "AUTOMATION",
-        "DEVELOPER_TOOLS"
+        "TIKTOK",
+        "COMPANY_DATA",
+        "PROFILES",
+        "VIDEOS",
+        "RUN"
       ],
-      "usersRank": 67,
+      "usersRank": 68,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -19190,7 +19947,7 @@
           "name": "_type",
           "label": "Record type",
           "type": "string",
-          "description": "Which library surface this record came from: 'ads' (paid ads from the Ad Library) or 'occ' (creator posts from Other Commercial Content)."
+          "description": "Which kind of row this is: 'ads' (paid ads from the Ad Library), 'occ' (creator posts from Other Commercial Content), or 'notice' (an explanation that a source was blocked or interrupted - not a…"
         },
         {
           "name": "_source",
@@ -19209,10 +19966,16 @@
       "storeUrl": "https://apify.com/dz_omar/tiktok-shop-reviews-scraper?fpr=smcx63",
       "icon": "/icons/tiktok-shop-reviews-scraper.webp",
       "apifyCategories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "COLLECT_AND_ANALYZE_CUSTOMER_REVIEWS",
         "ECOMMERCE",
-        "SOCIAL_MEDIA"
+        "SOCIAL_MEDIA",
+        "TIKTOK",
+        "PRODUCTS",
+        "REVIEWS",
+        "RUN"
       ],
-      "usersRank": 5,
+      "usersRank": 6,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -19471,11 +20234,15 @@
       "storeUrl": "https://apify.com/dz_omar/tiktok-video-downloader?fpr=smcx63",
       "icon": "/icons/tiktok-video-downloader.webp",
       "apifyCategories": [
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "DOWNLOAD_AND_ARCHIVE_MEDIA",
         "SOCIAL_MEDIA",
+        "TIKTOK",
+        "SOCIAL_POSTS",
         "VIDEOS",
-        "AUTOMATION"
+        "RUN"
       ],
-      "usersRank": 176,
+      "usersRank": 188,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -19943,9 +20710,17 @@
       "storeUrl": "https://apify.com/dz_omar/trustpilot-reviews-scraper?fpr=smcx63",
       "icon": "/icons/trustpilot-reviews-scraper.webp",
       "apifyCategories": [
-        "LEAD_GENERATION",
-        "ECOMMERCE",
-        "AUTOMATION"
+        "BRAND_MONITORING",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "COLLECT_AND_ANALYZE_CUSTOMER_REVIEWS",
+        "REVIEW_SITES",
+        "TRUSTPILOT",
+        "COMPANY_DATA",
+        "CONTACT_DETAILS",
+        "PROFILES",
+        "REVIEWS",
+        "MCP_SERVER",
+        "RUN"
       ],
       "usersRank": 1,
       "pricing": {
@@ -20210,11 +20985,14 @@
       "storeUrl": "https://apify.com/dz_omar/ultimate-screenshot?fpr=smcx63",
       "icon": "/icons/ultimate-screenshot.webp",
       "apifyCategories": [
-        "AUTOMATION",
-        "SEO_TOOLS",
-        "DEVELOPER_TOOLS"
+        "DEVELOPER_TOOLS",
+        "BROWSER_AUTOMATION",
+        "PROCESS_AND_CONVERT_MEDIA",
+        "GENERIC_SCRAPERS",
+        "VIDEOS",
+        "RUN"
       ],
-      "usersRank": 272,
+      "usersRank": 282,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -20554,11 +21332,15 @@
       "storeUrl": "https://apify.com/dz_omar/universal-downloader?fpr=smcx63",
       "icon": "/icons/universal-downloader.webp",
       "apifyCategories": [
-        "AUTOMATION",
-        "INTEGRATIONS",
-        "DEVELOPER_TOOLS"
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "DEVELOPER_TOOLS",
+        "DOWNLOAD_AND_ARCHIVE_MEDIA",
+        "PROCESS_AND_CONVERT_MEDIA",
+        "DEVELOPER_AND_TECH",
+        "GENERIC_SCRAPERS",
+        "SINGLE_TENANT_SERVER"
       ],
-      "usersRank": 1015,
+      "usersRank": 1062,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -20709,13 +21491,27 @@
       "storeUrl": "https://apify.com/dz_omar/yandex-reverse-image-search?fpr=smcx63",
       "icon": "/icons/yandex-reverse-image-search.webp",
       "apifyCategories": [
-        "SEO_TOOLS",
-        "DEVELOPER_TOOLS"
+        "BRAND_MONITORING",
+        "GENERIC_SCRAPERS",
+        "SEARCH_ENGINES_AND_SEO",
+        "PRODUCTS",
+        "SEARCH_RESULTS",
+        "RUN"
       ],
-      "usersRank": 55,
+      "usersRank": 56,
       "pricing": {
-        "model": "FREE",
-        "events": []
+        "model": "PAY_PER_EVENT",
+        "events": [
+          {
+            "id": "result-returned",
+            "title": "Result returned",
+            "description": "Charged once per result row delivered to the dataset: a page where the image appears, a visually similar image, another resolution of the image, an image tag, text read out of the image, a barcode,…",
+            "oneTime": false,
+            "primary": true,
+            "priceFreePlanUsd": 0.015,
+            "priceLowestUsd": 0.004
+          }
+        ]
       },
       "input": [
         {
@@ -21032,11 +21828,15 @@
       "storeUrl": "https://apify.com/dz_omar/youtube-comments-scraper?fpr=smcx63",
       "icon": "/icons/youtube-comments-scraper.webp",
       "apifyCategories": [
+        "BRAND_MONITORING",
+        "ANALYZE_SENTIMENT",
+        "TRACK_ONLINE_CONVERSATIONS_AND_ENGAGEMENT",
         "SOCIAL_MEDIA",
-        "VIDEOS",
-        "MCP_SERVERS"
+        "YOUTUBE",
+        "COMMENTS",
+        "MULTI_TENANT_SERVER"
       ],
-      "usersRank": 101,
+      "usersRank": 103,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -21217,11 +22017,19 @@
       "storeUrl": "https://apify.com/dz_omar/youtube-hashtag-extractor?fpr=smcx63",
       "icon": "/icons/youtube-hashtag-extractor.webp",
       "apifyCategories": [
-        "VIDEOS",
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "BUILD_AI_TRAINING_DATA",
+        "TRACK_TRENDS",
+        "EXTRACT_VIDEO_TRANSCRIPTS_AND_CAPTIONS",
         "SOCIAL_MEDIA",
-        "SEO_TOOLS"
+        "YOUTUBE",
+        "TRANSCRIPTS",
+        "VIDEOS",
+        "AI_TOOLS",
+        "SINGLE_TENANT_SERVER"
       ],
-      "usersRank": 4,
+      "usersRank": 5,
       "pricing": {
         "model": "FREE",
         "events": []
@@ -21370,11 +22178,14 @@
       "storeUrl": "https://apify.com/dz_omar/youtube-playlist-extractor?fpr=smcx63",
       "icon": "/icons/youtube-playlist-extractor.webp",
       "apifyCategories": [
-        "VIDEOS",
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "DOWNLOAD_AND_ARCHIVE_MEDIA",
         "SOCIAL_MEDIA",
-        "MCP_SERVERS"
+        "YOUTUBE",
+        "VIDEOS",
+        "RUN"
       ],
-      "usersRank": 541,
+      "usersRank": 562,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -21590,8 +22401,16 @@
       "storeUrl": "https://apify.com/dz_omar/Youtube-Scraper-Pro?fpr=smcx63",
       "icon": "/icons/youtube-scraper-pro.webp",
       "apifyCategories": [
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "BUILD_AI_TRAINING_DATA",
+        "EXTRACT_VIDEO_TRANSCRIPTS_AND_CAPTIONS",
+        "SOCIAL_MEDIA",
+        "YOUTUBE",
+        "SOCIAL_POSTS",
+        "TRANSCRIPTS",
         "VIDEOS",
-        "SEO_TOOLS"
+        "AI_TOOLS",
+        "RUN"
       ],
       "usersRank": 172,
       "pricing": {
@@ -21916,10 +22735,21 @@
       "storeUrl": "https://apify.com/dz_omar/youtube-shorts-trend-finder?fpr=smcx63",
       "icon": "/icons/youtube-shorts-trend-finder.webp",
       "apifyCategories": [
+        "GENERATE_LEADS",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "INFLUENCER_AND_CREATOR_OUTREACH",
+        "TRACK_TRENDS",
+        "ANALYZE_CREATOR_CONTENT_ENGAGEMENT",
+        "SPOT_VIRAL_CONTENT_AND_CREATORS",
         "SOCIAL_MEDIA",
-        "VIDEOS"
+        "YOUTUBE",
+        "PROFILES",
+        "SEARCH_RESULTS",
+        "SOCIAL_POSTS",
+        "VIDEOS",
+        "RUN"
       ],
-      "usersRank": 20,
+      "usersRank": 21,
       "pricing": {
         "model": "FREE",
         "events": []
@@ -22151,9 +22981,16 @@
       "storeUrl": "https://apify.com/dz_omar/youtube-subtitle-translator?fpr=smcx63",
       "icon": "/icons/youtube-subtitle-translator.webp",
       "apifyCategories": [
-        "VIDEOS",
-        "AUTOMATION",
-        "AI"
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "DEVELOPER_TOOLS",
+        "BUILD_AI_TRAINING_DATA",
+        "PROCESS_AND_CONVERT_MEDIA",
+        "EXTRACT_VIDEO_TRANSCRIPTS_AND_CAPTIONS",
+        "AI_AND_ML",
+        "SOCIAL_MEDIA",
+        "YOUTUBE",
+        "TRANSCRIPTS",
+        "SINGLE_TENANT_SERVER"
       ],
       "usersRank": 14,
       "pricing": {
@@ -22269,16 +23106,23 @@
       "slug": "youtube-transcript-metadata-extractor",
       "pageSlug": "youtube-transcript-metadata-extractor",
       "id": "yPVke6lPnfMmRZUX6",
-      "storeTitle": "Youtube Transcript",
-      "storeDescription": "🎥Extract complete transcripts with precise timestamps ⏱️ and comprehensive video metadata from any YouTube video —> ⚡Fast, reliable, and ready to use.",
+      "storeTitle": "🎬 YouTube Transcript & Metadata Extractor",
+      "storeDescription": "Extract YouTube transcripts with precise timestamps, complete video metadata and comments from any video, Shorts or youtu.be link. Clean text in JSON, CSV or Excel — or call it as a live API: one URL in, one JSON object out, built for AI agents and automations.",
       "storeUrl": "https://apify.com/dz_omar/youtube-transcript-metadata-extractor?fpr=smcx63",
       "icon": "/icons/youtube-transcript-metadata-extractor.webp",
       "apifyCategories": [
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "BUILD_AI_TRAINING_DATA",
+        "EXTRACT_VIDEO_TRANSCRIPTS_AND_CAPTIONS",
+        "SOCIAL_MEDIA",
+        "YOUTUBE",
+        "COMMENTS",
+        "TRANSCRIPTS",
         "VIDEOS",
-        "MCP_SERVERS",
-        "SOCIAL_MEDIA"
+        "AI_TOOLS",
+        "MULTI_TENANT_SERVER"
       ],
-      "usersRank": 1060,
+      "usersRank": 1063,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -22558,10 +23402,15 @@
       "storeUrl": "https://apify.com/dz_omar/zillow-scraper?fpr=smcx63",
       "icon": "/icons/zillow-scraper.webp",
       "apifyCategories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "BUILD_MARKET_DATASETS",
         "REAL_ESTATE",
-        "LEAD_GENERATION"
+        "ZILLOW",
+        "COMPANY_DATA",
+        "REAL_ESTATE_LISTINGS",
+        "RUN"
       ],
-      "usersRank": 87,
+      "usersRank": 88,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -23286,11 +24135,14 @@
       "storeUrl": "https://apify.com/dz_omar/zimmo-scraper?fpr=smcx63",
       "icon": "/icons/zimmo-scraper.webp",
       "apifyCategories": [
+        "GENERATE_LEADS",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
         "REAL_ESTATE",
-        "AUTOMATION",
-        "DEVELOPER_TOOLS"
+        "CONTACT_DETAILS",
+        "REAL_ESTATE_LISTINGS",
+        "RUN"
       ],
-      "usersRank": 29,
+      "usersRank": 31,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -23465,11 +24317,16 @@
       "storeUrl": "https://apify.com/dz_omar/zoom-scraper?fpr=smcx63",
       "icon": "/icons/zoom-scraper.webp",
       "apifyCategories": [
-        "AUTOMATION",
-        "DEVELOPER_TOOLS",
-        "VIDEOS"
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "BUILD_AI_TRAINING_DATA",
+        "DOWNLOAD_AND_ARCHIVE_MEDIA",
+        "EXTRACT_VIDEO_TRANSCRIPTS_AND_CAPTIONS",
+        "GENERIC_SCRAPERS",
+        "TRANSCRIPTS",
+        "VIDEOS",
+        "RUN"
       ],
-      "usersRank": 279,
+      "usersRank": 310,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [

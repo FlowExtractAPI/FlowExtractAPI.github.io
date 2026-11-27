@@ -29,7 +29,8 @@ const get = async (url) => {
   }
 };
 // "Idealista Scraper API 🏠 Any Search URL, No Result Cap & France" -> "Idealista Scraper API"
-const baseName = (t) => String(t || '').split(/\s[\p{Extended_Pictographic}☀-➿]|\s[|–—:]\s/u)[0].trim();
+// leading emoji ("🎬 YouTube Transcript…") is dropped first: pages never put emoji in the label/h1
+const baseName = (t) => String(t || '').replace(/^[\p{Extended_Pictographic}☀-➿️\s]+/u, '').split(/\s[\p{Extended_Pictographic}☀-➿]|\s[|–—:]\s/u)[0].trim();
 
 const list = (await get(`https://api.apify.com/v2/store?username=${OWNER}&limit=200`)).items;
 const now = {};

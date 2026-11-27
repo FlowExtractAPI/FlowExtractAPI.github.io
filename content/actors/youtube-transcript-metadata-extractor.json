@@ -1,6 +1,6 @@
 {
   "slug": "youtube-transcript-metadata-extractor",
-  "label": "YouTube Transcript Scraper",
+  "label": "YouTube Transcript & Metadata Extractor",
   "category": "video",
   "source": "YouTube",
   "sourceHub": "youtube",
@@ -11,7 +11,7 @@
     "youtube transcript extractor"
   ],
   "title": "YouTube Transcript Scraper: Timestamps & Video Metadata",
-  "h1": "YouTube Transcript Scraper",
+  "h1": "YouTube Transcript & Metadata Extractor",
   "metaDescription": "Extract full YouTube transcripts with precise timestamps plus video metadata from any YouTube video link, in bulk, as JSON or CSV.",
   "intro": "Paste YouTube video links and get the full transcript with precise timestamps plus the video's metadata, in bulk.",
   "useCases": [
@@ -55,7 +55,7 @@
     "tab": "YouTube transcripts"
   },
   "lastKeywordChange": "2026-11-13",
-  "updated": "2026-11-18",
+  "updated": "2026-11-27",
   "liveDemo": {
     "actor": "youtube-transcript",
     "label": "YouTube video link",
