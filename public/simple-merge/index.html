@@ -1,280 +1,238 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Simple Merge — Merge multiple Google Docs&trade; into one</title>
-  <meta name="description" content="Combine multiple Google Docs&trade; — plus Word, ODT, RTF, Markdown, HTML, text and PDF files — into a single document. Page breaks, headings, PDF/Word export. Your files are never stored.">
-  <link rel="canonical" href="https://flowextractapi.com/simple-merge/">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%231a73e8'/%3E%3Cpath fill='%23fff' d='M7 6h6l4 4v8a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1zm5 1.5V10h2.5z'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css">
-
-  <!-- Open Graph (helps the Marketplace/review + link previews) -->
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Simple Merge — Merge multiple Google Docs&trade; into one">
-  <meta property="og:description" content="Combine Google Docs&trade; and 7 other file types into one document. Page breaks, headings, PDF/Word export. Your files are never stored.">
-  <meta property="og:url" content="https://flowextractapi.com/simple-merge/">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simple Merge: combine Google Docs and Word files into one document</title>
+<meta name="description" content="A Google Docs add-on that merges many documents into one, in the order you choose. Page breaks, headings, document tabs, PDF and Word copies. Free plan, nothing stored.">
+<link rel="canonical" href="https://flowextractapi.com/simple-merge/">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="styles.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Simple Merge: many documents in, one Google Doc out">
+<meta property="og:description" content="Merge Google Docs, Word, PDF and five other file types into one document, from inside Google Docs.">
+<meta property="og:url" content="https://flowextractapi.com/simple-merge/">
+<meta property="og:image" content="https://flowextractapi.com/simple-merge/logo.png">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<!-- ══════════════ HEADER ══════════════ -->
-<header class="site">
+<header class="top">
   <div class="wrap">
-    <a class="brand" href="./">
-      <span class="mark">
-        <svg viewBox="0 0 24 24"><path d="M7 3h7l5 5v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm6 1.5V9h4.5z"/></svg>
-      </span>
-      Simple Merge
-    </a>
+    <a class="brand" href="./"><img src="logo.png" alt="" width="30" height="30">Simple Merge</a>
     <nav>
-      <a href="#features">Features</a>
       <a href="#how">How it works</a>
-      <a href="#formats">Formats</a>
-      <a href="#privacy">Privacy</a>
-      <!-- NOTE: no store button or store link here until the listing is approved.
-           Google review rejects placeholder links and unreleased-product wording,
-           which delays OAuth verification. Add the real listing URL only once live. -->
-      <a class="btn" href="#contact">Contact</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="privacy.html">Privacy</a>
+      <a class="button" href="https://workspace.google.com/marketplace/app/simple_merge/420048982649">Install</a>
     </nav>
   </div>
 </header>
 
-<!-- ══════════════ HERO ══════════════ -->
-<section class="hero">
-  <div class="wrap">
-    <span class="eyebrow">Add-on for Google Workspace™</span>
-    <h1>Merge multiple Google&nbsp;Docs™ into one</h1>
-    <p class="lead">
-      Combine documents in the exact order you want — with page breaks, headings, and a PDF or Word
-      copy — without leaving Google Docs™. Word, ODT, RTF, Markdown, HTML, text and PDF files work too.
-    </p>
-    <div class="cta-row">
-      <a class="btn" href="#how">
-        <svg viewBox="0 0 24 24"><path d="M12 2 2 7v10l10 5 10-5V7L12 2zm0 2.2 6.5 3.3L12 10.8 5.5 7.5 12 4.2z"/></svg>
-        See how it works
-      </a>
-      <a class="btn ghost" href="#features">Features</a>
+<main id="main">
+
+<section class="first">
+  <div class="wrap hero">
+    <div>
+      <p class="kicker">Add-on for Google Docs</p>
+      <h1>Many documents in.<br>One Google Doc out.</h1>
+      <p class="lede">Pick the files, put them in order, press <b>Merge</b>. Simple Merge copies each one into a single
+        document, with a page break and a heading where you want them, and can save a PDF or Word copy at the same time.</p>
+      <div class="actions">
+        <a class="button" href="https://workspace.google.com/marketplace/app/simple_merge/420048982649">Install from Google Workspace Marketplace</a>
+        <a class="button quiet" href="pricing.html">See pricing</a>
+      </div>
+      <p class="fine">Free plan. No separate account: it uses the Google account you're already signed in with.
+        Your documents are never stored on our side.</p>
     </div>
-    <p class="note">Free to start · No account or sign-up · Your documents are never stored on our servers</p>
+
+    <div class="merge-pic" aria-hidden="true">
+      <div class="sources">
+        <div class="src"><span class="ext">.gdoc</span><b>Chapter 1, draft</b><div class="line l"></div><div class="line m"></div><div class="line s"></div></div>
+        <div class="src"><span class="ext">.docx</span><b>Interview notes</b><div class="line m"></div><div class="line l"></div><div class="line s"></div></div>
+        <div class="src"><span class="ext">.pdf</span><b>Appendix B</b><div class="line l"></div><div class="line s"></div><div class="line m"></div></div>
+      </div>
+      <div class="arrow">&rarr;</div>
+      <div class="result">
+        <p class="doc-title">Report, full</p>
+        <h4>Chapter 1, draft</h4>
+        <div class="line l"></div><div class="line l"></div><div class="line m"></div>
+        <div class="pb"><span>page break</span></div>
+        <h4>Interview notes</h4>
+        <div class="line m"></div><div class="line l"></div><div class="line s"></div>
+        <div class="pb"><span>page break</span></div>
+        <h4>Appendix B</h4>
+        <div class="line l"></div><div class="line s"></div>
+        <div style="height:14px"></div>
+      </div>
+    </div>
   </div>
 </section>
 
-<!-- ══════════════ FEATURES ══════════════ -->
+<section id="how">
+  <div class="wrap how">
+    <div class="dialog" role="img" aria-label="The Simple Merge window inside Google Docs, with three documents queued">
+      <div class="bar">Simple Merge <span>&times;</span></div>
+      <div class="tabs"><span>Documentation</span><span>Support</span><span>Settings</span><span>License manager</span><span>Help</span></div>
+      <div class="body">
+        <fieldset>
+          <legend>Merge destination</legend>
+          <div class="opt"><span class="radio on"></span><span>Merge into a <b>new</b> Google Doc</span></div>
+          <div class="opt"><span class="radio"></span><span>Merge into the <b>current</b> document</span></div>
+        </fieldset>
+        <fieldset>
+          <legend>Merge options</legend>
+          <div class="opt"><span class="box on"></span><span>Add a <b>page break</b> before each document</span></div>
+          <div class="opt"><span class="box on"></span><span>Add each document's <b>name as a heading</b></span></div>
+          <div class="opt"><span class="box on"></span><span>Also save as <b>PDF</b></span></div>
+          <div class="opt"><span class="box"></span><span>Also save as <b>Word</b> (.docx)</span></div>
+        </fieldset>
+        <div class="list-h">DOCUMENTS TO MERGE <span><i>Sort A–Z</i><i>Reverse</i></span></div>
+        <ol>
+          <li><span class="n">1</span><span class="grip">⋮⋮</span><span class="t">Chapter 1, draft</span><span class="k">Google Doc</span></li>
+          <li><span class="n">2</span><span class="grip">⋮⋮</span><span class="t">Interview notes.docx</span><span class="k">Word</span></li>
+          <li><span class="n">3</span><span class="grip">⋮⋮</span><span class="t">Appendix B.pdf</span><span class="k">PDF</span></li>
+        </ol>
+        <div class="go"><span>Merge 3 documents</span></div>
+      </div>
+    </div>
+
+    <div>
+      <p class="kicker">How it works</p>
+      <h2>Four steps, all inside Google Docs</h2>
+      <ol class="steps">
+        <li><h3>Open it</h3><p>In any document: <b>Extensions &rarr; Simple Merge &rarr; Merge Multiple Docs into One</b>.</p></li>
+        <li><h3>Add your files</h3><p>Choose them from Drive, upload from your computer, or paste a link. Drag them into
+          order, or use Sort A–Z and Reverse.</p></li>
+        <li><h3>Set the options</h3><p>New document or the one you have open; page breaks; file names as headings;
+          flatten tabs or keep them; PDF and Word copies.</p></li>
+        <li><h3>Merge</h3><p>The new document opens in Drive. Your source files are only read, never changed.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
 <section id="features">
   <div class="wrap">
-    <div class="section-head">
-      <h2>Everything you need to combine documents</h2>
-      <p>Built to do one job well — merging — with the controls that actually matter.</p>
+    <div class="intro">
+      <p class="kicker">What it does</p>
+      <h2>Built for one job</h2>
+      <p>No AI, no templates, no workflow builder. It merges documents, and the options below are the ones people
+        actually asked for.</p>
     </div>
-    <div class="grid">
-      <div class="card">
-        <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 5h8v2H3V5zm0 4h8v2H3V9zm0 4h5v2H3v-2zm12-8h6v14h-6V5zm2 2v10h2V7h-2z"/></svg></div>
-        <h3>Merge in your exact order</h3>
-        <p>Add documents, then drag, sort A–Z, or reverse the list. The merged file follows your order precisely.</p>
-      </div>
-      <div class="card">
-        <div class="ic"><svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6V2zm0 6h4V4H6v4zm3 4h8v2H9v-2zm0 4h8v2H9v-2z"/></svg></div>
-        <h3>Eight input formats</h3>
-        <p>Google Docs&trade;, Word, OpenDocument, Rich Text, Markdown, HTML, plain text and PDF — converted automatically.</p>
-      </div>
-      <div class="card">
-        <div class="ic"><svg viewBox="0 0 24 24"><path d="M19 3H5v18h14V3zM7 7h10v2H7V7zm0 4h10v2H7v-2zm0 4h7v2H7v-2z"/></svg></div>
-        <h3>Page breaks &amp; headings</h3>
-        <p>Start each document on a fresh page, and turn each file's name into a real heading for a navigable outline.</p>
-      </div>
-      <div class="card">
-        <div class="ic"><svg viewBox="0 0 24 24"><path d="M14 2H6v20h12V8l-4-6zm-1 7V3.5L18.5 9H13zM8 13h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></div>
-        <h3>Save as PDF or Word</h3>
-        <p>Get a PDF or a real <b>.docx</b> copy alongside the merged Google Doc, with a one-click download.</p>
-      </div>
-      <div class="card">
-        <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 3h18v4H3V3zm0 6h11v4H3V9zm0 6h18v6H3v-6zm13-6h5v4h-5V9z"/></svg></div>
-        <h3>New doc or current doc</h3>
-        <p>Create a fresh document, or append the result to the one you already have open — your content stays intact.</p>
-      </div>
-      <div class="card">
-        <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 4h6v6H4V4zm0 10h6v6H4v-6zM14 4h6v6h-6V4zm0 10h6v6h-6v-6z"/></svg></div>
-        <h3>Preserve document tabs</h3>
-        <p>Flatten every tab into one, or keep each source tab as its own tab in the merged document.</p>
-      </div>
-      <div class="card">
-        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1 15-4-4 1.4-1.4L11 14.2l5.6-5.6L18 10l-7 7z"/></svg></div>
-        <h3>Nothing goes missing</h3>
-        <p>If a file can't be read, it's skipped and clearly marked in the result — the rest of the merge still succeeds.</p>
-      </div>
-      <div class="card">
-        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 1 3 5v6c0 5 3.8 9.7 9 11 5.2-1.3 9-6 9-11V5l-9-4zm0 10.9h7c-.5 4-3.2 7.5-7 8.7V12H5V6.3l7-3.1v8.7z"/></svg></div>
-        <h3>Private by design</h3>
-        <p>Documents are processed only to complete your merge, and never stored. See the <a href="privacy.html">privacy policy</a>.</p>
-      </div>
-      <div class="card">
-        <div class="ic"><svg viewBox="0 0 24 24"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg></div>
-        <h3>Fast, right where you work</h3>
-        <p>Runs inside Google Docs&trade; — no downloads, no copy-paste, no switching between windows.</p>
-      </div>
-    </div>
+    <dl class="facts">
+      <div><dt>Your order, exactly</dt><dd>Drag to reorder, sort A–Z, or reverse the list. The merged file follows it
+        line for line.</dd></div>
+      <div><dt>Eight file types</dt><dd>Google Docs, Word (.docx and .doc), OpenDocument, Rich Text, Markdown, HTML,
+        plain text and PDF. Non-Google files are converted first. PDFs keep their text, not their layout.</dd></div>
+      <div><dt>Page breaks and headings</dt><dd>Start each file on a new page, and turn each file name into a real
+        heading, so the merged document gets a clickable outline.</dd></div>
+      <div><dt>Document tabs</dt><dd>Flatten every source tab into one, or keep each tab as its own tab in the
+        result.</dd></div>
+      <div><dt>New document or the current one</dt><dd>Create a fresh file, or append to the document you have open.
+        Nothing already in it is removed.</dd></div>
+      <div><dt>PDF and Word copies</dt><dd>Tick a box and a PDF or a real .docx is saved next to the merged Google Doc,
+        with an optional automatic download.</dd></div>
+      <div><dt>Names and folders you choose</dt><dd>Set a default file name with <code>{date}</code> or
+        <code>{datetime}</code> in it, and a default Drive folder for every merge.</dd></div>
+      <div><dt>Nothing disappears quietly</dt><dd>If a file can't be read, or a piece of it can't be copied, the result
+        tells you which one. The rest of the merge still finishes.</dd></div>
+      <div><dt>Long merges keep going</dt><dd>Google stops add-on scripts after six minutes. Big merges are built in
+        slices, so a long job continues instead of failing at the limit.</dd></div>
+      <div><dt>Only the files you pick</dt><dd>The add-on never asks for access to your whole Drive. It sees the files
+        you select and the document you have open.</dd></div>
+    </dl>
   </div>
 </section>
 
-<!-- ══════════════ HOW IT WORKS ══════════════ -->
-<section id="how" class="soft">
+<section id="limits">
   <div class="wrap">
-    <div class="section-head">
-      <h2>Merge in four steps</h2>
-      <p>From a pile of documents to one clean file in under a minute.</p>
+    <div class="intro">
+      <p class="kicker">Limits</p>
+      <h2>The numbers, up front</h2>
+      <p>Some limits come from your plan. The others are Google's, and no plan can raise them.</p>
     </div>
-    <div class="steps">
-      <div class="step">
-        <div class="num">1</div>
-        <h3>Open the add-on</h3>
-        <p>In any Google Doc, choose <b>Extensions → Simple Merge</b>.</p>
-      </div>
-      <div class="step">
-        <div class="num">2</div>
-        <h3>Pick your documents</h3>
-        <p>Select from Drive, or upload from your computer — then set the order.</p>
-      </div>
-      <div class="step">
-        <div class="num">3</div>
-        <h3>Choose your options</h3>
-        <p>Page breaks, headings, new or current document, and PDF or Word output.</p>
-      </div>
-      <div class="step">
-        <div class="num">4</div>
-        <h3>Merge</h3>
-        <p>Your combined document opens in Drive, ready to share or download.</p>
-      </div>
+    <div class="scroll">
+    <table>
+      <thead><tr><th>Limit</th><th class="num">Free</th><th class="num">Personal</th><th class="num">Business</th></tr></thead>
+      <tbody>
+        <tr><td>Documents in one merge</td><td class="num">5</td><td class="num">20</td><td class="num">50</td></tr>
+        <tr><td>Merges per month</td><td class="num">10</td><td class="num">200</td><td class="num">2,000</td></tr>
+        <tr><td>Size of each source file (set by Google)</td><td class="num" colspan="3">8&nbsp;MB</td></tr>
+        <tr><td>Size of the merged document (set by Google)</td><td class="num" colspan="3">about 1.4 million characters, roughly 900 pages</td></tr>
+      </tbody>
+    </table>
     </div>
+    <p class="callout"><b>Launch offer:</b> while Simple Merge is new, the free plan is raised to <b>20 documents per
+      merge and 100 merges a month</b>. It will go back to the numbers above later; the add-on will say so first.</p>
+    <p><a href="pricing.html">Plans and prices &rarr;</a></p>
   </div>
 </section>
 
-<!-- ══════════════ FORMATS ══════════════ -->
-<section id="formats">
+<section id="privacy">
   <div class="wrap">
-    <div class="section-head">
-      <h2>Bring in almost any document</h2>
-      <p>Anything that isn't already a Google Doc is converted automatically before merging.</p>
+    <div class="intro">
+      <p class="kicker">Privacy</p>
+      <h2>We keep one number about you</h2>
+      <p>To apply the monthly limit, we count your merges against an anonymous Google account ID. That count (and your
+        plan, if you pay) is all we store.</p>
     </div>
-    <div class="chips">
-      <span class="chip"><b>Google Docs&trade;</b></span>
-      <span class="chip">Word <b>.docx / .doc</b></span>
-      <span class="chip">OpenDocument <b>.odt</b></span>
-      <span class="chip">Rich Text <b>.rtf</b></span>
-      <span class="chip">Markdown <b>.md</b></span>
-      <span class="chip"><b>HTML</b></span>
-      <span class="chip">Plain text <b>.txt</b></span>
-      <span class="chip"><b>PDF</b> (text)</span>
+    <div class="cols">
+      <div><h3>Read, not kept</h3><p>Your documents are read only while your merge runs. The content, the file names
+        and the result are not saved by us.</p></div>
+      <div><h3>No ads, no selling</h3><p>No advertising, no analytics trackers on this site, and your data is never
+        sold. Nobody reads your documents.</p></div>
+      <div><h3>Google's rules</h3><p>Use of Google user data follows the Google API Services User Data Policy,
+        including its Limited Use requirements.</p></div>
     </div>
+    <p style="margin-top:28px"><a href="privacy.html">Read the privacy policy &rarr;</a></p>
   </div>
 </section>
 
-<!-- ══════════════ PRIVACY ══════════════ -->
-<section id="privacy" class="soft">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Your documents stay yours</h2>
-      <p>Simple Merge is built to touch as little of your data as possible, and to keep none of it.</p>
-    </div>
-    <div class="pill-list">
-      <div class="pill">
-        <svg viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>
-        <div><b>Nothing is stored</b><span>Your files are read only to build the merge, then discarded. No document content is ever saved on our servers.</span></div>
-      </div>
-      <div class="pill">
-        <svg viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>
-        <div><b>Only the files you choose</b><span>The add-on can access the documents you explicitly select or open — not your whole Drive.</span></div>
-      </div>
-      <div class="pill">
-        <svg viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>
-        <div><b>No selling, no ads, no tracking</b><span>Your data is never sold or used for advertising, and no human ever reads your documents.</span></div>
-      </div>
-      <div class="pill">
-        <svg viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>
-        <div><b>Google's Limited Use policy</b><span>Use of Google user data follows the Google API Services User Data Policy, including the Limited Use requirements.</span></div>
-      </div>
-    </div>
-    <p style="text-align:center; margin-top:28px;">
-      <a class="btn ghost" href="privacy.html">Read the full privacy policy</a>
-    </p>
-  </div>
-</section>
-
-<!-- ══════════════ FAQ ══════════════ -->
 <section id="faq">
   <div class="wrap">
-    <div class="section-head"><h2>Frequently asked</h2></div>
+    <div class="intro"><p class="kicker">Questions</p><h2>Asked before</h2></div>
     <div class="faq">
-      <details>
-        <summary>Does it change my original documents?</summary>
-        <p>No. Your source files are only read. Merging always produces a <b>new</b> Google Doc — or, if you choose,
-        appends to the document you already have open without removing anything that's there.</p>
-      </details>
-      <details>
-        <summary>Are my documents stored anywhere?</summary>
-        <p>No. Files are processed only to complete the merge you asked for, and no document content is retained.
-        The only thing we keep is a small monthly counter of how many merges you've run, used to apply plan limits.
-        Full details are in the <a href="privacy.html">privacy policy</a>.</p>
-      </details>
-      <details>
-        <summary>Which file types can I merge?</summary>
-        <p>Google Docs&trade;, Microsoft Word (.docx and .doc), OpenDocument (.odt), Rich Text (.rtf), Markdown (.md),
-        HTML, plain text (.txt) and PDF. Non-Google files are converted automatically. For PDFs, the text is
-        recovered but the original page layout is not preserved.</p>
-      </details>
-      <details>
-        <summary>Can I export the result as Word or PDF?</summary>
-        <p>Yes. Tick the <b>Save as PDF</b> or <b>Save as Word</b> option and a copy is created alongside the merged
-        Google Doc, with a one-click download.</p>
-      </details>
-      <details>
-        <summary>What permissions does it ask for, and why?</summary>
-        <p>It requests access to the documents you select or open (to read and merge them), the ability to create the
-        merged file in your Drive, and permission to contact its own secure processing service. It does not request
-        access to your entire Drive. See the <a href="privacy.html">privacy policy</a> for the full list.</p>
-      </details>
+      <details><summary>Does it change my original documents?</summary>
+        <p>No. Source files are only read. The merge creates a new Google Doc, or adds to the end of the document you have
+        open if you choose that. Nothing in it is removed.</p></details>
+      <details><summary>Which file types can I merge?</summary>
+        <p>Google Docs, Word (.docx and .doc), OpenDocument (.odt), Rich Text (.rtf), Markdown (.md), HTML, plain text and
+        PDF. For PDFs the text comes across, but the page layout does not.</p></details>
+      <details><summary>Why does it ask for access to my Google Docs?</summary>
+        <p>To copy the documents you pick into the merged one with their formatting. Google's tools for doing that need the
+        Docs permission. It does not ask for your whole Drive; the privacy policy lists each permission and why.</p></details>
+      <details><summary>What happens when I reach my monthly limit?</summary>
+        <p>The add-on tells you, and your count resets on the 1st of the next month. You can also upgrade from
+        <b>License Manager</b> in the add-on's menu.</p></details>
+      <details><summary>Does it work in Google Sheets or Slides?</summary>
+        <p>Not yet. Today it merges documents into a Google Doc.</p></details>
+      <details><summary>Something went wrong with a merge. What do I send you?</summary>
+        <p>Email <a href="mailto:support@flowextractapi.com">support@flowextractapi.com</a> with roughly what you tried
+        (how many files, which types) and the message you saw. Please don't send the documents themselves unless we ask.</p></details>
     </div>
   </div>
 </section>
 
-<!-- ══════════════ CONTACT ══════════════
-     Deliberately NO install button and NO store link while the app is unpublished.
-     Google review rejects placeholder links and unreleased-product wording; they
-     delay OAuth verification. Add a real install link only after approval. -->
-<section id="contact" class="soft">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Questions?</h2>
-      <p>Simple Merge runs inside Google Docs™, under the <b>Extensions</b> menu.</p>
-    </div>
-    <p class="note" style="text-align:center;">
-      Get in touch at <a href="mailto:support@flowextractapi.com">support@flowextractapi.com</a>.
-    </p>
-  </div>
-</section>
+</main>
 
-<!-- ══════════════ FOOTER ══════════════ -->
-<footer class="site">
+<footer class="foot">
   <div class="wrap">
-    <a class="brand" href="./">
-      <span class="mark">
-        <svg viewBox="0 0 24 24"><path d="M7 3h7l5 5v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm6 1.5V9h4.5z"/></svg>
-      </span>
-      Simple Merge
-    </a>
-    <nav>
-      <a href="#features">Features</a>
-      <a href="#how">How it works</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="terms.html">Terms</a>
-      <a href="mailto:support@flowextractapi.com">Support</a>
-    </nav>
-    <div class="copy">
-      &copy; 2026 Simple Merge. An add-on for Google Workspace&trade;. Google Docs&trade;, Google Drive&trade; and
-      Google Workspace&trade; are trademarks of Google LLC. Simple Merge is not created, endorsed by,
-      or affiliated with Google LLC.
+    <div class="row">
+      <a class="brand" href="./"><img src="logo.png" alt="" width="30" height="30">Simple Merge</a>
+      <nav>
+        <a href="pricing.html">Pricing</a>
+        <a href="terms.html">Terms of service</a>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="refund.html">Refund policy</a>
+        <a href="mailto:support@flowextractapi.com">support@flowextractapi.com</a>
+      </nav>
     </div>
+    <p>Simple Merge is made by [[LEGAL NAME]], trading as FlowExtract API. Orders are processed by Paddle.com, our
+      merchant of record.</p>
+    <p>Google Docs, Google Drive and Google Workspace are trademarks of Google LLC. Simple Merge is not made, endorsed
+      by, or affiliated with Google.</p>
   </div>
 </footer>
-
 </body>
 </html>
