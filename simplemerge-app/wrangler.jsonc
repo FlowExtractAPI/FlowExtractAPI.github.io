@@ -1,0 +1,25 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  // simplemerge.app: the Simple Merge add-on's own domain (bought 2026-12-06, Cloudflare Registrar, same account as
+  // flowextractapi.com). Serves the SAME files as flowextractapi.com/simple-merge/ (one source: ../public/simple-merge),
+  // at the domain root. Separate Worker on purpose: nothing here can affect flowextractapi.com.
+  // Deploy: cd site/simplemerge-app && npx wrangler deploy   (from D:\, upper-case drive)
+  "account_id": "3f0ee85fc436f30b05dd07e986c87115",
+  "name": "simplemerge-site",
+  "main": "worker.js",
+  "compatibility_date": "2026-07-13",
+  "assets": {
+    "directory": "../public/simple-merge",
+    "binding": "ASSETS",
+    "html_handling": "none",
+    "not_found_handling": "none",
+    // Every request goes through worker.js first: www -> apex redirect, "/" -> index.html, README hidden.
+    "run_worker_first": true
+  },
+  "routes": [
+    { "pattern": "simplemerge.app", "custom_domain": true },
+    { "pattern": "www.simplemerge.app", "custom_domain": true }
+  ],
+  "workers_dev": false,
+  "preview_urls": false
+}
