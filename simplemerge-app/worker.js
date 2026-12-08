@@ -11,6 +11,12 @@ const notFound = () => new Response(
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    // Old home of these pages: flowextractapi.com/simple-merge/... (route in wrangler.jsonc). Everything there now
+    // lives at the simplemerge.app root, so send visitors and old links across permanently.
+    if (url.hostname.endsWith('flowextractapi.com')) {
+      const rest = url.pathname.replace(/^\/simple-merge/, '') || '/';
+      return Response.redirect('https://simplemerge.app' + rest + url.search, 301);
+    }
     if (url.hostname.startsWith('www.')) {
       url.hostname = url.hostname.slice(4);
       return Response.redirect(url.toString(), 301);

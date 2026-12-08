@@ -18,7 +18,10 @@
   },
   "routes": [
     { "pattern": "simplemerge.app", "custom_domain": true },
-    { "pattern": "www.simplemerge.app", "custom_domain": true }
+    { "pattern": "www.simplemerge.app", "custom_domain": true },
+    // The pages' OLD address. More specific than the FlowExtract site's "flowextractapi.com/*" route, so only
+    // /simple-merge... reaches this Worker (worker.js 301s it to simplemerge.app). Rollback: delete this line + deploy.
+    { "pattern": "flowextractapi.com/simple-merge*", "zone_name": "flowextractapi.com" }
   ],
   "workers_dev": false,
   "preview_urls": false

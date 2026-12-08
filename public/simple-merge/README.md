@@ -1,5 +1,10 @@
 # Simple Merge — landing + legal pages
 
+> **Since 2026-12-08 these pages live at https://simplemerge.app/** (Worker `simplemerge-site`, folder `site/simplemerge-app/`).
+> Every `flowextractapi.com/simple-merge...` address now 301-redirects there (Worker route in that folder's wrangler.jsonc).
+> Google's consent screen, the Marketplace listing and the add-on all point at simplemerge.app. The notes below are history.
+
+
 **This folder is self-contained and unrelated to the FlowExtract API site.** It hosts
 the public pages that Google requires before it will approve the **Simple Merge**
 Google Workspace Add-on (a separate product whose code lives at
