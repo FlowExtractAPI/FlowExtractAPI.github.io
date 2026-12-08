@@ -34,11 +34,16 @@
         US dollars.</p>
     </div>
 
-    <div class="plans">
+    <div class="billing" role="group" aria-label="Billing period">
+      <button type="button" class="opt" data-period="monthly" aria-pressed="true">Monthly</button>
+      <button type="button" class="opt" data-period="yearly" aria-pressed="false">Yearly <span class="save">2 months free</span></button>
+    </div>
+
+    <div class="plans" data-period="monthly">
       <div class="plan">
         <h3>Free</h3>
         <p class="for">For trying it out and the occasional merge.</p>
-        <div class="price">$0</div>
+        <div class="price"><span class="amt">$0</span></div>
         <p class="yearly">No card needed.</p>
         <ul>
           <li><b>5</b> documents per merge</li>
@@ -50,10 +55,12 @@
       </div>
 
       <div class="plan pick">
+        <span class="badge">Most popular</span>
         <h3>Personal</h3>
         <p class="for">For one person who merges every week.</p>
-        <div class="price">$5 <small>/ month</small></div>
-        <p class="yearly">or $50 a year (two months free)</p>
+        <div class="price"><span class="amt" data-monthly="$5" data-yearly="$50">$5</span>
+          <small data-monthly="/ month" data-yearly="/ year">/ month</small></div>
+        <p class="yearly" data-monthly="or $50 a year (two months free)" data-yearly="$4.17 a month, billed yearly. You save $10.">or $50 a year (two months free)</p>
         <ul>
           <li><b>20</b> documents per merge</li>
           <li><b>200</b> merges a month</li>
@@ -67,8 +74,9 @@
       <div class="plan">
         <h3>Business</h3>
         <p class="for">For heavy users: big reports, books, case files.</p>
-        <div class="price">$12 <small>/ month</small></div>
-        <p class="yearly">or $120 a year (two months free)</p>
+        <div class="price"><span class="amt" data-monthly="$12" data-yearly="$120">$12</span>
+          <small data-monthly="/ month" data-yearly="/ year">/ month</small></div>
+        <p class="yearly" data-monthly="or $120 a year (two months free)" data-yearly="$10 a month, billed yearly. You save $24.">or $120 a year (two months free)</p>
         <ul>
           <li><b>50</b> documents per merge</li>
           <li><b>600</b> merges a month</li>
@@ -148,5 +156,30 @@
       by, or affiliated with Google.</p>
   </div>
 </footer>
+<script>
+// Monthly / yearly switch. Without JavaScript the page shows monthly prices with
+// the yearly price written underneath, so nothing is hidden.
+(function () {
+  var plans = document.querySelector('.plans'), opts = document.querySelectorAll('.billing .opt');
+  function show(period) {
+    plans.setAttribute('data-period', period);
+    opts.forEach(function (o) { o.setAttribute('aria-pressed', String(o.dataset.period === period)); });
+    plans.querySelectorAll('[data-' + period + ']').forEach(function (el) {
+      el.textContent = el.getAttribute('data-' + period);
+      el.classList.remove('flip'); void el.offsetWidth; el.classList.add('flip');
+    });
+    try { history.replaceState(null, '', period === 'yearly' ? '#yearly' : location.pathname); } catch (e) {}
+  }
+  opts.forEach(function (o) { o.addEventListener('click', function () { show(o.dataset.period); }); });
+  document.querySelector('.billing').addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+      var next = e.key === 'ArrowRight' ? 'yearly' : 'monthly';
+      show(next); document.querySelector('.billing [data-period="' + next + '"]').focus();
+    }
+  });
+  if (location.hash === '#yearly') show('yearly');
+  document.documentElement.classList.add('js');
+})();
+</script>
 </body>
 </html>
