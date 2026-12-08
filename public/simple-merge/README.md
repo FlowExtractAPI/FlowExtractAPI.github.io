@@ -71,7 +71,7 @@ Policy **Limited Use** statement.
   unchanged (see "Moving to a real domain" below).
 - **Static, no backend.** A review landing page needs no server. The add-on's own
   Cloud Run backend is wired inside the add-on, not to this page.
-- **Contact email:** `support@flowextractapi.com` (the existing site contact). Change
+- **Contact email:** `support@simplemerge.app` (the existing site contact). Change
   it in all HTML files if the add-on should use a different support address.
 
 ---
