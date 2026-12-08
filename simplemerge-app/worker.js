@@ -18,6 +18,9 @@ export default {
     let path = url.pathname.replace(/\/+$/, '') || '/';
     if (SHORT[path]) return Response.redirect(new URL(SHORT[path] + url.search, url).toString(), 301);
     if (path === '/' || path === '/index.html') path = '/index.html';
+    // Paddle's default payment link. Served in place (no redirect): Paddle appends ?_ptxn=txn_… to it,
+    // and the page reads that from its own address.
+    if (path === '/pay') path = '/pay.html';
     if (HIDDEN.has(path)) return notFound();
     const res = await env.ASSETS.fetch(new Request(new URL(path, url), request));
     return res.status === 404 ? notFound() : res;

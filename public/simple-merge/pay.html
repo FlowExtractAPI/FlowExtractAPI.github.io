@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout: Simple Merge</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .pay { max-width: 34em; padding: 72px 24px 96px; }
+  .pay h1 { margin-top: 0; }
+  .pay [hidden] { display: none; }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="logo.png" alt="" width="30" height="30">Simple Merge</a>
+    <nav>
+      <a href="pricing.html">Pricing</a>
+      <a href="refund.html">Refund policy</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap pay">
+  <!-- Paddle.js opens the checkout over this page by itself when the address carries ?_ptxn=. -->
+  <section id="s-loading">
+    <h1>Opening checkout…</h1>
+    <p class="lede">Your secure checkout from Paddle, our merchant of record, will appear in a moment.</p>
+  </section>
+
+  <section id="s-none" hidden>
+    <h1>Upgrade from inside Google Docs</h1>
+    <p class="lede">To buy a plan, open a document and go to <b>Extensions → Simple Merge → License Manager</b>.
+      The plan is tied to the Google account you use there.</p>
+    <p><a class="button quiet" href="pricing.html">See the plans</a></p>
+  </section>
+
+  <section id="s-done" hidden>
+    <h1>Thank you, you're all set</h1>
+    <p class="lede">Your payment went through. Your new plan switches on within a minute: close this tab and
+      reopen <b>License Manager</b> in Google Docs to see it.</p>
+    <p class="small">Paddle emails your receipt. It has a link to manage or cancel your subscription, and you can get
+      a full refund within 14 days (<a href="refund.html">refund policy</a>).</p>
+  </section>
+
+  <section id="s-closed" hidden>
+    <h1>Checkout closed</h1>
+    <p class="lede">Nothing was charged. You can close this tab, or start again from <b>License Manager</b> in Google
+      Docs.</p>
+  </section>
+
+  <section id="s-error" hidden>
+    <h1>The checkout could not load</h1>
+    <p class="lede">Please close this tab and try again from <b>License Manager</b> in Google Docs. If it keeps
+      happening, email <a href="mailto:support@flowextractapi.com">support@flowextractapi.com</a>.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Simple Merge is made and run by FlowExtract API. Orders are processed by Paddle.com, our
+      merchant of record.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<script>
+  (function () {
+    function show(id) {
+      ['s-loading', 's-none', 's-done', 's-closed', 's-error'].forEach(function (s) {
+        document.getElementById(s).hidden = (s !== id);
+      });
+    }
+    // Only checkouts started by our server carry a transaction id; anything else has nothing to pay for.
+    if (!/[?&]_ptxn=txn_/.test(location.search)) { show('s-none'); return; }
+    if (!window.Paddle) { show('s-error'); return; }
+
+    var completed = false;
+    try {
+      // Client-side token: public by design. It can only open checkouts, never read or change the account.
+      Paddle.Initialize({
+        token: 'live_7effd5bf46a7e3b57e110f02bd5',
+        checkout: { settings: { displayMode: 'overlay', theme: 'light', locale: 'en' } },
+        eventCallback: function (ev) {
+          if (!ev || !ev.name) return;
+          if (ev.name === 'checkout.loaded') show('s-loading');
+          if (ev.name === 'checkout.completed') { completed = true; show('s-done'); }
+          if (ev.name === 'checkout.closed') show(completed ? 's-done' : 's-closed');
+          if (ev.name === 'checkout.error') show('s-error');
+        }
+      });
+    } catch (e) {
+      show('s-error');
+    }
+  })();
+</script>
+</body>
+</html>
