@@ -74,7 +74,8 @@
       <tr><th>Authorization tokens</th><td>Short-lived Google tokens that authorize the add-on to act on your behalf for
         the duration of a single request. These are used transiently and are never stored.</td></tr>
       <tr><th>Problem reports you send</th><td>Only if you use <b>Report a problem</b>: the category and message you type,
-        an optional reply-to email, an optional PNG screenshot you attach, and technical context (add-on version, which
+        the email address we should reply to, up to three PNG or JPEG screenshots you choose to attach (we remove hidden
+        image data such as camera and location details before storing them), and technical context (add-on version, which
         screen, the last error message, browser and time zone). For paid plans we add the billing email Paddle holds, so
         we can answer billing questions.</td></tr>
     </table>
@@ -86,7 +87,9 @@
       <tr><th>See, create and delete only the files you use with this app (<code>drive.file</code>)</th><td>To create
         the merged file and any PDF/Word copy, to save into a folder you pick, and to handle files you upload or select
         through the picker, including reading the spreadsheets you pick and writing the merged spreadsheet with the
-        Google Sheets API.</td></tr>
+        Google Sheets API. If you choose to put the result into an existing spreadsheet, the add-on writes only to that
+        one file: the open spreadsheet after you press <b>Allow access to this spreadsheet</b>, or one you pick. It
+        adds a new tab or new rows below the data and does not change what is already there.</td></tr>
       <tr><th>Sign in (openid) and connect to an external service</th><td>To identify your account for usage limits, and
         to securely contact the add-on's own processing service.</td></tr>
       <tr><th>Display and run within Google Docs and Google Sheets</th><td>To show the add-on's interface inside the
@@ -124,7 +127,7 @@
       <tr><th>What is <em>not</em> stored</th><td>Your document content, file names, the merged output, your
         authorization tokens, your card or bank details, or any browsing or behavioural profile.</td></tr>
       <tr><th>Problem reports</th><td>If you send one, it is stored in our Google Cloud project (Firestore), copied to
-        a private support spreadsheet only we can open, and any screenshot is kept in a private Cloud Storage bucket.
+        a private support spreadsheet only we can open, and any screenshots are kept in a private Cloud Storage bucket.
         A screenshot only contains what you chose to attach.</td></tr>
     </table>
     <p>These web pages set no cookies and load no analytics or tracking scripts. The one exception is the

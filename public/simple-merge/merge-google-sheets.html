@@ -56,6 +56,7 @@
       <li><a href="#how">Stack rows options</a></li>
       <li><a href="#tabs">Choose tabs</a></li>
       <li><a href="#merge">Preview and merge</a></li>
+      <li><a href="#into">Into a spreadsheet you already have</a></li>
       <li><a href="#copy">Copy tabs mode</a></li>
       <li><a href="#cases">Common jobs</a></li>
       <li><a href="#limits">Limits</a></li>
@@ -149,6 +150,19 @@
         alt="Merged spreadsheet with a bold frozen header, a Source file column, dates and currency formats kept">
     </figure>
 
+    <h2 id="into">Put the result into a spreadsheet you already have</h2>
+    <p>Under <b>Result</b>, <b>Put the result in</b> offers three places: <b>A new spreadsheet</b> (the default),
+      <b>This spreadsheet</b>, or <b>Another spreadsheet</b> that you choose in the picker. Into an existing spreadsheet
+      the result goes either:</p>
+    <ul>
+      <li><b>As a new tab</b>, named as you like. The tabs already there are not touched.</li>
+      <li><b>Below the data in a tab</b> you choose. Columns are matched by header name; a column the tab does not have
+        yet is added on the right. Rows already in the tab are not changed.</li>
+    </ul>
+    <p>To use <b>This spreadsheet</b>, first press <b>Allow access to this spreadsheet</b> in the Simple Merge side
+      panel. Google then gives the add-on access to that one file only. Excel, CSV and PDF copies are only made when
+      the result is a new spreadsheet.</p>
+
     <h2 id="copy">Other mode: copy tabs into one spreadsheet</h2>
     <p>Choose <b>Copy tabs into one spreadsheet</b> when each tab should stay exactly as it is. Formatting, colours,
       merged cells, column widths and formulas are kept, and each copied tab is named "file - tab".</p>
@@ -170,6 +184,9 @@
     <p>Upload the CSV files in the picker and stack them. Tick "Remove duplicate rows" if the exports overlap.</p>
     <h3>Put several finished reports in one file to share</h3>
     <p>Use Copy tabs, so each report keeps its own layout.</p>
+    <h3>Add this week's exports to a master sheet</h3>
+    <p>Open the master sheet, choose <b>This spreadsheet</b> and <b>Below the data in tab</b>, then pick the new files.
+      Each week's rows land under the old ones, in the right columns.</p>
 
     <h2 id="limits">Limits</h2>
     <table>
@@ -182,7 +199,8 @@
 
     <h2 id="faq">Questions</h2>
     <h3>Does it change my original spreadsheets?</h3>
-    <p>No. Source files are only read. The merge always creates a new spreadsheet.</p>
+    <p>No. Source files are only read. The result is a new spreadsheet, unless you choose to put it into one you
+      already have; then only a new tab or new rows below the data are added.</p>
     <h3>Are formulas kept?</h3>
     <p>In Copy tabs mode, yes. In Stack rows mode the result holds the values your formulas showed, so the merged table
       does not break when rows move.</p>
