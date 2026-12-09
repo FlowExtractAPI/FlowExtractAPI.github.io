@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to merge Google Sheets into one (and Excel or CSV files) | Simple Merge</title>
+<meta name="description" content="Combine several Google Sheets, Excel and CSV files into one spreadsheet. Stack rows into one table with columns matched by header name, or copy every tab into one file. Step-by-step with screenshots.">
+<link rel="canonical" href="https://simplemerge.app/merge-google-sheets.html">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="styles.css">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to merge Google Sheets into one spreadsheet">
+<meta property="og:description" content="Stack rows from many sheets into one table, or copy every tab into one file. Works with Excel and CSV too.">
+<meta property="og:url" content="https://simplemerge.app/merge-google-sheets.html">
+<meta property="og:image" content="https://simplemerge.app/img/sheets-5-result.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to merge several Google Sheets into one",
+  "description": "Combine Google Sheets, Excel and CSV files into one spreadsheet with the Simple Merge add-on.",
+  "image": "https://simplemerge.app/img/sheets-5-result.webp",
+  "tool": [{"@type": "HowToTool", "name": "Simple Merge add-on for Google Sheets"}],
+  "step": [
+    {"@type": "HowToStep", "name": "Open Simple Merge", "text": "In any Google Sheet, open Extensions, Simple Merge, Open Simple Merge.", "url": "https://simplemerge.app/merge-google-sheets.html#open"},
+    {"@type": "HowToStep", "name": "Pick the spreadsheets", "text": "Click Select spreadsheets and tick the files, or upload Excel or CSV files.", "image": "https://simplemerge.app/img/sheets-1-pick-files.webp", "url": "https://simplemerge.app/merge-google-sheets.html#pick"},
+    {"@type": "HowToStep", "name": "Choose how to merge", "text": "Stack rows into one table, or copy tabs into one spreadsheet. Set header matching, a source column, empty rows, duplicates and sorting.", "image": "https://simplemerge.app/img/sheets-2-stack-options.webp", "url": "https://simplemerge.app/merge-google-sheets.html#how"},
+    {"@type": "HowToStep", "name": "Choose the tabs", "text": "Untick tabs you do not want, and add a range if you only need part of a tab.", "image": "https://simplemerge.app/img/sheets-3-tabs.webp", "url": "https://simplemerge.app/merge-google-sheets.html#tabs"},
+    {"@type": "HowToStep", "name": "Preview and merge", "text": "Press Preview to check the first rows, then Merge. The new spreadsheet opens with one click.", "image": "https://simplemerge.app/img/sheets-4-preview.webp", "url": "https://simplemerge.app/merge-google-sheets.html#merge"}
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="logo.png" alt="" width="30" height="30">Simple Merge</a>
+    <nav>
+      <a href="merge-google-docs.html">Merge Docs</a>
+      <a href="merge-google-sheets.html" aria-current="page">Merge Sheets</a>
+      <a href="pricing.html">Pricing</a>
+      <a class="button" href="https://workspace.google.com/marketplace/app/simple_merge/420048982649">Install</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap doc">
+  <aside>
+    <p>On this page</p>
+    <ol>
+      <li><a href="#which">Which mode do I need?</a></li>
+      <li><a href="#open">Open the add-on</a></li>
+      <li><a href="#pick">Pick the files</a></li>
+      <li><a href="#how">Stack rows options</a></li>
+      <li><a href="#tabs">Choose tabs</a></li>
+      <li><a href="#merge">Preview and merge</a></li>
+      <li><a href="#copy">Copy tabs mode</a></li>
+      <li><a href="#cases">Common jobs</a></li>
+      <li><a href="#limits">Limits</a></li>
+      <li><a href="#faq">Questions</a></li>
+    </ol>
+  </aside>
+
+  <article>
+    <h1>How to merge Google Sheets into one spreadsheet</h1>
+    <p class="updated">Works with Google Sheets, Excel (.xlsx, .xls), OpenDocument (.ods), CSV and TSV</p>
+
+    <div class="summary"><p>In short: open <b>Simple Merge</b> from the Extensions menu in Google Sheets, pick the files,
+      choose <b>Stack rows</b> (one long table) or <b>Copy tabs</b> (every tab side by side in one file), press
+      <b>Preview</b>, then <b>Merge</b>. Your source files are only read, never changed.</p></div>
+
+    <h2 id="which">Which mode do I need?</h2>
+    <table>
+      <tr><th>You have…</th><td><b>You want…</b></td><td><b>Use</b></td></tr>
+      <tr><th>One sheet per month, region, store or person, with the same kind of columns</th><td>One table with every
+        row, ready for a pivot table, chart or filter</td><td><b>Stack rows</b></td></tr>
+      <tr><th>Exports from different tools where the columns are in a different order</th><td>Columns lined up by their
+        header name</td><td><b>Stack rows</b>, line up by header name</td></tr>
+      <tr><th>Several reports with their own layout, colours, merged cells and formulas</th><td>All of them in one file,
+        each on its own tab, untouched</td><td><b>Copy tabs</b></td></tr>
+      <tr><th>A folder of CSV or Excel exports</th><td>One Google Sheet</td><td><b>Stack rows</b> (or Copy tabs to keep
+        them apart)</td></tr>
+    </table>
+
+    <figure>
+      <img src="img/sheets-0-sources.webp" width="1200" height="696" loading="lazy"
+        alt="A regional sales spreadsheet with Order ID, Date, Customer, Product, Amount, Qty and Channel columns">
+      <figcaption>The example below starts with three files like this one (North, South, West). Their columns are not
+        all in the same order, and only one of them has a Channel column.</figcaption>
+    </figure>
+
+    <h2 id="open">1. Open Simple Merge in Google Sheets</h2>
+    <p>Install Simple Merge from the <a href="https://workspace.google.com/marketplace/app/simple_merge/420048982649">Google
+      Workspace Marketplace</a>, then open any spreadsheet and choose <b>Extensions → Simple Merge → Open Simple
+      Merge</b>. You can also click the Simple Merge icon in the right-hand side panel. The same add-on works in Google
+      Docs; it shows the spreadsheet options when you open it from a sheet.</p>
+
+    <h2 id="pick">2. Pick the spreadsheets to merge</h2>
+    <p>Click <b>Select spreadsheets</b>. The Google picker shows only spreadsheet files. Tick several at once, search by
+      name, or use the <b>Upload</b> tab to add Excel and CSV files from your computer. Files that are not Google Sheets
+      are converted for the merge and the temporary copy is deleted straight after.</p>
+    <figure>
+      <img src="img/sheets-1-pick-files.webp" width="1200" height="661" loading="lazy"
+        alt="Google Drive picker inside Simple Merge with three regional sales spreadsheets selected">
+    </figure>
+
+    <h2 id="how">3. Stack rows: choose the table options</h2>
+    <p><b>Stack rows into one table</b> puts the rows of every tab one under the other. The options decide how the
+      columns line up and what gets cleaned up on the way:</p>
+    <ul>
+      <li><b>The first row of each tab is a header.</b> Leave it ticked for normal tables; the header is written once at
+        the top of the result.</li>
+      <li><b>Line up columns by header name.</b> "Amount", "amount" and "Amount " count as the same column, and the
+        order of columns in each file does not matter. Choose <i>by position</i> if your files have no headers.</li>
+      <li><b>Columns to keep.</b> Every column found in any file, or only the first file's columns.</li>
+      <li><b>Add a source column.</b> Adds the file name, the tab name, or both to every row, so you always know where a
+        row came from.</li>
+      <li><b>Skip empty rows</b> and <b>Remove duplicate rows</b>.</li>
+      <li><b>Sort by</b> any column, A → Z or Z → A, or keep the file order.</li>
+    </ul>
+    <figure>
+      <img src="img/sheets-2-stack-options.webp" width="1200" height="661" loading="lazy"
+        alt="Stack rows mode with header matching, source column, skip empty rows, remove duplicates and sort options">
+    </figure>
+
+    <h2 id="tabs">4. Choose the tabs (and a range if you need one)</h2>
+    <p>Every file you add lists its tabs. Untick the ones to leave out, for example a "Notes" or "Summary" tab. If the
+      data sits in one part of a tab, type a range such as <code>A1:F200</code>; leave it empty to take everything.
+      Use the arrows, <b>Sort A–Z</b> or <b>Reverse</b> to set the file order.</p>
+    <figure>
+      <img src="img/sheets-3-tabs.webp" width="1200" height="661" loading="lazy"
+        alt="Each selected spreadsheet with its tabs ticked and an optional range field">
+    </figure>
+
+    <h2 id="merge">5. Preview, then merge</h2>
+    <p><b>Preview</b> shows how many rows and columns the result will have and its first rows, before anything is
+      created. Previews are free and do not count toward your monthly merges. When it looks right, press <b>Merge</b>.</p>
+    <figure>
+      <img src="img/sheets-4-preview.webp" width="1200" height="661" loading="lazy"
+        alt="Preview of 21 rows by 8 columns from 3 tabs, with a Source file column on the left">
+    </figure>
+    <p>The new spreadsheet is saved in your Drive (in a "Merged output" folder you can change in Settings). The header
+      stays bold and frozen, and dates, currency and number formats come across as they were. You can also save an
+      Excel, CSV or PDF copy at the same time.</p>
+    <figure>
+      <img src="img/sheets-5-result.webp" width="1200" height="661" loading="lazy"
+        alt="Merged spreadsheet with a bold frozen header, a Source file column, dates and currency formats kept">
+    </figure>
+
+    <h2 id="copy">Other mode: copy tabs into one spreadsheet</h2>
+    <p>Choose <b>Copy tabs into one spreadsheet</b> when each tab should stay exactly as it is. Formatting, colours,
+      merged cells, column widths and formulas are kept, and each copied tab is named "file - tab".</p>
+    <figure>
+      <img src="img/sheets-6-copy-tabs.webp" width="1200" height="661" loading="lazy"
+        alt="Copy tabs mode selected, with the name for the new spreadsheet">
+    </figure>
+    <figure>
+      <img src="img/sheets-7-copy-tabs-result.webp" width="1200" height="661" loading="lazy"
+        alt="One spreadsheet with tabs named Sales - North - November, Sales - South - November and Sales - West - November">
+    </figure>
+
+    <h2 id="cases">Common jobs</h2>
+    <h3>Combine monthly reports into one yearly table</h3>
+    <p>Add the twelve monthly files, choose Stack rows, add a source column with the file name, and sort by date.</p>
+    <h3>Merge sales from several regions, stores or team members</h3>
+    <p>Stack rows with "line up by header name" so it does not matter who put which column first.</p>
+    <h3>Turn a pile of CSV exports into one Google Sheet</h3>
+    <p>Upload the CSV files in the picker and stack them. Tick "Remove duplicate rows" if the exports overlap.</p>
+    <h3>Put several finished reports in one file to share</h3>
+    <p>Use Copy tabs, so each report keeps its own layout.</p>
+
+    <h2 id="limits">Limits</h2>
+    <table>
+      <tr><th>Plan</th><td><b>Files per merge</b></td><td><b>Tabs per merge</b></td><td><b>Cells in the result</b></td><td><b>Merges a month</b></td></tr>
+      <tr><th>Free</th><td>5</td><td>20</td><td>50,000</td><td>10</td></tr>
+      <tr><th>Personal</th><td>20</td><td>100</td><td>1,000,000</td><td>200</td></tr>
+      <tr><th>Business</th><td>50</td><td>200</td><td>2,000,000</td><td>600</td></tr>
+    </table>
+    <p>Docs and Sheets merges share the same monthly count. See <a href="pricing.html">pricing</a>.</p>
+
+    <h2 id="faq">Questions</h2>
+    <h3>Does it change my original spreadsheets?</h3>
+    <p>No. Source files are only read. The merge always creates a new spreadsheet.</p>
+    <h3>Are formulas kept?</h3>
+    <p>In Copy tabs mode, yes. In Stack rows mode the result holds the values your formulas showed, so the merged table
+      does not break when rows move.</p>
+    <h3>What if one file has a column the others don't?</h3>
+    <p>With "every column found in any file", the column is added and the rows from other files are left empty there.
+      With "only the first file's columns", any column the first file does not have is left out.</p>
+    <h3>Does it need access to my whole Drive?</h3>
+    <p>No. It only opens the files you pick in the picker. The <a href="privacy.html">privacy policy</a> lists each
+      permission and why.</p>
+    <h3>Does it keep my data?</h3>
+    <p>No. The cells pass through our service only while your merge runs; nothing of your spreadsheet content is
+      stored.</p>
+
+    <p><a class="button" href="https://workspace.google.com/marketplace/app/simple_merge/420048982649">Install Simple Merge</a>
+      &nbsp; <a href="merge-google-docs.html">Merging documents instead? See the Google Docs guide →</a></p>
+  </article>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="row">
+      <a class="brand" href="./"><img src="logo.png" alt="" width="30" height="30">Simple Merge</a>
+      <nav>
+        <a href="merge-google-docs.html">Merge Google Docs</a>
+        <a href="merge-google-sheets.html">Merge Google Sheets</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="terms.html">Terms of service</a>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="refund.html">Refund policy</a>
+        <a href="mailto:support@simplemerge.app">support@simplemerge.app</a>
+      </nav>
+    </div>
+    <p>Simple Merge is an independent product. Orders are processed by Paddle.com, our merchant of record.</p>
+    <p>Google Docs, Google Sheets, Google Drive and Google Workspace are trademarks of Google LLC. Simple Merge is not
+      made, endorsed by, or affiliated with Google.</p>
+  </div>
+</footer>
+</body>
+</html>

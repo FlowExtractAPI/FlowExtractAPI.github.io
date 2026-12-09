@@ -243,6 +243,18 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 @media (max-width: 860px) { .doc { grid-template-columns: 1fr; gap: 24px; padding-top: 32px; }
   .doc > * { min-width: 0; } .doc aside { position: static; } }
 
+/* ── Guide pages: screenshots ────────────────────────── */
+.doc figure { margin: 18px 0 26px; }
+.doc figure img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 8px; }
+.doc figcaption { margin-top: 8px; font-size: 14px; color: var(--ink-2); }
+.guides { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
+.guides a.card { display: block; border: 1px solid var(--rule); border-radius: 10px; padding: 0 0 18px; color: inherit; text-decoration: none; overflow: hidden; }
+.guides a.card:hover { border-color: var(--rule-2); }
+.guides img { display: block; width: 100%; height: auto; border-bottom: 1px solid var(--rule); }
+.guides h3 { margin: 16px 20px 6px; font-size: 19px; }
+.guides p { margin: 0 20px; color: var(--ink-2); font-size: 15px; }
+@media (max-width: 820px) { .guides { grid-template-columns: 1fr; } }
+
 /* ── Footer ──────────────────────────────────────────── */
 .foot { border-top: 1px solid var(--rule); padding: 40px 0 48px; font-size: 14px; color: var(--muted); }
 .foot .row { display: flex; gap: 40px; flex-wrap: wrap; justify-content: space-between; margin-bottom: 24px; }

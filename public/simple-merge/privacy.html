@@ -46,7 +46,7 @@
 
   <article>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: 8 December 2026</p>
+    <p class="updated">Last updated: 9 December 2026</p>
 
     <div class="summary"><p>In short: Simple Merge reads only the documents you choose, uses them only to produce the
       merged file you asked for, and <b>does not store your document content</b>. We never sell your data, show ads, or
@@ -62,16 +62,21 @@
     <h2 id="what">2. What data we access</h2>
     <p>The add-on accesses the minimum needed to do its job, and only when you actively use it:</p>
     <table>
-      <tr><th>The documents you select</th><td>Files you explicitly choose in the picker, paste as a link or ID, or the
-        document you currently have open. We read their content in order to merge them. We do <b>not</b> access files
+      <tr><th>The documents and spreadsheets you select</th><td>Files you explicitly choose in the picker, paste as a
+        link or ID, or the document you currently have open. We read their content (text and formatting, or cell values
+        and formats) in order to merge them. We do <b>not</b> access files
         you have not selected, and we do not have access to your entire Google Drive.</td></tr>
-      <tr><th>Files the add-on creates</th><td>The merged Google Doc (and any optional PDF or Word copy) is created in
-        your own Google Drive under your account.</td></tr>
+      <tr><th>Files the add-on creates</th><td>The merged Google Doc or Google Sheet (and any optional PDF, Word, Excel
+        or CSV copy) is created in your own Google Drive under your account.</td></tr>
       <tr><th>Your Google account identifier</th><td>A stable, pseudonymous account ID (the Google <code>sub</code>
         identifier) and email, obtained from Google when you use the add-on, used to identify your session and count
         your monthly usage against your plan.</td></tr>
       <tr><th>Authorization tokens</th><td>Short-lived Google tokens that authorize the add-on to act on your behalf for
         the duration of a single request. These are used transiently and are never stored.</td></tr>
+      <tr><th>Problem reports you send</th><td>Only if you use <b>Report a problem</b>: the category and message you type,
+        an optional reply-to email, an optional PNG screenshot you attach, and technical context (add-on version, which
+        screen, the last error message, browser and time zone). For paid plans we add the billing email Paddle holds, so
+        we can answer billing questions.</td></tr>
     </table>
     <p>The add-on requests these Google OAuth scopes, each for a specific purpose:</p>
     <table>
@@ -80,11 +85,12 @@
         assemble content with full formatting fidelity.</td></tr>
       <tr><th>See, create and delete only the files you use with this app (<code>drive.file</code>)</th><td>To create
         the merged file and any PDF/Word copy, to save into a folder you pick, and to handle files you upload or select
-        through the picker.</td></tr>
+        through the picker, including reading the spreadsheets you pick and writing the merged spreadsheet with the
+        Google Sheets API.</td></tr>
       <tr><th>Sign in (openid) and connect to an external service</th><td>To identify your account for usage limits, and
         to securely contact the add-on's own processing service.</td></tr>
-      <tr><th>Display and run within Google Docs</th><td>To show the add-on's interface inside the Google Docs
-        editor.</td></tr>
+      <tr><th>Display and run within Google Docs and Google Sheets</th><td>To show the add-on's interface inside the
+        Google Docs and Google Sheets editors.</td></tr>
     </table>
 
     <h2 id="use">3. How we use it</h2>
@@ -98,6 +104,7 @@
         after processing.</li>
       <li>To create the merged document, and any PDF or Word copy, in your Drive.</li>
       <li>To count how many merges you have run in the current month, so that plan limits can be applied fairly.</li>
+      <li>To answer and fix the problem reports you send us.</li>
       <li>To keep short operational logs (for example, that a merge succeeded or failed, and error messages) needed to
         run and troubleshoot the service. These logs do not contain your document content or file names.</li>
     </ul>
@@ -116,6 +123,9 @@
       <tr><th>Why</th><td>To enforce monthly usage limits and, for paid plans, to grant the limits you paid for.</td></tr>
       <tr><th>What is <em>not</em> stored</th><td>Your document content, file names, the merged output, your
         authorization tokens, your card or bank details, or any browsing or behavioural profile.</td></tr>
+      <tr><th>Problem reports</th><td>If you send one, it is stored in our Google Cloud project (Firestore), copied to
+        a private support spreadsheet only we can open, and any screenshot is kept in a private Cloud Storage bucket.
+        A screenshot only contains what you chose to attach.</td></tr>
     </table>
     <p>These web pages set no cookies and load no analytics or tracking scripts. The one exception is the
       checkout page (<code>simplemerge.app/pay</code>), which loads Paddle's checkout script so you can pay; what
@@ -149,8 +159,9 @@
     <h2 id="sharing">7. Sharing and service providers</h2>
     <p>We do not sell your data and do not share it for anyone else's marketing. We use these providers:</p>
     <table>
-      <tr><th>Google (Google Cloud, Drive, Docs APIs)</th><td>Hosts the processing service (Cloud Run), stores the account
-        record (Firestore), and performs the Drive and Docs operations you request, on our behalf.</td></tr>
+      <tr><th>Google (Google Cloud, Drive, Docs and Sheets APIs)</th><td>Hosts the processing service (Cloud Run), stores
+        the account record and problem reports (Firestore, Cloud Storage, a private Google Sheet), and performs the
+        Drive, Docs and Sheets operations you request, on our behalf.</td></tr>
       <tr><th>Paddle.com Market Ltd</th><td>Merchant of record for paid plans: takes payment, calculates and collects tax,
         issues invoices and refunds. Paddle processes your checkout data as an independent controller.</td></tr>
       <tr><th>Cloudflare</th><td>Serves these web pages. Like any web host, it handles the technical data of your visit
@@ -173,7 +184,8 @@
     <p>Document content is not retained at all. Monthly merge counts are kept only as long as needed to enforce limits.
       Paid-plan records are kept while your plan is active and afterwards for as long as tax and accounting rules
       require. Operational logs are kept for a limited period (about 30 days) for troubleshooting and security, then
-      deleted.</p>
+      deleted. Problem-report screenshots are deleted automatically after 180 days; the text of a report is kept for up
+      to 12 months after we close it, then deleted.</p>
     <p>You can stop all data processing at any time by removing the add-on from your Google account
       (<a href="https://myaccount.google.com/permissions">Google Account &rarr; Data &amp; privacy &rarr; Third-party
       apps &amp; services</a>). To ask us to delete your account record, email us using the details below.</p>
