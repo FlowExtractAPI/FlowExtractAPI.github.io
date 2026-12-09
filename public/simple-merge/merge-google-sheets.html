@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://simplemerge.app/merge-google-sheets.html">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="stylesheet" href="styles.css">
+<meta name="theme-color" content="#188038">
 <meta property="og:type" content="article">
 <meta property="og:title" content="How to merge Google Sheets into one spreadsheet">
 <meta property="og:description" content="Stack rows from many sheets into one table, or copy every tab into one file. Works with Excel and CSV too.">
@@ -31,16 +32,17 @@
 }
 </script>
 </head>
-<body>
+<body class="theme-sheets">
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top">
   <div class="wrap">
     <a class="brand" href="./"><img src="logo.png" alt="" width="30" height="30">Simple Merge</a>
-    <nav>
-      <a href="merge-google-docs.html">Merge Docs</a>
-      <a href="merge-google-sheets.html" aria-current="page">Merge Sheets</a>
+    <nav aria-label="Main">
+      <a href="merge-google-docs.html" class="nav-docs">Merge Docs</a>
+      <a href="merge-google-sheets.html" class="nav-sheets" aria-current="page">Merge Sheets</a>
       <a href="pricing.html">Pricing</a>
+      <a href="privacy.html">Privacy</a>
       <a class="button" href="https://workspace.google.com/marketplace/app/simple_merge/420048982649">Install</a>
     </nav>
   </div>
@@ -65,6 +67,7 @@
   </aside>
 
   <article>
+    <p class="chip">Google Sheets guide</p>
     <h1>How to merge Google Sheets into one spreadsheet</h1>
     <p class="updated">Works with Google Sheets, Excel (.xlsx, .xls), OpenDocument (.ods), CSV and TSV</p>
 
@@ -233,9 +236,10 @@
         <a href="mailto:support@simplemerge.app">support@simplemerge.app</a>
       </nav>
     </div>
-    <p>Simple Merge is an independent product. Orders are processed by Paddle.com, our merchant of record.</p>
-    <p>Google Docs, Google Sheets, Google Drive and Google Workspace are trademarks of Google LLC. Simple Merge is not
-      made, endorsed by, or affiliated with Google.</p>
+    <p>Simple Merge is an independent product. Orders are processed by Paddle.com, our
+      merchant of record.</p>
+    <p>Google Docs, Google Sheets, Google Drive and Google Workspace are trademarks of Google LLC. Simple Merge is not made, endorsed
+      by, or affiliated with Google.</p>
   </div>
 </footer>
 </body>

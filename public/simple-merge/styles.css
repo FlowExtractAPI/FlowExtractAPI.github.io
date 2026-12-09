@@ -22,7 +22,8 @@
 }
 
 * { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 84px; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 body {
   margin: 0;
   background: var(--paper);
@@ -38,18 +39,58 @@ code, kbd { font: .88em var(--mono); background: #f1efe7; border: 1px solid var(
 .skip { position: absolute; left: -999px; }
 .skip:focus { left: 12px; top: 12px; background: #fff; padding: 8px 12px; z-index: 99; }
 
-/* ── Top bar ─────────────────────────────────────────── */
-.top { border-bottom: 1px solid var(--rule); background: var(--paper); }
+/* ── Top bar: the same menu on every page, fixed to the top while you scroll ── */
+.top {
+  position: sticky; top: 0; z-index: 50;
+  border-bottom: 1px solid var(--rule);
+  background: var(--paper);
+  background: color-mix(in srgb, var(--top-bg, var(--paper)) 88%, transparent);
+  -webkit-backdrop-filter: saturate(1.4) blur(10px); backdrop-filter: saturate(1.4) blur(10px);
+}
+/* A soft shadow appears once the page has scrolled (no script: CSS scroll timeline where supported). */
+@supports (animation-timeline: scroll()) {
+  .top { animation: top-lift linear both; animation-timeline: scroll(); animation-range: 0 120px; }
+  @keyframes top-lift { to { box-shadow: 0 8px 24px -14px rgba(28,35,33,.35); } }
+}
 .top .wrap { display: flex; align-items: center; gap: 28px; height: 64px; }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-weight: 650; font-size: 17px; letter-spacing: -.01em; }
 .brand img { width: 30px; height: 30px; }
-.top nav { display: flex; gap: 22px; margin-left: auto; align-items: center; font-size: 15px; }
-.top nav a { color: var(--ink-2); text-decoration: none; }
-.top nav a:hover, .top nav a[aria-current] { color: var(--ink); text-decoration: underline; }
-@media (max-width: 640px) {
-  .top .wrap { height: auto; padding-top: 12px; padding-bottom: 12px; flex-wrap: wrap; gap: 10px; }
-  .top nav { margin-left: 0; gap: 16px; flex-wrap: wrap; }
-  .top nav .button { display: none; }
+.top nav { display: flex; gap: 6px; margin-left: auto; align-items: center; font-size: 15px; }
+.top nav a:not(.button) {
+  color: var(--ink-2); text-decoration: none; padding: 6px 12px; border-radius: 999px;
+  display: inline-flex; align-items: center; gap: 7px; white-space: nowrap;
+  transition: background .15s, color .15s;
+}
+.top nav a:not(.button):hover { background: rgba(28,35,33,.06); color: var(--ink); }
+.top nav a:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.top nav a[aria-current] { background: #ebe8de; color: var(--ink); font-weight: 600; }
+/* Each app keeps its own colour in the menu: Docs blue, Sheets green. */
+.top nav .nav-docs::before, .top nav .nav-sheets::before {
+  content: ""; width: 9px; height: 11px; border-radius: 2px; flex: none;
+}
+.top nav .nav-docs::before { background: #1a73e8; }
+.top nav .nav-sheets::before { background: #188038; }
+.top nav .nav-docs:hover { background: #e8f0fe; color: #174ea6; }
+.top nav .nav-sheets:hover { background: #e6f4ea; color: #0d652d; }
+.top nav .nav-docs[aria-current] { background: #d2e3fc; color: #174ea6; }
+.top nav .nav-sheets[aria-current] { background: #ceead6; color: #0d652d; }
+.top nav .button { margin-left: 8px; }
+@media (max-width: 720px) {
+  html { scroll-padding-top: 116px; }
+  .top .wrap { height: auto; padding-top: 10px; padding-bottom: 8px; flex-wrap: wrap; gap: 6px; }
+  .top nav { margin-left: -12px; width: calc(100% + 12px); overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+  .top nav::-webkit-scrollbar { display: none; }
+  .top nav a:not(.button) { padding: 6px 10px; font-size: 14px; }
+  /* Install sits on the logo row; the four page links fit on the row below. */
+  .top .wrap { position: relative; }
+  .top nav { gap: 0; }
+  .top nav a:not(.button) { padding: 6px 9px; font-size: 14px; }
+  .top nav .button { position: absolute; top: 9px; right: 24px; margin: 0; padding: 6px 14px; }
+}
+@media (max-width: 400px) { .top nav a:not(.button) { padding: 6px 7px; font-size: 13.5px; } }
+/* Wide tables scroll sideways on small screens instead of widening the page. */
+@media (max-width: 720px) {
+  .doc article table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
 }
 
 /* ── Buttons ─────────────────────────────────────────── */
@@ -222,7 +263,7 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 
 /* ── Legal pages ─────────────────────────────────────── */
 .doc { display: grid; grid-template-columns: 220px 1fr; gap: 56px; padding: 56px 24px 80px; }
-.doc aside { position: sticky; top: 24px; align-self: start; font-size: 14px; }
+.doc aside { position: sticky; top: 88px; align-self: start; font-size: 14px; }
 .doc aside p { font-weight: 600; margin: 0 0 8px; }
 .doc aside ol { margin: 0; padding-left: 18px; color: var(--muted); }
 .doc aside li { margin: 4px 0; }
@@ -231,7 +272,7 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .doc article { max-width: 44em; }
 .doc article h1 { font-size: clamp(32px, 4vw, 42px); margin-bottom: 8px; }
 .doc .updated { color: var(--muted); font-size: 14px; margin: 0 0 28px; }
-.doc article h2 { font-size: 22px; margin: 40px 0 10px; scroll-margin-top: 20px; }
+.doc article h2 { font-size: 22px; margin: 40px 0 10px; }
 .doc article h3 { font-family: var(--sans); font-size: 16px; font-weight: 650; margin: 22px 0 6px; }
 .doc article p, .doc article li { color: var(--ink-2); }
 .doc article ul { padding-left: 20px; }
@@ -249,7 +290,13 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .doc figcaption { margin-top: 8px; font-size: 14px; color: var(--ink-2); }
 .guides { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
 .guides a.card { display: block; border: 1px solid var(--rule); border-radius: 10px; padding: 0 0 18px; color: inherit; text-decoration: none; overflow: hidden; }
-.guides a.card:hover { border-color: var(--rule-2); }
+.guides a.card { background: var(--sheet); border-top: 4px solid var(--rule-2); transition: transform .2s, box-shadow .2s; }
+.guides a.card.docs { border-top-color: #1a73e8; }
+.guides a.card.sheets { border-top-color: #188038; }
+.guides a.card:hover { border-color: var(--rule-2); transform: translateY(-2px); box-shadow: 0 12px 28px -16px rgba(28,35,33,.35); }
+.guides a.card.docs:hover { border-top-color: #1a73e8; }
+.guides a.card.sheets:hover { border-top-color: #188038; }
+@media (prefers-reduced-motion: reduce) { .guides a.card, .guides a.card:hover { transition: none; transform: none; } }
 .guides img { display: block; width: 100%; height: auto; border-bottom: 1px solid var(--rule); }
 .guides h3 { margin: 16px 20px 6px; font-size: 19px; }
 .guides p { margin: 0 20px; color: var(--ink-2); font-size: 15px; }
@@ -261,3 +308,36 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .foot nav { display: flex; gap: 20px; flex-wrap: wrap; }
 .foot nav a { color: var(--ink-2); }
 .foot p { margin: 0 0 6px; max-width: 60em; }
+
+/* ── App themes: the Docs guide is blue, the Sheets guide is green. Home and legal pages stay neutral. ── */
+.theme-docs {
+  --blue: #1a73e8; --blue-ink: #174ea6; --blue-wash: #e8f0fe;
+  --paper: #f6f9fe; --rule: #dce5f4; --rule-2: #c6d5ee; --top-bg: #eef3fd; --mark: #d2e3fc;
+}
+.theme-sheets {
+  --blue: #188038; --blue-ink: #0d652d; --blue-wash: #e6f4ea;
+  --paper: #f5faf6; --rule: #d6e9dc; --rule-2: #bfdcc8; --top-bg: #ecf6ef; --mark: #ceead6;
+}
+.theme-docs, .theme-sheets {
+  background: linear-gradient(180deg, var(--blue-wash) 0, var(--paper) 520px) no-repeat, var(--paper);
+}
+.theme-docs .top, .theme-sheets .top { border-bottom: 3px solid var(--blue); }
+.theme-docs .button, .theme-sheets .button { background: var(--blue); border-color: var(--blue-ink); }
+.theme-docs .button:hover, .theme-sheets .button:hover { background: var(--blue-ink); }
+.theme-docs .doc .summary, .theme-sheets .doc .summary { border-left: 4px solid var(--blue); background: var(--sheet); }
+.theme-docs .doc article h2, .theme-sheets .doc article h2 { padding-left: 14px; border-left: 4px solid var(--blue); }
+.theme-docs .doc figure img, .theme-sheets .doc figure img { border-color: var(--rule-2); box-shadow: 0 14px 34px -20px rgba(28,35,33,.35); }
+.theme-docs .doc aside, .theme-sheets .doc aside {
+  background: var(--sheet); border: 1px solid var(--rule); border-radius: 10px; padding: 14px 16px 12px;
+}
+.theme-docs .doc aside a:hover, .theme-sheets .doc aside a:hover { color: var(--blue-ink); }
+.theme-docs table th, .theme-sheets table th { color: var(--ink); }
+.theme-docs .foot, .theme-sheets .foot { background: var(--sheet); }
+
+/* Small label above a guide's title, in the app's colour. */
+.chip {
+  display: inline-flex; align-items: center; gap: 8px; margin: 0 0 14px;
+  padding: 4px 12px 4px 10px; border-radius: 999px;
+  background: var(--blue-wash); color: var(--blue-ink); font: 600 13px/1.4 var(--sans); letter-spacing: .02em;
+}
+.chip::before { content: ""; width: 9px; height: 11px; border-radius: 2px; background: var(--blue); }
