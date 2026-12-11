@@ -1,6 +1,6 @@
 {
   "slug": "youtube-hashtag-extractor",
-  "label": "YouTube Hashtag Scraper",
+  "label": "YouTube Hashtag Extractor",
   "category": "video",
   "source": "YouTube",
   "sourceHub": "youtube",
@@ -46,5 +46,6 @@
     ],
     "tab": "YouTube hashtags"
   },
-  "updated": "2026-11-18"
+  "updated": "2026-11-18",
+  "h1Override": true
 }

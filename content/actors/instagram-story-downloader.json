@@ -42,5 +42,6 @@
     ],
     "tab": "Instagram stories"
   },
-  "updated": "2026-11-18"
+  "updated": "2026-11-18",
+  "h1Override": true
 }

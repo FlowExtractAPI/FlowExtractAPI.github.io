@@ -1,6 +1,6 @@
 {
   "slug": "bing-reverse-image-search",
-  "label": "Bing Reverse Image Search API",
+  "label": "Bing Reverse Image Search",
   "category": "search-engines",
   "source": "Bing",
   "sourceHub": "bing",
@@ -55,5 +55,6 @@
     ],
     "tab": "Bing reverse image"
   },
-  "updated": "2026-11-18"
+  "updated": "2026-11-18",
+  "h1Override": true
 }

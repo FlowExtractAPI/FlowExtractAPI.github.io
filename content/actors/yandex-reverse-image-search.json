@@ -1,6 +1,6 @@
 {
   "slug": "yandex-reverse-image-search",
-  "label": "Yandex Reverse Image Search API",
+  "label": "Yandex Reverse Image Search",
   "category": "search-engines",
   "source": "Yandex",
   "sourceHub": null,
@@ -54,5 +54,6 @@
     ],
     "tab": "Yandex"
   },
-  "updated": "2026-11-18"
+  "updated": "2026-11-18",
+  "h1Override": true
 }

@@ -1,6 +1,6 @@
 {
   "slug": "ai-lead-extractor",
-  "label": "AI Website Scraper",
+  "label": "AI Scraper",
   "category": "business",
   "source": "any website",
   "sourceHub": null,
@@ -21,5 +21,6 @@
     "Pull custom fields (pricing, services, locations) from many sites"
   ],
   "faq": [],
-  "lastKeywordChange": "2026-11-13"
+  "lastKeywordChange": "2026-11-13",
+  "h1Override": true
 }

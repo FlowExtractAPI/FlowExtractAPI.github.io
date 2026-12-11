@@ -1,6 +1,6 @@
 {
   "slug": "delaware-corporations-scraper",
-  "label": "Delaware Entity Search",
+  "label": "Delaware Business Search",
   "category": "business",
   "source": "Delaware Division of Corporations",
   "sourceHub": null,
@@ -50,5 +50,6 @@
     ],
     "tab": "Delaware"
   },
-  "updated": "2026-11-18"
+  "updated": "2026-11-18",
+  "h1Override": true
 }

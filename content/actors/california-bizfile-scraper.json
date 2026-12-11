@@ -1,6 +1,6 @@
 {
   "slug": "california-bizfile-scraper",
-  "label": "California UCC Search",
+  "label": "California Business & UCC Lien Search",
   "category": "business",
   "source": "California bizfileOnline",
   "sourceHub": null,
@@ -56,5 +56,6 @@
     ],
     "tab": "California bizfile"
   },
-  "updated": "2026-11-18"
+  "updated": "2026-11-18",
+  "h1Override": true
 }

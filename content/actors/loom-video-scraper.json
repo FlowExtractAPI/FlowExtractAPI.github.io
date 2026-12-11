@@ -1,6 +1,6 @@
 {
   "slug": "loom-video-scraper",
-  "label": "Loom Video Downloader",
+  "label": "Loom Scraper",
   "category": "video",
   "source": "Loom",
   "sourceHub": null,
@@ -25,5 +25,6 @@
       "a": "Loom does not offer a public API for downloading the transcripts of shared videos. Run this actor through the Apify API with Loom links and you get the transcripts back as files and JSON."
     }
   ],
-  "lastKeywordChange": "2026-11-13"
+  "lastKeywordChange": "2026-11-13",
+  "h1Override": true
 }

@@ -31,7 +31,11 @@ const waToken = import.meta.env.PUBLIC_CF_WEB_ANALYTICS_TOKEN || site.webAnalyti
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content={`${BASE}/og.png`} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content={`${BASE}/og.png`} />
     <link rel="icon" href="/favicon.ico" />
     <meta name="theme-color" content="#f7fbfa" />
     <script is:inline>document.documentElement.classList.add('js');</script>
@@ -104,7 +108,9 @@ const waToken = import.meta.env.PUBLIC_CF_WEB_ANALYTICS_TOKEN || site.webAnalyti
           try { var b = JSON.stringify({ t: t, p: location.pathname, l: String(l || '').slice(0, 96), d: String(d || '').slice(0, 160) });
             if (!(navigator.sendBeacon && navigator.sendBeacon('/e', new Blob([b], { type: 'text/plain' })))) fetch('/e', { method: 'POST', body: b, keepalive: true }); } catch (e) {}
         }
-        window.feReport = function (label, detail) { if (errs++ < 5) send('ui_error', label, detail); };
+        // ad blockers stopping the analytics/human-check scripts and cross-site "Script error." are not our bugs
+        var NOISE = /cloudflareinsights\.com|challenges\.cloudflare\.com|^js: Script error\.?$/;
+        window.feReport = function (label, detail) { if (NOISE.test(String(detail)) || NOISE.test(String(label))) return; if (errs++ < 5) send('ui_error', label, detail); };
         document.addEventListener('click', function (e) {
           var el = e.target.closest && e.target.closest('[data-track],a,button,summary');
           if (!el) return;

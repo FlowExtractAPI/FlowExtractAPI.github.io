@@ -75,7 +75,10 @@ const lives = [actor, ...others];
   window.feDemoExpired = () => { window.feDemo.token = ''; };
 </script>
 <script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
-<script>
+<script is:inline>
+  // Shipped as written (no bundler/minifier): the minifier rewrote plain checks into ES2020 syntax that older browsers
+  // (Chrome < 80, iOS 13) cannot parse, which killed the demo box there. Keep this script ES2018: no optional chaining, no nullish coalescing.
+  (function () {
   const box = document.querySelector('[data-demo-actor]');
   if (box) {
     const $ = (s) => box.querySelector(s);
@@ -83,7 +86,7 @@ const lives = [actor, ...others];
     const results = $('[data-demo-results]'), cardsPane = $('[data-pane="cards"]'), tablePane = $('[data-pane="table"]'), jsonPane = $('[data-pane="json"]');
     let last = null;
     let currentSample = form.url.value.trim(); // the box's default link: answered ready-made, no human check needed
-    const esc = (v) => String(Array.isArray(v) ? v.join(', ') : v ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    const esc = (v) => String(Array.isArray(v) ? v.join(', ') : (v == null ? '' : v)).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
     // "coming soon" chips (home page)
     const livePart = $('[data-live-part]'), soonBox = $('[data-soon]');
@@ -121,7 +124,7 @@ const lives = [actor, ...others];
 
     // downloads (the rows already on screen; nothing is fetched again)
     const save = (name, type, text) => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type })); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); };
-    const toCsv = (rows) => { const cols = [...new Set(rows.flatMap((r) => Object.keys(r)))]; const q = (v) => { const s = String(v ?? ''); return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; }; return '﻿' + [cols.join(','), ...rows.map((r) => cols.map((c) => q(r[c])).join(','))].join('\r\n'); };
+    const toCsv = (rows) => { const cols = [...new Set(rows.flatMap((r) => Object.keys(r)))]; const q = (v) => { const s = String(v == null ? '' : v); return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; }; return '﻿' + [cols.join(','), ...rows.map((r) => cols.map((c) => q(r[c])).join(','))].join('\r\n'); };
     box.querySelectorAll('[data-dl]').forEach((b) => b.addEventListener('click', () => {
       if (!last) return;
       const base = `${box.dataset.demoActor}-live-demo`;
@@ -171,18 +174,19 @@ const lives = [actor, ...others];
         if (!r.ok) {
           if (data.signup) { sTitle.textContent = 'Keep going on your own account'; signup.hidden = false; }
           status.textContent = (data.error || 'No results for this link.') + (window.feDemo.error ? ` (human check error ${window.feDemo.error})` : '');
-          if (r.status >= 500 || r.status === 403) window.feReport?.(`demo ${box.dataset.demoActor} HTTP ${r.status}`, (data.error || '') + (window.feDemo.error ? ` · turnstile ${window.feDemo.error}` : ''));
+          if (r.status >= 500 || r.status === 403) window.feReport && window.feReport(`demo ${box.dataset.demoActor} HTTP ${r.status}`, (data.error || '') + (window.feDemo.error ? ` · turnstile ${window.feDemo.error}` : ''));
           return;
         }
         last = data; render(data);
         sTitle.textContent = data.total ? `This search has ${Number(data.total).toLocaleString('en')} results. You saw ${data.count}.` : 'Want all of them?';
         signup.hidden = false;
         status.textContent = data.sample ? `${data.count} results from a real run of this example link (${data.refreshedAt ? 'refreshed ' + data.refreshedAt.slice(0, 10) : 'refreshed daily'}). Paste your own link to run it live.` : `${data.count} results in ${(data.ms / 1000).toFixed(1)} s${data.cached ? ' (from the last 24 h)' : ''}${data.total ? ` · this search has ${Number(data.total).toLocaleString('en')} listings; the demo shows the first ${data.count}` : ''}.`;
-      } catch (err) { status.textContent = 'The demo did not answer. Try again in a minute.'; window.feReport?.(`demo ${box.dataset.demoActor} no answer`, String(err && err.message || err)); }
+      } catch (err) { status.textContent = 'The demo did not answer. Try again in a minute.'; window.feReport && window.feReport(`demo ${box.dataset.demoActor} no answer`, String(err && err.message || err)); }
       finally {
         clearInterval(tick); run.disabled = false;
-        window.feDemo.token = ''; try { window.turnstile?.reset(); } catch {}
+        window.feDemo.token = ''; try { if (window.turnstile) window.turnstile.reset(); } catch {}
       }
     });
   }
+  })();
 </script>

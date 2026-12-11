@@ -1,0 +1,34 @@
+{
+  "slug": "facebook-events-scraper",
+  "label": "Facebook Events Scraper",
+  "category": "social",
+  "source": "Facebook Events",
+  "sourceHub": null,
+  "mode": "basic",
+  "primaryKeyword": "facebook events scraper",
+  "secondaryKeywords": [
+    "scrape facebook events",
+    "facebook events api"
+  ],
+  "title": "Facebook Events Scraper: City Search, Page Calendars & GPS",
+  "h1": "Facebook Events Scraper",
+  "metaDescription": "Scrape public Facebook events by keyword and city or from any page, group or event link: dates, venue with GPS, hosts, attendance and tickets. No login.",
+  "intro": "Search public Facebook events by keyword and city, or paste a page, group, city or event link, and get each event's description, start and end time with time zone, venue with GPS and address, hosts, attendance counts, categories, ticket links and cover image. Full page calendars and Facebook's own date filters, no login.",
+  "useCases": [
+    "Build a local events calendar for a city or a niche",
+    "Track competitors' and venues' upcoming events",
+    "Find events to sponsor, attend or promote"
+  ],
+  "faq": [
+    {
+      "q": "Is there an official Facebook events API?",
+      "a": "Only for events of pages you manage. This actor reads public events anyone can see, by city search or from any page, group or event link."
+    },
+    {
+      "q": "Can I use it as a Facebook events API?",
+      "a": "Yes. Start a run from your own code with Apify's REST API (or the JavaScript and Python clients) and read the results as JSON, or schedule it and send the results to Make, Zapier, n8n or Google Sheets."
+    }
+  ],
+  "lastKeywordChange": "2026-12-11",
+  "updated": "2026-12-11"
+}

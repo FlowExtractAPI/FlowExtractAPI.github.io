@@ -1,6 +1,6 @@
 {
   "slug": "multilingual-data-transformer",
-  "label": "JSON Data Translator",
+  "label": "Multilingual Data Transformer",
   "category": "dev-tools",
   "source": "any JSON dataset",
   "sourceHub": null,
@@ -20,5 +20,6 @@
     "Prepare multilingual content feeds"
   ],
   "faq": [],
-  "lastKeywordChange": "2026-11-13"
+  "lastKeywordChange": "2026-11-13",
+  "h1Override": true
 }

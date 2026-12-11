@@ -1,6 +1,6 @@
 {
   "slug": "youtube-playlist-extractor",
-  "label": "YouTube Playlist Scraper",
+  "label": "YouTube Playlist Extractor",
   "category": "video",
   "source": "YouTube",
   "sourceHub": "youtube",
@@ -10,9 +10,9 @@
     "youtube playlist extractor",
     "export youtube playlist"
   ],
-  "title": "YouTube Playlist Scraper: Every Video in a Playlist",
+  "title": "YouTube Playlist Scraper: Export Every Video (No API Key)",
   "h1": "YouTube Playlist Scraper",
-  "metaDescription": "Extract every video from any YouTube playlist with title, duration, thumbnail and channel info. Export the playlist to JSON, CSV or Excel.",
+  "metaDescription": "Scrape YouTube playlist results: paste a playlist link and get every video's title, duration, channel and link as JSON, CSV or Excel. No API key, no quota.",
   "intro": "Paste YouTube playlist links and get every video in them with title, duration, thumbnail and channel info.",
   "useCases": [
     "Export a course playlist into a study plan",
@@ -20,6 +20,10 @@
     "Compare playlists by total duration"
   ],
   "faq": [
+    {
+      "q": "How do I scrape all videos in a YouTube playlist?",
+      "a": "Paste the playlist link (or a watch link that contains list=) and press Start. You get one row per video with position, title, duration, channel and link, for the whole playlist."
+    },
     {
       "q": "Do I need a YouTube API key?",
       "a": "No. The official YouTube Data API needs a key and counts every call against a daily quota; this actor reads the public playlist page instead."
@@ -29,8 +33,8 @@
       "a": "Yes. Start a run from your own code with Apify's REST API (or the JavaScript and Python clients) and read the results as JSON; the run-sync endpoint returns the items in the same HTTP call. The same input also runs in the Apify Console, on a schedule, or from Make, Zapier and n8n."
     }
   ],
-  "lastKeywordChange": "2026-11-13",
-  "updated": "2026-11-18",
+  "lastKeywordChange": "2026-12-11",
+  "updated": "2026-12-11",
   "liveDemo": {
     "actor": "youtube-playlist",
     "label": "YouTube playlist link",
@@ -50,5 +54,6 @@
       "info"
     ],
     "tab": "YouTube playlist"
-  }
+  },
+  "h1Override": true
 }

@@ -20,5 +20,7 @@
     "Batch-translate a channel's back catalogue"
   ],
   "faq": [],
-  "lastKeywordChange": "2026-11-13"
+  "lastKeywordChange": "2026-11-13",
+  "h1Override": true,
+  "labelOverride": true
 }

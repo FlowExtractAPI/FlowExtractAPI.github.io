@@ -1,6 +1,6 @@
 {
   "slug": "network-security-scanner",
-  "label": "SSL Certificate Scanner",
+  "label": "Network Security Scanner",
   "category": "dev-tools",
   "source": "IP ranges",
   "sourceHub": null,
@@ -20,5 +20,6 @@
     "Audit redirects and titles on your IP ranges"
   ],
   "faq": [],
-  "lastKeywordChange": "2026-11-13"
+  "lastKeywordChange": "2026-11-13",
+  "h1Override": true
 }

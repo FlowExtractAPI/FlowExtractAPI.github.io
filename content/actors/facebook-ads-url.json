@@ -1,6 +1,6 @@
 {
   "slug": "facebook-ads-url",
-  "label": "Facebook Ad Library URL Parser",
+  "label": "Facebook Ad Library Scraper",
   "category": "ads",
   "source": "Meta Ad Library",
   "sourceHub": "facebook",
@@ -19,5 +19,6 @@
     "Share ad research with a team as data"
   ],
   "faq": [],
-  "lastKeywordChange": "2026-11-13"
+  "lastKeywordChange": "2026-11-13",
+  "h1Override": true
 }

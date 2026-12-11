@@ -9,4 +9,6 @@ export default defineConfig({
   outDir: design ? `./dist-${design}` : './dist',
   devToolbar: { enabled: false },
   compressHTML: true,
+  // Older browsers (Chrome < 80, iOS 13) cannot parse ?. / ??: the live-demo script failed there (site-stats, 2026-12).
+  vite: { build: { target: 'es2018' } },
 });

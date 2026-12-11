@@ -1,6 +1,6 @@
 {
   "slug": "ultimate-screenshot",
-  "label": "Website Capture API",
+  "label": "Ultimate Screenshot",
   "category": "dev-tools",
   "source": "any website",
   "sourceHub": null,
@@ -43,5 +43,6 @@
     ],
     "tab": "Screenshot"
   },
-  "updated": "2026-11-18"
+  "updated": "2026-11-18",
+  "h1Override": true
 }

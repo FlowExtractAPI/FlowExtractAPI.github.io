@@ -1,6 +1,6 @@
 {
   "slug": "Youtube-Scraper-Pro",
-  "label": "YouTube Channel Scraper",
+  "label": "YouTube Scraper Pro",
   "category": "video",
   "source": "YouTube",
   "sourceHub": "youtube",
@@ -45,5 +45,6 @@
     "tab": "YouTube channels"
   },
   "updated": "2026-11-14",
-  "lastKeywordChange": "2026-11-13"
+  "lastKeywordChange": "2026-11-13",
+  "h1Override": true
 }

@@ -1,6 +1,6 @@
 {
   "slug": "realestate-com-au-agents-scraper",
-  "label": "realestate.com.au Agent Scraper",
+  "label": "realestate.com.au Agents Scraper",
   "category": "real-estate",
   "source": "realestate.com.au",
   "sourceHub": "realestate-com-au",
@@ -42,5 +42,6 @@
     ],
     "tab": "REA agents"
   },
-  "updated": "2026-11-18"
+  "updated": "2026-11-18",
+  "h1Override": true
 }

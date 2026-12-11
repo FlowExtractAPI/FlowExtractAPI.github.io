@@ -1,6 +1,6 @@
 {
   "slug": "tiktok-ad-library-scraper",
-  "label": "TikTok Ads Scraper",
+  "label": "TikTok Ad Library Scraper",
   "category": "ads",
   "source": "TikTok Ad Library",
   "sourceHub": "tiktok",
@@ -43,5 +43,6 @@
     ],
     "tab": "TikTok ads"
   },
-  "updated": "2026-11-18"
+  "updated": "2026-11-18",
+  "h1Override": true
 }

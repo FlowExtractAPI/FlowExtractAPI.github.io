@@ -1,6 +1,6 @@
 {
   "slug": "screenshot",
-  "label": "Website Screenshot API",
+  "label": "Website Screenshot",
   "category": "dev-tools",
   "source": "any website",
   "sourceHub": null,
@@ -20,5 +20,6 @@
     "Check layouts after a deploy"
   ],
   "faq": [],
-  "lastKeywordChange": "2026-11-13"
+  "lastKeywordChange": "2026-11-13",
+  "h1Override": true
 }

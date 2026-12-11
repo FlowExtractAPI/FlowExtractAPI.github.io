@@ -1,6 +1,6 @@
 {
   "slug": "etsy-product-reviews-scraper",
-  "label": "Etsy Reviews Scraper",
+  "label": "Etsy Product & Reviews Scraper",
   "category": "ecommerce",
   "source": "Etsy",
   "sourceHub": "etsy",
@@ -106,5 +106,6 @@
     "hint": "Paste an Etsy listing link and press Run: the demo fetches the first reviews live (up to 10). Buyer names are hidden.",
     "accent": "#f1641e",
     "chip": "Etsy reviews"
-  }
+  },
+  "h1Override": true
 }
