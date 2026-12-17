@@ -1,0 +1,34 @@
+{
+  "slug": "connecticut-business-scraper",
+  "label": "Connecticut Business & UCC Lien Search",
+  "category": "business",
+  "source": "Connecticut business registry",
+  "sourceHub": null,
+  "mode": "basic",
+  "primaryKeyword": "connecticut business search",
+  "secondaryKeywords": [
+    "connecticut ucc lien search",
+    "ct business entity lookup"
+  ],
+  "title": "Connecticut Business Search & UCC Liens: Officers, Filings",
+  "h1": "Connecticut Business & UCC Lien Search",
+  "metaDescription": "Search Connecticut businesses by name, ALEI, filing number, principal, agent or city: status, agent, officers, filing history and UCC liens with amendments.",
+  "intro": "Search Connecticut businesses by name, ALEI, filing number, principal, agent, address or city with the state's own filters. Get status, registered agent, officers, filing history and UCC liens with debtors, secured parties and every amendment, or search liens by debtor or lien number.",
+  "useCases": [
+    "Find the officers and agent behind a Connecticut company",
+    "Check UCC liens and their amendments by debtor",
+    "Build lists of businesses in a Connecticut city"
+  ],
+  "faq": [
+    {
+      "q": "How is this different from the Connecticut state search website?",
+      "a": "The state's website shows one record at a time. This actor runs the same public search for a whole list of names or numbers in one go and returns every record as structured rows (JSON, CSV or Excel), with the detail pages already opened for you."
+    },
+    {
+      "q": "Can I use it as a Connecticut Business & UCC Lien API?",
+      "a": "Yes. Start a run from your own code with Apify's REST API (or the JavaScript and Python clients) and read the results as JSON, or schedule it and send the results to Make, Zapier, n8n or Google Sheets."
+    }
+  ],
+  "lastKeywordChange": "2026-12-17",
+  "updated": "2026-12-17"
+}

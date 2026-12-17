@@ -1,0 +1,34 @@
+{
+  "slug": "pre-foreclosure-leads-scraper",
+  "label": "Pre-Foreclosure Leads",
+  "category": "real-estate",
+  "source": "US foreclosure records",
+  "sourceHub": null,
+  "mode": "basic",
+  "primaryKeyword": "pre foreclosure leads",
+  "secondaryKeywords": [
+    "pre foreclosure list",
+    "lis pendens leads"
+  ],
+  "title": "Pre-Foreclosure Leads: Lis Pendens, NOD, Auctions & REO",
+  "h1": "Pre-Foreclosure Leads",
+  "metaDescription": "Find pre-foreclosure, auction and bank-owned leads in any US state, county, city or ZIP: filing type and date, lender, case number, auction date, owner, equity.",
+  "intro": "Find pre-foreclosure, auction and bank-owned (REO) leads in any state, county, city or ZIP: filing type and date, lender, borrower, trustee and attorney, case number, loan and bid amounts, auction date, plus owner, mailing address, equity and mortgages.",
+  "useCases": [
+    "Reach owners in pre-foreclosure before the auction",
+    "Track upcoming foreclosure auctions in a county",
+    "Find bank-owned (REO) properties to buy"
+  ],
+  "faq": [
+    {
+      "q": "Which foreclosure stages are included?",
+      "a": "Pre-foreclosure filings (lis pendens, notices of default), scheduled auctions and bank-owned (REO) properties, each with filing details and the owner's mailing address."
+    },
+    {
+      "q": "Can I use it as a Pre-Foreclosure API?",
+      "a": "Yes. Start a run from your own code with Apify's REST API (or the JavaScript and Python clients) and read the results as JSON, or schedule it and send the results to Make, Zapier, n8n or Google Sheets."
+    }
+  ],
+  "lastKeywordChange": "2026-12-17",
+  "updated": "2026-12-17"
+}

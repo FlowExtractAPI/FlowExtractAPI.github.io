@@ -1,0 +1,34 @@
+{
+  "slug": "new-jersey-business-scraper",
+  "label": "New Jersey Business Entity Search",
+  "category": "business",
+  "source": "New Jersey business register",
+  "sourceHub": null,
+  "mode": "basic",
+  "primaryKeyword": "new jersey business entity search",
+  "secondaryKeywords": [
+    "nj business search",
+    "new jersey ucc search"
+  ],
+  "title": "New Jersey Business Entity Search & UCC Liens (Bulk)",
+  "h1": "New Jersey Business Entity Search",
+  "metaDescription": "Search New Jersey's business register by name, keywords or entity ID and its UCC index by debtor or filing number: entity type, city, incorporation date, liens.",
+  "intro": "Search New Jersey's business register by business name, keywords or entity ID, and the state's UCC lien index by debtor or filing number. Get entity ID, type, city and incorporation date, plus each company's UCC filings with status, filing date and page count.",
+  "useCases": [
+    "Look up New Jersey entities in bulk by name or ID",
+    "Check UCC filings against a company",
+    "Build lists of New Jersey businesses by keyword"
+  ],
+  "faq": [
+    {
+      "q": "How is this different from the New Jersey state search website?",
+      "a": "The state's website shows one record at a time. This actor runs the same public search for a whole list of names or numbers in one go and returns every record as structured rows (JSON, CSV or Excel), with the detail pages already opened for you."
+    },
+    {
+      "q": "Can I use it as a New Jersey Business Entity API?",
+      "a": "Yes. Start a run from your own code with Apify's REST API (or the JavaScript and Python clients) and read the results as JSON, or schedule it and send the results to Make, Zapier, n8n or Google Sheets."
+    }
+  ],
+  "lastKeywordChange": "2026-12-17",
+  "updated": "2026-12-17"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "tax-delinquent-properties-scraper",
+  "label": "Tax Delinquent Property Leads",
+  "category": "real-estate",
+  "source": "US property tax records",
+  "sourceHub": null,
+  "mode": "basic",
+  "primaryKeyword": "tax delinquent property list",
+  "secondaryKeywords": [
+    "tax delinquent leads",
+    "unpaid property taxes list"
+  ],
+  "title": "Tax Delinquent Property Leads: Owners & Amounts Owed",
+  "h1": "Tax Delinquent Property Leads",
+  "metaDescription": "Find properties with unpaid property taxes in any US state, county, city or ZIP: year unpaid, amount billed, assessed value, owner, mailing address and equity.",
+  "intro": "Find properties with unpaid property taxes in any state, county, city or ZIP: the year taxes went unpaid, amount billed, assessed and market values, owner names and mailing address, equity, mortgages and last sale. Filter by how long taxes have been unpaid.",
+  "useCases": [
+    "Reach owners behind on property taxes with an offer",
+    "Rank leads by how long taxes have been unpaid",
+    "Combine tax delinquency with equity and mortgage data"
+  ],
+  "faq": [
+    {
+      "q": "Can I filter by how long taxes are unpaid?",
+      "a": "Yes. Filter by the year taxes went unpaid, so you can focus on owners several years behind."
+    },
+    {
+      "q": "Can I use it as a Tax Delinquent Property API?",
+      "a": "Yes. Start a run from your own code with Apify's REST API (or the JavaScript and Python clients) and read the results as JSON, or schedule it and send the results to Make, Zapier, n8n or Google Sheets."
+    }
+  ],
+  "lastKeywordChange": "2026-12-17",
+  "updated": "2026-12-17"
+}

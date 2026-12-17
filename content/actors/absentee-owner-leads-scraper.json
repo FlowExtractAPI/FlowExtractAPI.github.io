@@ -1,0 +1,34 @@
+{
+  "slug": "absentee-owner-leads-scraper",
+  "label": "Absentee Owner Leads",
+  "category": "real-estate",
+  "source": "US property records",
+  "sourceHub": null,
+  "mode": "basic",
+  "primaryKeyword": "absentee owner leads",
+  "secondaryKeywords": [
+    "absentee owner list",
+    "out of state property owners list"
+  ],
+  "title": "Absentee Owner Leads: Out-of-State Owners, Mailing & Equity",
+  "h1": "Absentee Owner Leads",
+  "metaDescription": "Find absentee-owner properties in any US state, county, city or ZIP: owner names, mailing address, equity, mortgages and portfolio. Filter by equity or vacancy.",
+  "intro": "Find absentee-owner properties in any US state, county, city or ZIP: owners who live elsewhere or out of state, with owner names and type, mailing address, portfolio, equity, mortgages, last sale and tax. Narrow by high equity, vacancy or years owned. Monitor for new leads.",
+  "useCases": [
+    "Build direct-mail lists of out-of-state owners for wholesaling",
+    "Find high-equity absentee owners in a target ZIP",
+    "Monitor an area for new absentee-owner leads"
+  ],
+  "faq": [
+    {
+      "q": "What is an absentee owner?",
+      "a": "An owner whose mailing address differs from the property address, often out of state. They are more likely to sell, which is why investors target them."
+    },
+    {
+      "q": "Can I use it as a Absentee Owner API?",
+      "a": "Yes. Start a run from your own code with Apify's REST API (or the JavaScript and Python clients) and read the results as JSON, or schedule it and send the results to Make, Zapier, n8n or Google Sheets."
+    }
+  ],
+  "lastKeywordChange": "2026-12-17",
+  "updated": "2026-12-17"
+}

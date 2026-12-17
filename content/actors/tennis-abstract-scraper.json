@@ -1,0 +1,34 @@
+{
+  "slug": "tennis-abstract-scraper",
+  "label": "Tennis Abstract Scraper",
+  "category": "video",
+  "source": "Tennis Abstract",
+  "sourceHub": null,
+  "mode": "basic",
+  "primaryKeyword": "tennis abstract scraper",
+  "secondaryKeywords": [
+    "tennis elo ratings data",
+    "atp match history data"
+  ],
+  "title": "Tennis Abstract Scraper: ATP & WTA Matches, Elo & Rankings",
+  "h1": "Tennis Abstract Scraper",
+  "metaDescription": "Get ATP and WTA match histories from Tennis Abstract by player: tournament, surface, round, opponent, score and serve stats, plus Elo ratings and rankings.",
+  "intro": "Get ATP and WTA match histories from Tennis Abstract by player name or link: date, tournament, surface, level, round, opponent and rank, score and serve stats. Plus player profiles with overall, hard, clay, grass and peak Elo, and the full ATP and WTA Elo and ranking tables.",
+  "useCases": [
+    "Build tennis prediction models from match histories and Elo",
+    "Compare players by surface-specific Elo",
+    "Track ranking and Elo tables over time"
+  ],
+  "faq": [
+    {
+      "q": "Which Elo ratings are included?",
+      "a": "Overall, hard, clay, grass and peak Elo for each player, plus the full ATP and WTA Elo and ranking tables."
+    },
+    {
+      "q": "Can I use it as a Tennis Abstract API?",
+      "a": "Yes. Start a run from your own code with Apify's REST API (or the JavaScript and Python clients) and read the results as JSON, or schedule it and send the results to Make, Zapier, n8n or Google Sheets."
+    }
+  ],
+  "lastKeywordChange": "2026-12-17",
+  "updated": "2026-12-17"
+}

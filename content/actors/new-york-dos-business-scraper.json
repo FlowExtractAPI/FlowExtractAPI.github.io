@@ -1,0 +1,34 @@
+{
+  "slug": "new-york-dos-business-scraper",
+  "label": "New York Business Entity Search",
+  "category": "business",
+  "source": "New York Department of State",
+  "sourceHub": null,
+  "mode": "basic",
+  "primaryKeyword": "new york business entity search",
+  "secondaryKeywords": [
+    "ny dos business search",
+    "new york new llc list"
+  ],
+  "title": "New York Business Entity Search: Agent, CEO & Filing History",
+  "h1": "New York Business Entity Search",
+  "metaDescription": "Search New York Department of State entities by name, DOS ID or assumed name, or list new entities by county and date: status, agent, CEO, filing history.",
+  "intro": "Search New York's Department of State business entity database by name, DOS ID or assumed name, or list new active entities by county and filing date. Get status, formation date, county, entity type, process address, registered agent, CEO and full filing history.",
+  "useCases": [
+    "List new New York LLCs and corporations by county for outreach",
+    "Find a company's process address, agent and CEO",
+    "Pull filing histories for due diligence"
+  ],
+  "faq": [
+    {
+      "q": "How is this different from the New York state search website?",
+      "a": "The state's website shows one record at a time. This actor runs the same public search for a whole list of names or numbers in one go and returns every record as structured rows (JSON, CSV or Excel), with the detail pages already opened for you."
+    },
+    {
+      "q": "Can I use it as a New York Business Entity API?",
+      "a": "Yes. Start a run from your own code with Apify's REST API (or the JavaScript and Python clients) and read the results as JSON, or schedule it and send the results to Make, Zapier, n8n or Google Sheets."
+    }
+  ],
+  "lastKeywordChange": "2026-12-17",
+  "updated": "2026-12-17"
+}
