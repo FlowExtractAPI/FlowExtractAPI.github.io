@@ -1,12 +1,12 @@
 {
   "actor": "dz_omar/instagram-comment-scraper",
-  "runId": "GvdJs4QC95cDbaO0V",
+  "runId": "Vn9S4cgQIzXx6J9qx",
   "status": "SUCCEEDED",
-  "date": "2026-11-18",
-  "finishedAt": "2026-11-18T18:59:10.635Z",
+  "date": "2026-12-28",
+  "finishedAt": "2026-12-28T22:51:31.251Z",
   "itemCount": 10,
   "sampleCount": 10,
-  "costUsd": 0.02,
-  "buildNumber": "0.0.15",
-  "account": "APIFY_TOKEN_TESTER_1"
+  "costUsd": 0.0025,
+  "buildNumber": "0.0.27",
+  "account": "APIFY_TOKEN_TESTER_4"
 }

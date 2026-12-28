@@ -29,6 +29,12 @@ for (const s of actors.sort()) {
   lines.push(`/docs/actors/${s}.html /docs/${s}.html 301`);
   lines.push(`/docs/actors/${s} /docs/${s}.html 301`);
 }
+// Actors that left the Store: no page any more, every old address leads to the tools list
+const removed = Object.keys(JSON.parse(fs.readFileSync(path.join(ROOT, 'data/removed-actors.json'), 'utf8'))).filter((k) => !k.startsWith('$'));
+for (const s of removed.sort()) {
+  if (actors.includes(s)) throw new Error(`${s} stands in data/removed-actors.json and still has a page`);
+  for (const from of [`/docs/${s}.html`, `/docs/${s}`, `/docs/actors/${s}.md`, `/docs/actors/${s}.html`, `/docs/actors/${s}`]) lines.push(`${from} /#actors 301`);
+}
 // Old URLs whose letter case differs from the page (Store slug Youtube-Scraper-Pro)
 for (const [from, to] of [['/docs/Youtube-Scraper-Pro.html', '/docs/youtube-scraper-pro.html'], ['/docs/actors/Youtube-Scraper-Pro.md', '/docs/youtube-scraper-pro.html']]) lines.push(`${from} ${to} 301`);
 fs.writeFileSync(path.join(ROOT, 'public/_redirects'), lines.join('\n') + '\n');

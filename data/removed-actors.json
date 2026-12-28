@@ -1,0 +1,4 @@
+{
+  "$comment": "Actors that left the Apify Store for good. Their page is deleted; gen-redirects.mjs sends every old address to the tools list.",
+  "network-security-scanner": "2026-12-28, operator"
+}

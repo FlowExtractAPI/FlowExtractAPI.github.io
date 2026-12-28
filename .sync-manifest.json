@@ -186,11 +186,6 @@
       "syncedAt": "2026-10-21T21:40:21.357Z",
       "readme": "Tools/california-bizfile-scraper/README.md"
     },
-    "network-security-scanner": {
-      "hash": "97a22af66c87266775feb7fa4fe08b47d5ea059278f26546713b07b769db20db",
-      "syncedAt": "2026-09-29T21:49:44.677Z",
-      "readme": "Tools/network-security-scanner/README.md"
-    },
     "linkedin-company-scraper": {
       "hash": "92071d55e0fb442fd3aacdca1a86605f127988fe56243286fc0163b03e831649",
       "syncedAt": "2026-09-29T21:49:44.705Z",

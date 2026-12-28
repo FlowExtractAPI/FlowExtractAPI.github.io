@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T17:50:06.732Z",
+  "fetchedAt": "2026-12-28T22:52:09.774Z",
   "owner": "dz_omar",
   "actors": [
     {
@@ -11,9 +11,13 @@
       "storeUrl": "https://apify.com/dz_omar/absentee-owner-leads-scraper?fpr=smcx63",
       "icon": "/icons/absentee-owner-leads-scraper.webp",
       "apifyCategories": [
+        "GENERATE_LEADS",
+        "REAL_ESTATE",
+        "CONTACT_DETAILS",
+        "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 2,
+      "usersRank": 1,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -240,7 +244,7 @@
         "SEO_ANALYTICS",
         "RUN"
       ],
-      "usersRank": 1,
+      "usersRank": 3,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -1115,7 +1119,7 @@
         "REVIEWS",
         "RUN"
       ],
-      "usersRank": 1,
+      "usersRank": 2,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -1731,7 +1735,7 @@
         "SEO_ANALYTICS",
         "RUN"
       ],
-      "usersRank": 6,
+      "usersRank": 8,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -2651,7 +2655,7 @@
       "pageSlug": "bing-reverse-image-search",
       "id": "CfFoGtqFagIUznGR1",
       "storeTitle": "Bing Reverse Image Search 🔍 Similar Images, Pages & OCR",
-      "storeDescription": "🔍 Reverse image search on Bing from an image link or an uploaded file: Bing's best guess, hundreds of visually similar images with sizes and dates, the pages that carry the image, related searches, text inside the picture and an AI description. Public data, no login.",
+      "storeDescription": "Find similar images and the pages that carry a picture with Bing reverse image search, for $3 per 1,000 pictures plus $0.03 per 1,000 matches, Apify usage included. Paste image links or upload a file. Also Bing's best guess, related searches, text in the picture and an AI description.",
       "storeUrl": "https://apify.com/dz_omar/bing-reverse-image-search?fpr=smcx63",
       "icon": "/icons/bing-reverse-image-search.webp",
       "apifyCategories": [
@@ -2665,7 +2669,7 @@
         "SEO_ANALYTICS",
         "RUN"
       ],
-      "usersRank": 3,
+      "usersRank": 7,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -2675,7 +2679,7 @@
             "description": "Charged once per picture Bing returns results for.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.004,
+            "priceFreePlanUsd": 0.003,
             "priceLowestUsd": 0.002
           },
           {
@@ -2684,8 +2688,8 @@
             "description": "Charged per match row delivered: one visually similar image, or one page that contains the picture.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.001,
-            "priceLowestUsd": 0.0005
+            "priceFreePlanUsd": 0.00003,
+            "priceLowestUsd": 0.00002
           }
         ]
       },
@@ -3102,7 +3106,7 @@
         "PROFILES",
         "RUN"
       ],
-      "usersRank": 92,
+      "usersRank": 100,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -3711,7 +3715,7 @@
         "SEARCH_RESULTS",
         "RUN"
       ],
-      "usersRank": 6,
+      "usersRank": 8,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -3942,7 +3946,7 @@
         "COMPANY_DATA",
         "RUN"
       ],
-      "usersRank": 2,
+      "usersRank": 1,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -4329,7 +4333,7 @@
         "CONTACT_DETAILS",
         "RUN"
       ],
-      "usersRank": 2,
+      "usersRank": 1,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -5030,7 +5034,7 @@
         "CONTACT_DETAILS",
         "RUN"
       ],
-      "usersRank": 9,
+      "usersRank": 10,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -5267,7 +5271,7 @@
         "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 102,
+      "usersRank": 106,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -5767,7 +5771,7 @@
         "REVIEWS",
         "RUN"
       ],
-      "usersRank": 156,
+      "usersRank": 161,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -5776,7 +5780,7 @@
             "title": "Store Result",
             "description": "Charged once per store saved to the dataset.",
             "oneTime": false,
-            "primary": false,
+            "primary": true,
             "priceFreePlanUsd": 0.006,
             "priceLowestUsd": 0.002
           },
@@ -5785,7 +5789,7 @@
             "title": "Customer Review",
             "description": "Charged once per customer review saved to the dataset.",
             "oneTime": false,
-            "primary": true,
+            "primary": false,
             "priceFreePlanUsd": 0.001,
             "priceLowestUsd": 0.0005
           }
@@ -6140,7 +6144,7 @@
         "REVIEWS",
         "RUN"
       ],
-      "usersRank": 125,
+      "usersRank": 168,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -8294,7 +8298,7 @@
         "SERVER_ACTOR",
         "SINGLE_TENANT_SERVER"
       ],
-      "usersRank": 1635,
+      "usersRank": 1649,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -8591,7 +8595,7 @@
           "name": "ad_details",
           "label": "",
           "type": "object",
-          "description": "Enrichment: advertiser, aaainfo, violationtypes, verifiedvoicecontext (when requested)"
+          "description": "Enrichment: advertiser, aaainfo (EU), transparencybylocation (br/uk/eutransparency: audience + reach per regulated region), violationtypes, verifiedvoicecontext (when requested)"
         }
       ]
     },
@@ -8616,7 +8620,7 @@
         "PROFILES",
         "RUN"
       ],
-      "usersRank": 20,
+      "usersRank": 23,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -8881,7 +8885,7 @@
         "PROFILES",
         "RUN"
       ],
-      "usersRank": 649,
+      "usersRank": 661,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -8981,6 +8985,12 @@
           "label": "🕐 Scraped At",
           "type": "string",
           "description": "When this actor extracted the item, ISO 8601."
+        },
+        {
+          "name": "message",
+          "label": "ℹ️ Message",
+          "type": "string",
+          "description": "Only in the one row of a run whose links cannot be used (source and comment are then null): what is wrong and what to do."
         }
       ]
     },
@@ -9003,7 +9013,7 @@
         "PROFILES",
         "RUN"
       ],
-      "usersRank": 2,
+      "usersRank": 1,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -10067,7 +10077,7 @@
         "AI_TOOLS",
         "RUN"
       ],
-      "usersRank": 11,
+      "usersRank": 15,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -10323,7 +10333,7 @@
         "REVIEWS",
         "RUN"
       ],
-      "usersRank": 1,
+      "usersRank": 2,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -10574,7 +10584,7 @@
         "VIDEOS",
         "RUN"
       ],
-      "usersRank": 2,
+      "usersRank": 1,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -10951,7 +10961,7 @@
         "CONTACT_DETAILS",
         "RUN"
       ],
-      "usersRank": 1,
+      "usersRank": 2,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -11427,7 +11437,7 @@
         "PROFILES",
         "RUN"
       ],
-      "usersRank": 1,
+      "usersRank": 2,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -11833,7 +11843,7 @@
         "PROFILES",
         "RUN"
       ],
-      "usersRank": 1,
+      "usersRank": 2,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -12242,7 +12252,7 @@
         "SEO_ANALYTICS",
         "RUN"
       ],
-      "usersRank": 839,
+      "usersRank": 842,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -12459,7 +12469,7 @@
         "SEARCH_RESULTS",
         "RUN"
       ],
-      "usersRank": 84,
+      "usersRank": 98,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -13223,7 +13233,7 @@
         "PRODUCTS",
         "RUN"
       ],
-      "usersRank": 2,
+      "usersRank": 3,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -13710,7 +13720,7 @@
         "SEO_ANALYTICS",
         "RUN"
       ],
-      "usersRank": 1,
+      "usersRank": 2,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -14336,7 +14346,7 @@
         "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 292,
+      "usersRank": 293,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -15244,7 +15254,7 @@
         "MULTI_TENANT_SERVER",
         "SERVER_ACTOR"
       ],
-      "usersRank": 1486,
+      "usersRank": 1494,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -15859,7 +15869,7 @@
         "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 8,
+      "usersRank": 10,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -16272,7 +16282,7 @@
       "pageSlug": "instagram-comment-scraper",
       "id": "aJJgCm1SsyuqBKWxg",
       "storeTitle": "Instagram Comment Scraper 💬 Reels, Likes & Authors, No Login",
-      "storeDescription": "Scrape top-level comments from any public Instagram Reel: comment text, author username and ID, verified flag, likes, reply counts and timestamps. Reel, Reels and /p/ links all work, several reels per run, exact per-URL limits. No login or cookies needed.",
+      "storeDescription": "Scrape the top-level comments of any public Instagram Reel for $0.25 per 1,000, Apify usage included: text, author, likes and date, no login or cookies. /reel/, /reels/ and /p/ links work, with many reels in one run and an exact limit for each of them.",
       "storeUrl": "https://apify.com/dz_omar/instagram-comment-scraper?fpr=smcx63",
       "icon": "/icons/instagram-comment-scraper.webp",
       "apifyCategories": [
@@ -16285,18 +16295,18 @@
         "PROFILES",
         "RUN"
       ],
-      "usersRank": 701,
+      "usersRank": 709,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "comment-result",
             "title": "Comment result",
-            "description": "One top-level Instagram comment successfully extracted and delivered to the dataset.",
+            "description": "One top-level Instagram comment delivered to your dataset.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.0003
+            "priceFreePlanUsd": 0.00025,
+            "priceLowestUsd": 0.00018
           }
         ]
       },
@@ -16403,7 +16413,7 @@
         "VIDEOS",
         "RUN"
       ],
-      "usersRank": 9,
+      "usersRank": 10,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -16712,7 +16722,7 @@
         "COMPANY_DATA",
         "RUN"
       ],
-      "usersRank": 2,
+      "usersRank": 1,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -18508,7 +18518,7 @@
         "VIDEOS",
         "RUN"
       ],
-      "usersRank": 202,
+      "usersRank": 207,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -18665,7 +18675,7 @@
         "SOCIAL_POSTS",
         "RUN"
       ],
-      "usersRank": 9,
+      "usersRank": 10,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -18907,8 +18917,8 @@
       "slug": "linkedin-jobs-scraper",
       "pageSlug": "linkedin-jobs-scraper",
       "id": "Kb4wPJu4Re5u7iFLU",
-      "storeTitle": "LinkedIn Jobs Scraper 💼 Salary, Recruiter & Applicant Data",
-      "storeDescription": "Scrape LinkedIn job postings in bulk — title, company, exact posting date, location, salary range parsed to min/max, seniority, employment type, industry, applicant count, full description, and the recruiter who posted the job. Pay per job returned, with no per-run startup fee. No login needed.",
+      "storeTitle": "LinkedIn Jobs Scraper",
+      "storeDescription": "Scrape LinkedIn jobs for $0.20 per 1,000, Apify usage included and no start fee: full description, parsed salary, recruiter and number of applicants, no login. Paste a LinkedIn search link, or type job titles, places and companies in plain words. Exact posting dates.",
       "storeUrl": "https://apify.com/dz_omar/linkedin-jobs-scraper?fpr=smcx63",
       "icon": "/icons/linkedin-jobs-scraper.webp",
       "apifyCategories": [
@@ -18920,18 +18930,18 @@
         "SOCIAL_POSTS",
         "RUN"
       ],
-      "usersRank": 94,
+      "usersRank": 96,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "job-scraped",
             "title": "💼 Job Scraped",
-            "description": "Charged once per job delivered to your dataset — including the full description, published salary range, seniority, employment type, industry, applicant count, work arrangement and, where the…",
+            "description": "Charged once per job delivered to your dataset, with the full description, published salary range, seniority, employment type, industry, applicant count, work arrangement and, where the posting…",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.0007,
-            "priceLowestUsd": 0.00045
+            "priceFreePlanUsd": 0.0002,
+            "priceLowestUsd": 0.00014
           }
         ]
       },
@@ -18941,7 +18951,7 @@
           "title": "🔗 LinkedIn job URLs",
           "type": "array",
           "required": false,
-          "description": "Paste LinkedIn job URLs straight from your browser — a search page ( /jobs/search?keywords=…&location=… ), or a single job link ( /jobs/view/4466429011 )."
+          "description": "Paste LinkedIn job URLs straight from your browser: a search page ( https://www.linkedin.com/jobs/search/?keywords=…&location=… ) or a single job ( https://www.linkedin.com/jobs/view/4466429011 )."
         },
         {
           "name": "keywords",
@@ -19101,7 +19111,7 @@
           "title": "📅 Posted on or after",
           "type": "string",
           "required": false,
-          "description": "Drop anything posted before this date."
+          "description": "Drop anything posted before this date: a day, or an age such as 3 days."
         },
         {
           "name": "maxItems",
@@ -19136,7 +19146,7 @@
           "title": "♻️ Remove duplicate jobs",
           "type": "boolean",
           "required": false,
-          "description": "A job matching several of your searches is delivered once, with every search that found it listed on the row."
+          "description": "A job matching several of your searches is delivered, and charged, once."
         },
         {
           "name": "maxConcurrency",
@@ -19193,7 +19203,7 @@
           "name": "posted_date",
           "label": "Posted",
           "type": "string",
-          "description": "The exact calendar date the job was posted, taken from the posting's own machine-readable date — not reconstructed from text like \"3 weeks ago\", so it stays accurate for old postings."
+          "description": "The exact calendar date the job was posted, as LinkedIn's list of results gives it, not reconstructed from text like \"3 weeks ago\"."
         },
         {
           "name": "posted_relative",
@@ -19235,7 +19245,7 @@
           "name": "workplace_type",
           "label": "Remote?",
           "type": "string",
-          "description": "Work arrangement, read from what the employer wrote in the title, location and description."
+          "description": "Work arrangement, found by the words remote, hybrid and on-site in the title, the location and the first 1,500 characters of the description."
         },
         {
           "name": "salary",
@@ -19373,7 +19383,7 @@
           "name": "detail_scraped",
           "label": "Details fetched",
           "type": "boolean",
-          "description": "False when the row carries only the fields visible on the search card."
+          "description": "False when the row carries only the fields of the results list: full details were switched off, or the job page could not be read (see detailerror)."
         },
         {
           "name": "detail_error",
@@ -19409,7 +19419,7 @@
           "name": "charged",
           "label": "Charged",
           "type": "boolean",
-          "description": "Whether this row was billed."
+          "description": "Whether this job was charged."
         },
         {
           "name": "charge_skip_reason",
@@ -19438,7 +19448,7 @@
         "VIDEOS",
         "RUN"
       ],
-      "usersRank": 296,
+      "usersRank": 297,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -20000,7 +20010,7 @@
         "SERVER_ACTOR",
         "SINGLE_TENANT_SERVER"
       ],
-      "usersRank": 98,
+      "usersRank": 108,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -20062,134 +20072,6 @@
       ]
     },
     {
-      "slug": "network-security-scanner",
-      "pageSlug": "network-security-scanner",
-      "id": "EDWoUbnHnQHbPuOrP",
-      "storeTitle": "Network Security Scanner 🔐 SSL Domains, Headers & Masscan",
-      "storeDescription": "Scan IP addresses or CIDR ranges, including AWS and Google Cloud, and get each live service's SSL certificate domain, response headers, page title, redirect and body. Masscan for fast port discovery or a direct IP list. For authorized security testing.",
-      "storeUrl": "https://apify.com/dz_omar/network-security-scanner?fpr=smcx63",
-      "icon": "/icons/network-security-scanner.webp",
-      "apifyCategories": [
-        "DEVELOPER_TOOLS",
-        "DEVELOPER_AND_TECH",
-        "AUTOMATION",
-        "RUN"
-      ],
-      "usersRank": 25,
-      "pricing": {
-        "model": "FREE",
-        "events": []
-      },
-      "input": [
-        {
-          "name": "used_masscan",
-          "title": "Use Masscan for Scanning (Checkbox) and provide CIDR IF NOT Provide IP Address…",
-          "type": "boolean",
-          "required": true,
-          "description": "Check this box to use Masscan for scanning a CIDR."
-        },
-        {
-          "name": "Ips_or_CIDR",
-          "title": "CIDR or IP Addresses",
-          "type": "array",
-          "required": true,
-          "description": "Specify the CIDR ranges or IP addresses you wish to scan."
-        },
-        {
-          "name": "masscan_port",
-          "title": "Masscan Ports",
-          "type": "string",
-          "required": false,
-          "description": "Define the ports you wish to scan, separated by commas."
-        },
-        {
-          "name": "masscan_rate",
-          "title": "Masscan Rate",
-          "type": "integer",
-          "required": false,
-          "description": "Specify the rate of packets to be sent per second during the scan."
-        },
-        {
-          "name": "max_results",
-          "title": "Maximum Results Limit",
-          "type": "integer",
-          "required": false,
-          "description": "Set a limit on the number of results to return from the scan."
-        },
-        {
-          "name": "Ports",
-          "title": "HTTP/HTTPS Ports",
-          "type": "array",
-          "required": false,
-          "description": "Specify the HTTP/HTTPS ports to be checked for connections (e.g., 80, 8080, 443)."
-        },
-        {
-          "name": "timeout",
-          "title": "Request Timeout",
-          "type": "integer",
-          "required": false,
-          "description": "Specify the timeout value in seconds for HTTP/HTTPS requests."
-        },
-        {
-          "name": "semaphore_limit",
-          "title": "Semaphore Limit",
-          "type": "integer",
-          "required": false,
-          "description": "Limit the number of concurrent requests sent during the scan to manage server load."
-        }
-      ],
-      "output": [
-        {
-          "name": "title",
-          "label": "title",
-          "type": "",
-          "description": ""
-        },
-        {
-          "name": "redirected_url",
-          "label": "redirectedurl",
-          "type": "",
-          "description": ""
-        },
-        {
-          "name": "request",
-          "label": "request",
-          "type": "",
-          "description": ""
-        },
-        {
-          "name": "port",
-          "label": "port",
-          "type": "",
-          "description": ""
-        },
-        {
-          "name": "ip",
-          "label": "ip",
-          "type": "",
-          "description": ""
-        },
-        {
-          "name": "domain",
-          "label": "domain",
-          "type": "",
-          "description": ""
-        },
-        {
-          "name": "response_text",
-          "label": "responsetext",
-          "type": "",
-          "description": ""
-        },
-        {
-          "name": "response_headers",
-          "label": "responseheaders",
-          "type": "",
-          "description": ""
-        }
-      ]
-    },
-    {
       "slug": "new-jersey-business-scraper",
       "pageSlug": "new-jersey-business-scraper",
       "id": "cfUAbGbVgiECIlibV",
@@ -20206,7 +20088,7 @@
         "COMPANY_DATA",
         "RUN"
       ],
-      "usersRank": 2,
+      "usersRank": 1,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -20465,7 +20347,7 @@
         "COMPANY_DATA",
         "RUN"
       ],
-      "usersRank": 1,
+      "usersRank": 2,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -20820,7 +20702,7 @@
         "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 2,
+      "usersRank": 1,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -21053,10 +20935,38 @@
         "SOCIAL_POSTS",
         "RUN"
       ],
-      "usersRank": 14,
+      "usersRank": 18,
       "pricing": {
-        "model": "FREE",
-        "events": []
+        "model": "PAY_PER_EVENT",
+        "events": [
+          {
+            "id": "apify-actor-start",
+            "title": "Actor Start",
+            "description": "Charged when the Actor starts running.",
+            "oneTime": true,
+            "primary": false,
+            "priceFreePlanUsd": 0.002,
+            "priceLowestUsd": 0.001
+          },
+          {
+            "id": "apify-default-dataset-item",
+            "title": "Product",
+            "description": "One row saved to the dataset: a Product Hunt product (with its ranks, makers, hunter, links, reviews and comments), a search result, a maker profile or a follower.",
+            "oneTime": false,
+            "primary": true,
+            "priceFreePlanUsd": 0.001,
+            "priceLowestUsd": 0.0006
+          },
+          {
+            "id": "email-found",
+            "title": "Company email found",
+            "description": "One public contact email discovered on a product's own website.",
+            "oneTime": false,
+            "primary": false,
+            "priceFreePlanUsd": 0.003,
+            "priceLowestUsd": 0.002
+          }
+        ]
       },
       "input": [
         {
@@ -21623,7 +21533,7 @@
         "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 1,
+      "usersRank": 2,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -22041,9 +21951,13 @@
       "storeUrl": "https://apify.com/dz_omar/propwire-scraper?fpr=smcx63",
       "icon": "/icons/propwire-scraper.webp",
       "apifyCategories": [
+        "GENERATE_LEADS",
+        "REAL_ESTATE",
+        "CONTACT_DETAILS",
+        "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 2,
+      "usersRank": 1,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -22388,7 +22302,7 @@
         "SOCIAL_POSTS",
         "RUN"
       ],
-      "usersRank": 1,
+      "usersRank": 2,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -23041,7 +22955,7 @@
         "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 32,
+      "usersRank": 34,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -23310,7 +23224,7 @@
         "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 73,
+      "usersRank": 78,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -23595,7 +23509,7 @@
         "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 65,
+      "usersRank": 67,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -25462,7 +25376,7 @@
         "GENERIC_SCRAPERS",
         "RUN"
       ],
-      "usersRank": 352,
+      "usersRank": 353,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -25571,7 +25485,7 @@
       "pageSlug": "shopee-reviews-scraper",
       "id": "yfL3LagfH8d0oEMEp",
       "storeTitle": "Shopee Reviews Scraper ⭐ Photos, Videos & Star-Rating Filters",
-      "storeDescription": "Get Shopee reviews from any shop or product URL in 8 markets: star rating, review text, quality/seller/delivery sub-ratings, photos, videos, variation, reviewer and seller reply. Filter by stars, text or media. No Shopee account needed.",
+      "storeDescription": "Scrape Shopee reviews from shop and product links in 8 markets for $1.40 per 1,000, Apify usage included: stars, text, photos, videos, variation, reviewer and seller reply, no Shopee account needed. Also quality, seller and delivery ratings. Filter by stars, text or media.",
       "storeUrl": "https://apify.com/dz_omar/shopee-reviews-scraper?fpr=smcx63",
       "icon": "/icons/shopee-reviews-scraper.webp",
       "apifyCategories": [
@@ -25582,18 +25496,18 @@
         "REVIEWS",
         "RUN"
       ],
-      "usersRank": 21,
+      "usersRank": 130,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.005,
-            "priceLowestUsd": 0.003
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "review-scraped",
@@ -25601,8 +25515,8 @@
             "description": "One Shopee review delivered to your dataset: stars, text, sub-ratings, product and variation, photos, videos, reviewer and seller reply.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.003,
-            "priceLowestUsd": 0.0021
+            "priceFreePlanUsd": 0.0014,
+            "priceLowestUsd": 0.00095
           }
         ]
       },
@@ -25920,9 +25834,17 @@
       "storeUrl": "https://apify.com/dz_omar/shopify-app-store-scraper?fpr=smcx63",
       "icon": "/icons/shopify-app-store-scraper.webp",
       "apifyCategories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "RESEARCH_APP_STORES_AND_SOFTWARE_MARKETS",
+        "DEVELOPER_AND_TECH",
+        "ECOMMERCE",
+        "SHOPIFY",
+        "CONTACT_DETAILS",
+        "PRODUCTS",
+        "REVIEWS",
         "RUN"
       ],
-      "usersRank": 1,
+      "usersRank": 2,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -26674,7 +26596,7 @@
         "VIDEOS",
         "RUN"
       ],
-      "usersRank": 717,
+      "usersRank": 723,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -27184,7 +27106,7 @@
         "PROFILES",
         "RUN"
       ],
-      "usersRank": 2,
+      "usersRank": 4,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -27613,7 +27535,7 @@
         "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 2,
+      "usersRank": 1,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -27843,9 +27765,10 @@
       "storeUrl": "https://apify.com/dz_omar/tennis-abstract-scraper?fpr=smcx63",
       "icon": "/icons/tennis-abstract-scraper.webp",
       "apifyCategories": [
+        "OTHER",
         "RUN"
       ],
-      "usersRank": 1,
+      "usersRank": 2,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -28526,7 +28449,7 @@
         "SERVER_ACTOR",
         "SINGLE_TENANT_SERVER"
       ],
-      "usersRank": 2,
+      "usersRank": 3,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -28964,7 +28887,7 @@
         "VIDEOS",
         "RUN"
       ],
-      "usersRank": 71,
+      "usersRank": 73,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -29320,7 +29243,7 @@
         "REVIEWS",
         "RUN"
       ],
-      "usersRank": 8,
+      "usersRank": 10,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -29587,7 +29510,7 @@
         "VIDEOS",
         "RUN"
       ],
-      "usersRank": 208,
+      "usersRank": 246,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -30369,7 +30292,7 @@
         "PROFILES",
         "RUN"
       ],
-      "usersRank": 1,
+      "usersRank": 3,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -30621,7 +30544,7 @@
         "COMPANY_DATA",
         "RUN"
       ],
-      "usersRank": 1,
+      "usersRank": 2,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -31030,7 +30953,7 @@
         "VIDEOS",
         "RUN"
       ],
-      "usersRank": 292,
+      "usersRank": 299,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -31494,7 +31417,7 @@
         "SERVER_ACTOR",
         "SINGLE_TENANT_SERVER"
       ],
-      "usersRank": 1100,
+      "usersRank": 1128,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -31689,7 +31612,7 @@
         "COMPANY_DATA",
         "RUN"
       ],
-      "usersRank": 2,
+      "usersRank": 1,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -31960,7 +31883,7 @@
       "pageSlug": "yandex-reverse-image-search",
       "id": "OApEcfLfUVvnqyIid",
       "storeTitle": "Yandex Reverse Image Search 🔍 File Upload, OCR & All Regions",
-      "storeDescription": "Find where any image appears online. Search by picture instead of keywords: paste a link or upload a file and get matching pages, visually similar images, other resolutions, text read from the picture, and descriptive tags.",
+      "storeDescription": "Find where an image appears online with Yandex reverse image search, for $1.90 per 1,000 results, Apify usage included: paste a link or upload a file. Pages with the same image link count as one result. Also returns similar images, other sizes, text read from the picture and tags.",
       "storeUrl": "https://apify.com/dz_omar/yandex-reverse-image-search?fpr=smcx63",
       "icon": "/icons/yandex-reverse-image-search.webp",
       "apifyCategories": [
@@ -31971,7 +31894,7 @@
         "SEARCH_RESULTS",
         "RUN"
       ],
-      "usersRank": 61,
+      "usersRank": 62,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -31981,8 +31904,8 @@
             "description": "Charged once per result row delivered to the dataset: a page where the image appears, a visually similar image, another resolution of the image, an image tag, text read out of the image, a barcode,…",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.015,
-            "priceLowestUsd": 0.004
+            "priceFreePlanUsd": 0.0019,
+            "priceLowestUsd": 0.0013
           }
         ]
       },
@@ -32034,7 +31957,7 @@
           "title": "🧹 Remove duplicate images",
           "type": "boolean",
           "required": false,
-          "description": "On (default): if the same picture is found on several pages, you get one row listing every page that carries it, in a 'pages' column."
+          "description": "On (default): if several pages use the same image link, you get one row that lists all of these pages in a 'pages' column."
         }
       ],
       "output": [
@@ -32297,7 +32220,7 @@
       "pageSlug": "youtube-comments-scraper",
       "id": "tr9rAbZXMLv98dLMt",
       "storeTitle": "YouTube Comments Scraper 💬 Replies, Hearts, Pins & API",
-      "storeDescription": "Extract YouTube comments from videos, Shorts and live streams with author info, likes, timestamps, creator hearts and pins, plus nested replies. Sort by top or newest. Also callable as an API that streams comments with resumable tokens. For sentiment analysis and research.",
+      "storeDescription": "Extract YouTube comments and replies for $0.19 per 1,000 plus $0.0005 per run, Apify usage included: text, author, likes, creator hearts, pins and nested replies from videos, Shorts and live streams. Get only new comments with a date filter, or call it as an API.",
       "storeUrl": "https://apify.com/dz_omar/youtube-comments-scraper?fpr=smcx63",
       "icon": "/icons/youtube-comments-scraper.webp",
       "apifyCategories": [
@@ -32310,36 +32233,36 @@
         "MULTI_TENANT_SERVER",
         "SERVER_ACTOR"
       ],
-      "usersRank": 106,
+      "usersRank": 109,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "parent-comments",
             "title": "Parent Comments",
-            "description": "Top-level comments extracted from YouTube",
+            "description": "One top-level YouTube comment delivered to your dataset: text, author, likes, dates, creator heart and pin, video title and channel.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.003,
-            "priceLowestUsd": 0.0008
+            "priceFreePlanUsd": 0.00019,
+            "priceLowestUsd": 0.00013
           },
           {
             "id": "reply-comments",
             "title": "Reply Comments",
-            "description": "Nested reply comments to parent comments",
+            "description": "One reply delivered inside its comment.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.0015,
-            "priceLowestUsd": 0.0004
+            "priceFreePlanUsd": 0.00019,
+            "priceLowestUsd": 0.00013
           },
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.01,
-            "priceLowestUsd": 0.001
+            "priceFreePlanUsd": 0.0005,
+            "priceLowestUsd": 0.0005
           }
         ]
       },
@@ -32370,6 +32293,13 @@
           "description": "🧮 Maximum number of top-level comments to extract per video."
         },
         {
+          "name": "oldestCommentDate",
+          "title": "📅 Only comments newer than",
+          "type": "string",
+          "required": false,
+          "description": "Optional. Get only the comments that are newer than a date (2026-12-01) or an age (3 days, 2 weeks)."
+        },
+        {
           "name": "maxRepliesPerComment",
           "title": "💬 Max Replies Per Comment",
           "type": "integer",
@@ -32391,6 +32321,30 @@
           "description": "The video URL as given in the input."
         },
         {
+          "name": "videoTitle",
+          "label": "Video",
+          "type": "string",
+          "description": "Title of the video."
+        },
+        {
+          "name": "channelName",
+          "label": "Channel",
+          "type": "string",
+          "description": "Name of the channel that published the video."
+        },
+        {
+          "name": "channelId",
+          "label": "Channel ID",
+          "type": "string",
+          "description": "ID of the channel that published the video."
+        },
+        {
+          "name": "videoCommentCount",
+          "label": "Comments on video",
+          "type": "integer",
+          "description": "How many comments and replies YouTube counts for the whole video."
+        },
+        {
           "name": "commentsDisabled",
           "label": "Comments disabled",
           "type": "boolean",
@@ -32409,6 +32363,12 @@
           "description": "YouTube's identifier of the top-level comment."
         },
         {
+          "name": "commentUrl",
+          "label": "Comment link",
+          "type": "string",
+          "description": "Opens the video with this comment on top."
+        },
+        {
           "name": "authorName",
           "label": "Author",
           "type": "string",
@@ -32416,7 +32376,7 @@
         },
         {
           "name": "authorChannelId",
-          "label": "Channel ID",
+          "label": "Author channel ID",
           "type": "string",
           "description": "Channel ID of the comment's author."
         },
@@ -32439,10 +32399,28 @@
           "description": "When the comment was posted, as YouTube shows it (relative)."
         },
         {
+          "name": "publishedAtApprox",
+          "label": "Approx. date",
+          "type": "string",
+          "description": "Date worked out from the age YouTube shows (ISO 8601, UTC)."
+        },
+        {
+          "name": "isEdited",
+          "label": "Edited",
+          "type": "boolean",
+          "description": "True when the author edited the comment."
+        },
+        {
           "name": "likeCount",
-          "label": "Likes",
+          "label": "Likes as shown",
           "type": "string | integer | number",
-          "description": "Like count as YouTube shows it (e.g."
+          "description": "Like count as YouTube shows it, for example \"3\" or \"1.2K\"; \"0\" when the comment has no likes."
+        },
+        {
+          "name": "likes",
+          "label": "Likes",
+          "type": "integer",
+          "description": "Like count as a whole number for sorting and sums."
         },
         {
           "name": "replyCount",
@@ -32472,7 +32450,7 @@
           "name": "isPinned",
           "label": "Pinned",
           "type": "boolean",
-          "description": "True when the comment is pinned."
+          "description": "True when the creator pinned the comment."
         },
         {
           "name": "replies",
@@ -32704,7 +32682,7 @@
         "VIDEOS",
         "RUN"
       ],
-      "usersRank": 587,
+      "usersRank": 609,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -33220,10 +33198,29 @@
         "VIDEOS",
         "RUN"
       ],
-      "usersRank": 21,
+      "usersRank": 22,
       "pricing": {
-        "model": "FREE",
-        "events": []
+        "model": "PAY_PER_EVENT",
+        "events": [
+          {
+            "id": "apify-actor-start",
+            "title": "Actor Start",
+            "description": "Charged when the Actor starts running.",
+            "oneTime": true,
+            "primary": false,
+            "priceFreePlanUsd": 0.005,
+            "priceLowestUsd": 0.001
+          },
+          {
+            "id": "short-result",
+            "title": "Short returned",
+            "description": "Charged once per YouTube Short saved to the dataset, with its exact view, like and comment counts, publish date, views per day, viral score and engagement rate.",
+            "oneTime": false,
+            "primary": true,
+            "priceFreePlanUsd": 0.004,
+            "priceLowestUsd": 0.002
+          }
+        ]
       },
       "input": [
         {
@@ -33464,14 +33461,14 @@
         "SERVER_ACTOR",
         "SINGLE_TENANT_SERVER"
       ],
-      "usersRank": 14,
+      "usersRank": 15,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "translation-input-words",
-            "title": "Translation Input Processing",
-            "description": "Cost for processing input data (per 1,000 words)",
+            "title": "Word of the original",
+            "description": "Charged per word of the original video: title, description and subtitles.",
             "oneTime": false,
             "primary": true,
             "priceFreePlanUsd": 0.00001,
@@ -33479,8 +33476,8 @@
           },
           {
             "id": "translation-output-words",
-            "title": "Translation Output Generation",
-            "description": "Cost for generating translated output (per 1,000 words)",
+            "title": "Word of the translation",
+            "description": "Charged per word of every translation that is delivered: title, description and subtitles.",
             "oneTime": false,
             "primary": false,
             "priceFreePlanUsd": 0.00001,
@@ -33494,83 +33491,101 @@
           "title": "📺 YouTube Video URLs",
           "type": "array",
           "required": true,
-          "description": "Add one or more YouTube video URLs to translate."
+          "description": "One or more YouTube videos."
         },
         {
           "name": "targetLanguages",
           "title": "🗣️ Target Languages",
           "type": "array",
           "required": true,
-          "description": "Select one or more languages you want to translate to."
+          "description": "The languages you want subtitles in."
         },
         {
           "name": "Lingo_api_key",
           "title": "🔑 Lingo.dev API Key",
           "type": "string",
           "required": true,
-          "description": "Your Lingo.dev API key for AI-powered translation."
+          "description": "Your own key of the translation service Lingo.dev ."
         }
       ],
       "output": [
         {
           "name": "videoId",
           "label": "📺 Video ID",
-          "type": "",
-          "description": ""
+          "type": "string",
+          "description": "The 11-character ID of the YouTube video."
         },
         {
           "name": "videoUrl",
-          "label": "🔗 URL",
-          "type": "",
-          "description": ""
+          "label": "📺 Video",
+          "type": "string",
+          "description": "Link of the YouTube video."
         },
         {
           "name": "original",
-          "label": "📝 Original",
-          "type": "",
-          "description": ""
+          "label": "Original",
+          "type": "object",
+          "description": "Title, description and facts of the original video."
         },
         {
           "name": "translated",
-          "label": "🌍 Translated",
-          "type": "",
-          "description": ""
+          "label": "Translation",
+          "type": "object",
+          "description": "The translated texts and the text file."
         },
         {
           "name": "subtitleFile",
-          "label": "📁 SRT File",
-          "type": "",
-          "description": ""
+          "label": "Subtitle file",
+          "type": "object",
+          "description": "The translated subtitles."
         },
         {
-          "name": "metadata",
-          "label": "ℹ️ Metadata",
-          "type": "",
-          "description": ""
+          "name": "status",
+          "label": "⚠️ Status",
+          "type": "string",
+          "description": "Only on rows without a translation: SKIPPED, NOTRANSCRIPT, TRANSCRIPTNOTREAD, TRANSLATIONERROR, INVALIDURL, EXTRACTIONFAILED or VALIDATIONFAILED."
         },
         {
-          "name": "subtitleFile.filename",
-          "label": "📄 Filename",
-          "type": "",
-          "description": ""
+          "name": "message",
+          "label": "ℹ️ Message",
+          "type": "string",
+          "description": "Only on rows without a translation: what happened and what you can do."
         },
         {
-          "name": "subtitleFile.language",
-          "label": "🗣️ Language",
-          "type": "",
-          "description": ""
+          "name": "videoTitle",
+          "label": "Video title",
+          "type": "string",
+          "description": "Only on rows without a translation: title of the video, when it is known."
         },
         {
-          "name": "subtitleFile.format",
-          "label": "📋 Format",
-          "type": "",
-          "description": ""
+          "name": "language",
+          "label": "Language",
+          "type": "string",
+          "description": "Only on rows without a translation: the target language that is missing."
         },
         {
-          "name": "subtitleFile.downloadUrl",
-          "label": "⬇️ Download",
-          "type": "",
-          "description": ""
+          "name": "error",
+          "label": "Error",
+          "type": "string",
+          "description": "Only on rows with a failed translation: the reason."
+        },
+        {
+          "name": "code",
+          "label": "Code",
+          "type": "string",
+          "description": "Only when the run could not work with the input: a short code of the reason."
+        },
+        {
+          "name": "url",
+          "label": "Link",
+          "type": "string",
+          "description": "Only on INVALIDURL rows: the link that is not a YouTube video."
+        },
+        {
+          "name": "timestamp",
+          "label": "Time",
+          "type": "string",
+          "description": "Only on rows without a translation: when the row was written."
         }
       ]
     },
@@ -33595,7 +33610,7 @@
         "MULTI_TENANT_SERVER",
         "SERVER_ACTOR"
       ],
-      "usersRank": 1065,
+      "usersRank": 1070,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -33604,16 +33619,16 @@
             "title": "Basic Video Metadata",
             "description": "Charge per successfully scraped video.",
             "oneTime": false,
-            "primary": false,
+            "primary": true,
             "priceFreePlanUsd": 0.015,
             "priceLowestUsd": 0.008
           },
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
-            "primary": true,
+            "primary": false,
             "priceFreePlanUsd": 0.009,
             "priceLowestUsd": 0.0005
           }
@@ -33883,7 +33898,7 @@
         "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 89,
+      "usersRank": 90,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -34615,7 +34630,7 @@
         "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 32,
+      "usersRank": 33,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -34829,7 +34844,7 @@
         "VIDEOS",
         "RUN"
       ],
-      "usersRank": 330,
+      "usersRank": 348,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [

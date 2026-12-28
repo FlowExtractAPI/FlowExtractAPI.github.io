@@ -2,7 +2,7 @@
   "generatedAt": "2026-06-23T11:35:49.9697744-11:00",
   "sourceRoot": "D:/Dev/Apify",
   "owner": "dz_omar",
-  "total": 36,
+  "total": 35,
   "categories": {
     "ads": "Advertising Intelligence",
     "real-estate": "Real Estate",
@@ -749,26 +749,6 @@
       "source": {
         "dir": "Tools/california-bizfile-scraper",
         "readme": "Tools/california-bizfile-scraper/README.md",
-        "exists": true
-      },
-      "onSite": true
-    },
-    {
-      "slug": "network-security-scanner",
-      "name": "SSL Checker",
-      "category": "tools",
-      "subcategory": "security",
-      "status": "public",
-      "apifyUrl": "https://apify.com/dz_omar/network-security-scanner?fpr=smcx63",
-      "image": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/EDWoUbnHnQHbPuOrP/twg9feArUAQ8znmax-cloudflare-ip-tracing.jpg",
-      "description": "The SSL Checker actor scans IPs or subnets for SSL certificate details using masscan. It retrieves response headers, titles, and redirected URLs for HTTP and HTTPS. Customize parameters and set result limits for efficient scanning.",
-      "metaTitle": "SSL & Masscan IP Scanner with Proxy Support",
-      "metaDescription": "Automate SSL certificate checks and IP scanning with Masscan. Extract real IPs for domains, support proxy setup, and fetch domain info for network security tasks.",
-      "featured": false,
-      "docsPath": "network-security-scanner",
-      "source": {
-        "dir": "Tools/network-security-scanner",
-        "readme": "Tools/network-security-scanner/README.md",
         "exists": true
       },
       "onSite": true

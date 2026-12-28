@@ -1,12 +1,12 @@
 {
   "actor": "dz_omar/bing-reverse-image-search",
-  "runId": "rnxexqEQxbVDnwxLB",
+  "runId": "KmvFpZGBV4L0dicsy",
   "status": "SUCCEEDED",
-  "date": "2026-11-18",
-  "finishedAt": "2026-11-18T11:13:52.031Z",
+  "date": "2026-12-28",
+  "finishedAt": "2026-12-28T22:48:06.931Z",
   "itemCount": 25,
-  "sampleCount": 19,
-  "costUsd": 0.028,
-  "buildNumber": "0.0.3",
-  "account": "APIFY_TOKEN_TESTER_1"
+  "sampleCount": 20,
+  "costUsd": 0.00372,
+  "buildNumber": "0.0.15",
+  "account": "APIFY_TOKEN_TESTER_4"
 }
