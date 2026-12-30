@@ -39,7 +39,7 @@ async function usage(request, env) {
     const m = JSON.parse(raw);
     const event = m.t === 'ui_error' ? 'ui_error' : 'ui_click';
     const ua = request.headers.get('user-agent') || '';
-    env.EVENTS?.writeDataPoint({ blobs: [event, String(m.l || '').slice(0, 96), String(m.d || '').slice(0, 160), String(m.p || '').slice(0, 120), ua && !BOT_UA.test(ua) ? 'human' : 'bot'], doubles: [1], indexes: [event] });
+    env.EVENTS?.writeDataPoint({ blobs: [event, String(m.l || '').slice(0, 96), String(m.d || '').slice(0, 160), String(m.p || '').slice(0, 120), ua && !BOT_UA.test(ua) && !m.w ? 'human' : 'bot'], doubles: [1], indexes: [event] });
   } catch { /* counting must never break anything */ }
   return new Response(null, { status: 204 });
 }

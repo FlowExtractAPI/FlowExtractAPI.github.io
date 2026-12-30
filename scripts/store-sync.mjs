@@ -8,6 +8,9 @@
 //   NEW      public actor with no page (content/actors/<slug>.json missing)  -> add a page (see REBUILD/ACTORS.md)
 //   GONE     page whose actor is no longer public                            -> ask the operator (redirect or keep)
 //   CHANGED  Store title / SEO title / description / SEO description / README / categories / pricing since last sync
+//            (pricing = the price IN EFFECT now, the one pull-data shows on the site)
+//   SCHEDULED a new Store price was announced for a later date (Apify's 14-day notice). The site keeps today's price;
+//            on/after that date this tool reports CHANGED pricing -> pull-data + deploy (2026-12-30: Bing Reverse Image)
 //   NAME     the Store title changed since last sync AND the page label/h1 differs from the new Store name (title before
 //            its emoji / hook part). Page names that differ on purpose (chosen for a search keyword) are not reported
 //            until the operator renames the actor again.
@@ -33,15 +36,20 @@ const get = async (url) => {
 const baseName = (t) => String(t || '').replace(/^[\p{Extended_Pictographic}☀-➿️\s]+/u, '').split(/\s[\p{Extended_Pictographic}☀-➿\u{1F1E6}-\u{1F1FF}]|\s[|–—:]\s/u)[0].trim();
 
 const list = (await get(`https://api.apify.com/v2/store?username=${OWNER}&limit=200`)).items;
+const nowIso = new Date().toISOString();
+const priceStr = (p) => (p ? JSON.stringify(p.pricingPerEvent || p.pricePerUnitUsd || p.pricingModel) : '');
 const now = {};
 for (let i = 0; i < list.length; i += 8) {
   await Promise.all(list.slice(i, i + 8).map(async (s) => {
     const a = await get(`https://api.apify.com/v2/acts/${OWNER}~${s.name}`);
-    const price = (a.pricingInfos || []).slice(-1)[0] || null;
+    // price in effect now (last one already started) + a price announced for later, if any
+    const infos = a.pricingInfos || [];
+    const price = infos.filter((x) => !x.startedAt || x.startedAt <= nowIso).slice(-1)[0] || null;
+    const next = infos.filter((x) => x.startedAt && x.startedAt > nowIso).slice(-1)[0] || null;
     now[a.name.toLowerCase()] = {
       name: a.name, title: a.title || '', seoTitle: a.seoTitle || '', description: a.description || '',
       seoDescription: a.seoDescription || '', readme: a.readmeSummary || '', categories: (a.categories || []).join(','),
-      pricing: price ? JSON.stringify(price.pricingPerEvent || price.pricePerUnitUsd || price.pricingModel) : '', modifiedAt: a.modifiedAt,
+      pricing: priceStr(price), pricingNext: next ? `${next.startedAt} ${priceStr(next)}` : '', modifiedAt: a.modifiedAt,
     };
   }));
 }
@@ -58,6 +66,7 @@ for (const [slug, a] of Object.entries(now)) {
       if ((b[k] || '') !== (a[k] || '')) out.push(`CHANGED  ${slug} · ${k}` + (k === 'readme' || k === 'pricing' ? '' : `\n           was: ${String(b[k]).slice(0, 160)}\n           now: ${String(a[k]).slice(0, 160)}`));
     }
   }
+  if (a.pricingNext && (!b || b.pricingNext !== a.pricingNext)) out.push(`SCHEDULED ${slug} · new Store price from ${a.pricingNext.slice(0, 16).replace('T', ' ')} UTC: the site keeps today's price until then`);
   const p = pages[slug];
   if (p && b && b.title !== a.title) {
     const want = baseName(a.title);

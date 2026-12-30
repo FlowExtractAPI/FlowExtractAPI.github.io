@@ -1,6 +1,7 @@
 // check-content.mjs: fails the build when the keyword-control rules are broken.
 // One content file per page; unique primaryKeyword across ALL pages; title <= 60; meta <= 160;
 // every public actor has a content file and every content file a public actor.
+import { flightDates } from './flight-demo-link.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -39,6 +40,11 @@ for (const { kind, file, doc } of pages) {
     if (doc.sourceHub && !sourceHubs.has(doc.sourceHub) && !(site.plannedSourceHubs || []).includes(doc.sourceHub)) errors.push(`${name}: unknown sourceHub "${doc.sourceHub}"`);
     if (!['basic', 'unique'].includes(doc.mode)) errors.push(`${name}: mode must be basic or unique`);
     if (!actors.some((a) => a.slug === doc.slug)) errors.push(`${name}: slug "${doc.slug}" is not a public actor in data/actors.json`);
+    if (doc.liveDemo && /google\.[a-z.]+\/travel\/flights/.test(doc.liveDemo.sample)) {
+      // the example's dates live inside the link: fail 14 days before departure (it stopped working on 2026-12-30)
+      const depart = flightDates(doc.liveDemo.sample)[0];
+      if (depart && depart < new Date(Date.now() + 14 * 86400000).toISOString().slice(0, 10)) errors.push(`${name}: the live demo's Google Flights example departs ${depart}: renew it with node scripts/flight-demo-link.mjs`);
+    }
     if (doc.liveDemo) {
       // the default link is answered from KV by the Worker: demo-actors.json must name the same link
       const demo = JSON.parse(fs.readFileSync(path.join(ROOT, 'worker/demo-actors.json'), 'utf8'))[doc.liveDemo.actor];

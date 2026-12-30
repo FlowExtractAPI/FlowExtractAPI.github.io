@@ -1,7 +1,9 @@
 // pull-data.mjs: refresh the build's public data files. Runs on the operator's machine only.
 //
-// Reads (never writes): the public Apify Store list, each actor's .actor/ schemas under D:\Dev\Apify
-// (folder map in scripts/sources.json), and the PRIVATE snapshot ../../FlowExtract_API_Actors.json.
+// Reads (never writes): the public Apify Store list, each actor's LIVE build definition (public endpoint
+// /v2/acts/<owner>~<name>/builds/default: input fields + dataset schema, exactly what visitors get today), the local
+// .actor/ schemas under D:\Dev\Apify only as a fallback (folder map in scripts/sources.json; a local copy can be ahead
+// of the live build, e.g. a field still on beta), and the PRIVATE snapshot ../../FlowExtract_API_Actors.json.
 // Writes: data/actors.json (public per-actor facts) and data/stats.json (aggregate totals only).
 // Rule: no per-actor private snapshot data ever reaches data/. Nothing here reads a README.
 import fs from 'node:fs';
@@ -75,14 +77,17 @@ function pricing(info) {
   return { model, events };
 }
 
-function inputFields(dir) {
-  const base = path.join(APIFY_DIR, dir, '.actor');
-  let aj; try { aj = readJSON(path.join(base, 'actor.json')); } catch { return []; }
-  let schema = null;
-  try {
-    if (aj.input && typeof aj.input === 'object') schema = aj.input;
-    else schema = readJSON(path.join(base, typeof aj.input === 'string' ? aj.input : 'input_schema.json'));
-  } catch { return []; }
+function inputFields(dir, live) {
+  let schema = live && live.input && typeof live.input === 'object' && live.input.properties ? live.input : null;
+  if (!schema && dir) {
+    const base = path.join(APIFY_DIR, dir, '.actor');
+    let aj; try { aj = readJSON(path.join(base, 'actor.json')); } catch { return []; }
+    try {
+      if (aj.input && typeof aj.input === 'object') schema = aj.input;
+      else schema = readJSON(path.join(base, typeof aj.input === 'string' ? aj.input : 'input_schema.json'));
+    } catch { return []; }
+  }
+  if (!schema) return [];
   const req = new Set(schema.required || []);
   return Object.entries(schema.properties || {})
     .filter(([, p]) => p && p.editor !== 'hidden' && !/proxy/i.test(p.editor || ''))
@@ -96,11 +101,14 @@ function inputFields(dir) {
     }));
 }
 
-function outputFields(dir) {
-  const base = path.join(APIFY_DIR, dir, '.actor');
-  let aj; try { aj = readJSON(path.join(base, 'actor.json')); } catch { return []; }
-  let ds = aj.storages && aj.storages.dataset;
-  try { if (typeof ds === 'string') ds = readJSON(path.join(base, ds)); } catch { ds = null; }
+function outputFields(dir, live) {
+  let ds = live && live.storages && typeof live.storages.dataset === 'object' && (live.storages.dataset.fields || live.storages.dataset.views) ? live.storages.dataset : null;
+  if (!ds && dir) {
+    const base = path.join(APIFY_DIR, dir, '.actor');
+    let aj; try { aj = readJSON(path.join(base, 'actor.json')); } catch { return []; }
+    ds = aj.storages && aj.storages.dataset;
+    try { if (typeof ds === 'string') ds = readJSON(path.join(base, ds)); } catch { ds = null; }
+  }
   if (!ds) return [];
   const labels = {};
   const viewOrder = [];
@@ -164,6 +172,20 @@ async function downloadIcon(a) {
 }
 
 const store = await fetchStore();
+// live build definitions, 8 at a time (public endpoint, no token); null when an actor has no default build yet
+async function liveDefinition(name) {
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    try {
+      const r = await fetch(`https://api.apify.com/v2/acts/${OWNER}~${name}/builds/default`, { signal: AbortSignal.timeout(60000) });
+      if (r.status === 404) return null;
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      const d = (await r.json()).data || {};
+      return { build: d.buildNumber || null, ...(d.actorDefinition || {}) };
+    } catch (e) { if (attempt === 3) { console.warn(`live build ${name}: ${e.message} (local schema used)`); return null; } await new Promise((ok) => setTimeout(ok, 2000 * attempt)); }
+  }
+}
+const live = {};
+for (let i = 0; i < store.length; i += 8) await Promise.all(store.slice(i, i + 8).map(async (a) => { live[a.name] = await liveDefinition(a.name); }));
 const actors = [];
 const missing = [];
 for (const a of store.sort((x, y) => x.name.localeCompare(y.name))) {
@@ -180,8 +202,8 @@ for (const a of store.sort((x, y) => x.name.localeCompare(y.name))) {
     apifyCategories: a.categories || [],
     usersRank: (a.stats && a.stats.totalUsers) || 0, // public Store number; used only to order "most used", never displayed
     pricing: pricing(a.currentPricingInfo),
-    input: dir ? inputFields(dir) : [],
-    output: dir ? outputFields(dir) : [],
+    input: inputFields(dir, live[a.name]),
+    output: outputFields(dir, live[a.name]),
   });
 }
 fs.mkdirSync(path.join(ROOT, 'data'), { recursive: true });

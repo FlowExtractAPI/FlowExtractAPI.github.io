@@ -4,6 +4,7 @@
 // Standby; see DEMO_BACKEND) → allow-listed fields, max 10 rows. The browser never sees a token or a backend URL.
 import { DurableObject } from 'cloudflare:workers';
 import ACTORS from './demo-actors.json';
+import { shapeRows } from './demo-shape.js';
 
 // Per-actor settings live in demo-actors.json (add an actor there; guide: live-demo/ADD-AN-ACTOR.md).
 const LIVE = Object.fromEntries(Object.entries(ACTORS).filter(([k]) => !k.startsWith('_')).map(([k, v]) => [k, {
@@ -96,22 +97,8 @@ async function runDemo(cfg, backends, target) {
     error = e.name === 'AbortError' || e.name === 'TimeoutError' ? 'The demo took too long. Try another link.' : 'The demo backend is not reachable right now.';
   }
   clearTimeout(timer);
-  // fields: { "<actor output path, dots for nesting>": "<name shown>" }; pseudonymize: shown names whose values are
-  // private people (commenters, reviewers) → "Viewer 1", "Viewer 2"… (label: cfg.pseudonymLabel); dates: shown names
-  // turned into YYYY-MM-DD (unix seconds/ms or ISO strings)
-  const pick = (o, p) => p.split('.').reduce((x, k) => (x == null ? undefined : x[k]), o);
-  const people = new Map();
-  const trimmed = rows.slice(0, LIMITS.maxRows).map((p) => {
-    const row = {};
-    for (const [k, v] of Object.entries(cfg.fields)) {
-      let val = pick(p, k);
-      if (val === undefined || val === null || val === '') continue;
-      if ((cfg.dates || []).includes(v)) { const d = typeof val === 'number' ? new Date(val < 1e12 ? val * 1000 : val) : new Date(val); if (!isNaN(d)) val = d.toISOString().slice(0, 10); }
-      if ((cfg.pseudonymize || []).includes(v)) { if (!people.has(val)) people.set(val, `${cfg.pseudonymLabel || 'Person'} ${people.size + 1}`); val = people.get(val); }
-      row[v] = val;
-    }
-    return row;
-  }).filter((row) => Object.keys(row).length >= 2); // a row with almost none of the allow-listed fields (e.g. a summary row) is not shown
+  // allow-listed fields, pseudonyms, dates: worker/demo-shape.js (shared with live-demo/fill-sample.mjs)
+  const trimmed = shapeRows(cfg, rows, LIMITS.maxRows);
   return { rows: trimmed, total, error, served };
 }
 
@@ -130,7 +117,7 @@ export async function refreshSamples(env) {
     const r = await runDemo(cfg, pickBackends(env, cfg, id), cfg.sample).catch(() => ({ rows: [] }));
     // a thin answer (< 3 rows, e.g. cut by the time limit) never replaces a fuller saved one
     const prev = r.rows.length && r.rows.length < 3 ? await env.DEMO_SAMPLES.get(id, 'json').catch(() => null) : null;
-    if (r.rows.length && !(prev && prev.rows && prev.rows.length > r.rows.length)) await env.DEMO_SAMPLES.put(id, JSON.stringify({ ...shape(cfg, id, cfg.sample, r, Date.now() - t0), refreshedAt: new Date().toISOString() }));
+    if (r.rows.length && !(prev && prev.rows && prev.rows.length > r.rows.length && sameLink(prev.url, cfg.sample))) await env.DEMO_SAMPLES.put(id, JSON.stringify({ ...shape(cfg, id, cfg.sample, r, Date.now() - t0), refreshedAt: new Date().toISOString() }));
     try { env.EVENTS?.writeDataPoint({ blobs: ['demo_sample_refresh', id, r.rows.length ? 'ok' : 'failed', '', 'cron'], doubles: [r.rows.length], indexes: [id] }); } catch {}
     console.log(`sample ${id}: ${r.rows.length} rows in ${Date.now() - t0} ms`);
   }));
@@ -152,7 +139,8 @@ export async function handleDemo(request, env, ctx, record) {
   const isSample = cfg.sample && sameLink(target, cfg.sample);
   if (isSample && env.DEMO_SAMPLES) {
     const saved = await env.DEMO_SAMPLES.get(body.actor, 'json').catch(() => null);
-    if (saved && saved.rows && saved.rows.length) { record(env, 'demo_run', body.actor, 'sample', request); return json(200, { ...saved, ms: 0, cached: true, sample: true }); }
+    // only an answer made for THIS link (the example link can change, e.g. Google Flights dates are renewed)
+    if (saved && saved.rows && saved.rows.length && sameLink(saved.url, cfg.sample)) { record(env, 'demo_run', body.actor, 'sample', request); return json(200, { ...saved, ms: 0, cached: true, sample: true }); }
   }
   const backends = pickBackends(env, cfg, body.actor);
   if (!env.TURNSTILE_SECRET || !backends.length) return json(503, { error: 'The live demo is not switched on yet.' });

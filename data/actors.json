@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T22:52:09.774Z",
+  "fetchedAt": "2026-12-30T20:15:24.962Z",
   "owner": "dz_omar",
   "actors": [
     {
@@ -978,7 +978,7 @@
         "AI_TOOLS",
         "RUN"
       ],
-      "usersRank": 191,
+      "usersRank": 193,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -2669,7 +2669,7 @@
         "SEO_ANALYTICS",
         "RUN"
       ],
-      "usersRank": 7,
+      "usersRank": 8,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -3106,7 +3106,7 @@
         "PROFILES",
         "RUN"
       ],
-      "usersRank": 100,
+      "usersRank": 102,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -5271,7 +5271,7 @@
         "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 106,
+      "usersRank": 108,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -5771,7 +5771,7 @@
         "REVIEWS",
         "RUN"
       ],
-      "usersRank": 161,
+      "usersRank": 163,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -6144,7 +6144,7 @@
         "REVIEWS",
         "RUN"
       ],
-      "usersRank": 168,
+      "usersRank": 171,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -6604,7 +6604,7 @@
         "SEARCH_RESULTS",
         "RUN"
       ],
-      "usersRank": 4,
+      "usersRank": 5,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -7585,7 +7585,7 @@
         "REVIEWS",
         "RUN"
       ],
-      "usersRank": 5,
+      "usersRank": 9,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -7738,91 +7738,91 @@
         {
           "name": "shop",
           "label": "Shop",
-          "type": "object",
+          "type": "object | array",
           "description": "Full shop object — id, name, URL, owner, sales count, listing count, favorites, ratings, location, languages, currency, badges, star-seller data, icon and banner."
         },
         {
           "name": "policies",
           "label": "Policies",
-          "type": "object",
+          "type": "object | array",
           "description": "Shop policies (welcome, payment, shipping, refunds, additional, seller info)."
         },
         {
           "name": "structured_policies",
           "label": "Structured policies",
-          "type": "object",
+          "type": "object | array",
           "description": "Structured return/exchange/shipping policies."
         },
         {
           "name": "shop_about",
           "label": "Shop about",
-          "type": "object",
+          "type": "object | array",
           "description": "About section — story headline, story, images, videos, related links and team members."
         },
         {
           "name": "featured_listings",
           "label": "Featured listings",
-          "type": "array",
+          "type": "array | object",
           "description": "Listings the owner features on the shop home (full listing objects)."
         },
         {
           "name": "display_listings",
           "label": "Display listings",
-          "type": "array",
+          "type": "array | object",
           "description": "Listings displayed on the shop home (full listing objects)."
         },
         {
           "name": "best_sellers",
           "label": "Best sellers",
-          "type": "array",
+          "type": "array | object",
           "description": "The shop's best-selling listings (full listing objects)."
         },
         {
           "name": "sections",
           "label": "Sections",
-          "type": "array",
+          "type": "array | object",
           "description": "Shop sections — id, title, active listing count, rank and listingids (the full listing objects arrive as listing records)."
         },
         {
           "name": "reviews",
           "label": "Reviews",
-          "type": "object",
+          "type": "object | array",
           "description": "Shop-level reviews block — total count and the recent reviews Etsy embeds on the shop home."
         },
         {
           "name": "review_filters",
           "label": "Review filters",
-          "type": "array",
+          "type": "array | object",
           "description": "Review filter pills with their counts."
         },
         {
           "name": "faq",
           "label": "Faq",
-          "type": "array",
+          "type": "array | object",
           "description": "Shop FAQ entries (question/answer)."
         },
         {
           "name": "signals",
           "label": "Signals",
-          "type": "object",
+          "type": "object | array",
           "description": "Trust signals — orders shipped on time, message response rate, buy-again, reliability."
         },
         {
           "name": "return_policies",
           "label": "Return policies",
-          "type": "object",
+          "type": "object | array",
           "description": "Short return-policy title and description."
         },
         {
           "name": "manufacturers",
           "label": "Manufacturers",
-          "type": "array",
+          "type": "array | object",
           "description": "Manufacturers listed by the shop."
         },
         {
           "name": "production_partners",
           "label": "Production partners",
-          "type": "array",
+          "type": "array | object",
           "description": "Production partners listed by the shop."
         },
         {
@@ -7852,223 +7852,223 @@
         {
           "name": "review_videos_count",
           "label": "Review videos count",
-          "type": "integer",
+          "type": "integer | number | string",
           "description": "Number of shop review videos."
         },
         {
           "name": "listing_sort_order",
           "label": "Listing sort order",
-          "type": "string",
+          "type": "string | number",
           "description": "Sort order of the shop's catalog (custom = the owner's order)."
         },
         {
           "name": "listing_count",
           "label": "Listing count",
-          "type": "string",
+          "type": "string | number",
           "description": "Active listings in the shop, as reported by Etsy (a string)."
         },
         {
           "name": "includes_machine_translations",
           "label": "Includes machine translations",
-          "type": "boolean",
+          "type": "boolean | integer | string",
           "description": "Whether shop text was machine-translated."
         },
         {
           "name": "listing_id",
           "label": "Listing",
-          "type": "integer",
+          "type": "integer | number | string",
           "description": "Etsy listing id."
         },
         {
           "name": "shop_id",
           "label": "Shop ID (listing)",
-          "type": "integer",
+          "type": "integer | number | string",
           "description": "Id of the shop the listing belongs to."
         },
         {
           "name": "shop_name",
           "label": "Shop",
-          "type": "string",
+          "type": "string | number",
           "description": "Name of the shop."
         },
         {
           "name": "shop_url",
           "label": "Shop URL",
-          "type": "string",
+          "type": "string | number",
           "description": "Shop URL."
         },
         {
           "name": "title",
           "label": "Title",
-          "type": "string",
+          "type": "string | number",
           "description": "Listing title."
         },
         {
           "name": "url",
           "label": "Listing URL",
-          "type": "string",
+          "type": "string | number",
           "description": "Listing URL."
         },
         {
           "name": "price",
           "label": "Price",
-          "type": "string",
+          "type": "string | number",
           "description": "Listing price as a decimal string in the listing currency."
         },
         {
           "name": "currency_code",
           "label": "Currency",
-          "type": "string",
+          "type": "string | number",
           "description": "ISO currency code of the price."
         },
         {
           "name": "quantity",
           "label": "Qty",
-          "type": "integer",
+          "type": "integer | number | string",
           "description": "Units in stock."
         },
         {
           "name": "is_sold_out",
           "label": "Sold out",
-          "type": "boolean",
+          "type": "boolean | integer | string",
           "description": "Whether the listing is sold out."
         },
         {
           "name": "has_variations",
           "label": "Has variations",
-          "type": "boolean",
+          "type": "boolean | integer | string",
           "description": "Whether the listing has variations."
         },
         {
           "name": "create_date",
           "label": "Created",
-          "type": "integer",
+          "type": "integer | number | string",
           "description": "Listing creation time (Unix seconds)."
         },
         {
           "name": "image",
           "label": "Image",
-          "type": "string",
+          "type": "string | number",
           "description": "Main image URL."
         },
         {
           "name": "listing_images",
           "label": "Images",
-          "type": "array",
+          "type": "array | object",
           "description": "Image gallery objects."
         },
         {
           "name": "listing_image_count",
           "label": "Image count",
-          "type": "integer",
+          "type": "integer | number | string",
           "description": "Number of listing images."
         },
         {
           "name": "discounted_price",
           "label": "Discounted price",
-          "type": "object",
+          "type": "object | array",
           "description": "Discounted price object (amount/divisor/currency) when a promotion applies."
         },
         {
           "name": "discounted_price_unformatted",
           "label": "Sale price",
-          "type": "string",
+          "type": "string | number",
           "description": "Discounted price as a plain decimal string."
         },
         {
           "name": "price_int",
           "label": "Price (minor units)",
-          "type": "integer",
+          "type": "integer | number | string",
           "description": "Price in minor currency units."
         },
         {
           "name": "free_shipping_countries",
           "label": "Free shipping countries",
-          "type": "array",
+          "type": "array | object",
           "description": "Country codes with free shipping."
         },
         {
           "name": "is_bestseller",
           "label": "Bestseller",
-          "type": "boolean",
+          "type": "boolean | integer | string",
           "description": "Etsy bestseller badge."
         },
         {
           "name": "is_handmade",
           "label": "Handmade",
-          "type": "boolean",
+          "type": "boolean | integer | string",
           "description": "Handmade flag."
         },
         {
           "name": "is_vintage",
           "label": "Vintage",
-          "type": "boolean",
+          "type": "boolean | integer | string",
           "description": "Vintage flag."
         },
         {
           "name": "is_personalizable",
           "label": "Personalizable",
-          "type": "boolean",
+          "type": "boolean | integer | string",
           "description": "Whether buyers can personalize the item."
         },
         {
           "name": "is_customizable",
           "label": "Customizable",
-          "type": "boolean",
+          "type": "boolean | integer | string",
           "description": "Whether the item is customizable."
         },
         {
           "name": "shop_average_rating",
           "label": "Shop rating",
-          "type": "number",
+          "type": "number | string",
           "description": "Shop average rating."
         },
         {
           "name": "shop_total_rating_count",
           "label": "Shop rating count",
-          "type": "integer",
+          "type": "integer | number | string",
           "description": "Total ratings on the shop."
         },
         {
           "name": "min_processing_days",
           "label": "Min processing days",
-          "type": "integer",
+          "type": "integer | number | string",
           "description": "Minimum processing time."
         },
         {
           "name": "max_processing_days",
           "label": "Max processing days",
-          "type": "integer",
+          "type": "integer | number | string",
           "description": "Maximum processing time."
         },
         {
           "name": "video",
           "label": "Video",
-          "type": "object",
+          "type": "object | array",
           "description": "Listing video object, when present."
         },
         {
           "name": "seller_first_name",
           "label": "Seller first name",
-          "type": "string",
+          "type": "string | number",
           "description": "Seller's first name."
         },
         {
           "name": "seller_sales",
           "label": "Seller sales",
-          "type": "integer",
+          "type": "integer | number | string",
           "description": "Seller's total sales."
         },
         {
           "name": "seller_since",
           "label": "Seller since",
-          "type": "integer",
+          "type": "integer | number | string",
           "description": "Seller registration time (Unix seconds)."
         },
         {
           "name": "variations_data",
           "label": "Variations data",
-          "type": "array",
+          "type": "array | object",
           "description": "Variation options (present on the first catalog page)."
         }
       ]
@@ -8298,7 +8298,7 @@
         "SERVER_ACTOR",
         "SINGLE_TENANT_SERVER"
       ],
-      "usersRank": 1649,
+      "usersRank": 1650,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -8885,7 +8885,7 @@
         "PROFILES",
         "RUN"
       ],
-      "usersRank": 661,
+      "usersRank": 665,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -10584,7 +10584,7 @@
         "VIDEOS",
         "RUN"
       ],
-      "usersRank": 1,
+      "usersRank": 3,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -12469,7 +12469,7 @@
         "SEARCH_RESULTS",
         "RUN"
       ],
-      "usersRank": 98,
+      "usersRank": 99,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -14346,7 +14346,7 @@
         "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 293,
+      "usersRank": 294,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -15254,7 +15254,7 @@
         "MULTI_TENANT_SERVER",
         "SERVER_ACTOR"
       ],
-      "usersRank": 1494,
+      "usersRank": 1497,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -15869,7 +15869,7 @@
         "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 10,
+      "usersRank": 11,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -16295,7 +16295,7 @@
         "PROFILES",
         "RUN"
       ],
-      "usersRank": 709,
+      "usersRank": 710,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -18518,7 +18518,7 @@
         "VIDEOS",
         "RUN"
       ],
-      "usersRank": 207,
+      "usersRank": 208,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -18675,7 +18675,7 @@
         "SOCIAL_POSTS",
         "RUN"
       ],
-      "usersRank": 10,
+      "usersRank": 11,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -19448,7 +19448,7 @@
         "VIDEOS",
         "RUN"
       ],
-      "usersRank": 297,
+      "usersRank": 298,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -19624,7 +19624,7 @@
         "COMPANY_DATA",
         "RUN"
       ],
-      "usersRank": 2,
+      "usersRank": 3,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -20043,7 +20043,22 @@
           }
         ]
       },
-      "input": [],
+      "input": [
+        {
+          "name": "data",
+          "title": "📝 Your Data (JSON)",
+          "type": "array",
+          "required": true,
+          "description": "Paste your JSON data here."
+        },
+        {
+          "name": "targetLanguage",
+          "title": "🗣️ Target Language",
+          "type": "string",
+          "required": true,
+          "description": "Select the language you want to translate to."
+        }
+      ],
       "output": [
         {
           "name": "original",
@@ -22955,7 +22970,7 @@
         "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 34,
+      "usersRank": 36,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -23224,7 +23239,7 @@
         "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 78,
+      "usersRank": 80,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -23509,7 +23524,7 @@
         "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 67,
+      "usersRank": 68,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -25477,6 +25492,12 @@
           "label": "Error",
           "type": "string",
           "description": "Only on rows that carry no screenshot: why the capture failed, or what to fix in the input."
+        },
+        {
+          "name": "note",
+          "label": "Note",
+          "type": "string",
+          "description": "Only when something is missing in the image, for example because the page needs more memory than the run has."
         }
       ]
     },
@@ -25496,7 +25517,7 @@
         "REVIEWS",
         "RUN"
       ],
-      "usersRank": 130,
+      "usersRank": 164,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -26596,7 +26617,7 @@
         "VIDEOS",
         "RUN"
       ],
-      "usersRank": 723,
+      "usersRank": 728,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -28449,7 +28470,7 @@
         "SERVER_ACTOR",
         "SINGLE_TENANT_SERVER"
       ],
-      "usersRank": 3,
+      "usersRank": 5,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -29243,7 +29264,7 @@
         "REVIEWS",
         "RUN"
       ],
-      "usersRank": 10,
+      "usersRank": 13,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -29510,7 +29531,7 @@
         "VIDEOS",
         "RUN"
       ],
-      "usersRank": 246,
+      "usersRank": 255,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -29558,7 +29579,7 @@
           "title": "🔗 TikTok Video URLs",
           "type": "array",
           "required": true,
-          "description": "List of TikTok video URLs to process."
+          "description": "Links of the TikTok videos to process, one per line."
         },
         {
           "name": "includeTranscript",
@@ -29989,7 +30010,7 @@
         "REVIEWS",
         "RUN"
       ],
-      "usersRank": 1,
+      "usersRank": 2,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -30953,7 +30974,7 @@
         "VIDEOS",
         "RUN"
       ],
-      "usersRank": 299,
+      "usersRank": 300,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -31417,7 +31438,7 @@
         "SERVER_ACTOR",
         "SINGLE_TENANT_SERVER"
       ],
-      "usersRank": 1128,
+      "usersRank": 1134,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -31894,7 +31915,7 @@
         "SEARCH_RESULTS",
         "RUN"
       ],
-      "usersRank": 62,
+      "usersRank": 65,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -32682,7 +32703,7 @@
         "VIDEOS",
         "RUN"
       ],
-      "usersRank": 609,
+      "usersRank": 613,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -33198,7 +33219,7 @@
         "VIDEOS",
         "RUN"
       ],
-      "usersRank": 22,
+      "usersRank": 23,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [

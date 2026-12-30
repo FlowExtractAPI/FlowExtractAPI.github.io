@@ -105,7 +105,8 @@ const waToken = import.meta.env.PUBLIC_CF_WEB_ANALYTICS_TOKEN || site.webAnalyti
         var sent = 0, errs = 0;
         function send(t, l, d) {
           if (sent > 60) return; sent++;
-          try { var b = JSON.stringify({ t: t, p: location.pathname, l: String(l || '').slice(0, 96), d: String(d || '').slice(0, 160) });
+          // w: browsers driven by automation (navigator.webdriver) are filed as bots by the Worker; no identifier is sent
+          try { var b = JSON.stringify({ t: t, p: location.pathname, l: String(l || '').slice(0, 96), d: String(d || '').slice(0, 160), w: navigator.webdriver ? 1 : 0 });
             if (!(navigator.sendBeacon && navigator.sendBeacon('/e', new Blob([b], { type: 'text/plain' })))) fetch('/e', { method: 'POST', body: b, keepalive: true }); } catch (e) {}
         }
         // ad blockers stopping the analytics/human-check scripts and cross-site "Script error." are not our bugs

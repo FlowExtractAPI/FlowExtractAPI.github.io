@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-28T22:52:09.802Z",
-  "snapshotFetchedAt": "2026-11-18T11:02:44.167382+00:00",
+  "generatedAt": "2026-12-30T20:15:24.993Z",
+  "snapshotFetchedAt": "2026-12-30T20:12:55.085998+00:00",
   "actors": {
     "value": 95,
     "display": "95",
     "source": "live Apify Store list"
   },
   "runs": {
-    "value": 1753974,
-    "display": "1.7M+",
+    "value": 1979121,
+    "display": "1.9M+",
     "source": "snapshot, public actors"
   },
   "users": {
-    "value": 12124,
-    "display": "12,000+",
+    "value": 13387,
+    "display": "13,000+",
     "source": "snapshot, public actors"
   }
 }
