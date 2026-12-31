@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T19:08:24.937Z",
+  "fetchedAt": "2026-12-31T20:11:22.217Z",
   "owner": "dz_omar",
   "actors": [
     {
@@ -4334,7 +4334,7 @@
       "storeTitle": "Connecticut Business & UCC Lien Search 🏛️ Officers & Filings",
       "storeDescription": "Search Connecticut businesses by name, ALEI, filing number, principal, agent, address or city with the state's own filters. Get status, registered agent, officers, filing history and UCC liens with debtors, secured parties and every amendment, or search liens by debtor or lien number.",
       "storeUrl": "https://apify.com/dz_omar/connecticut-business-scraper?fpr=smcx63",
-      "icon": null,
+      "icon": "/icons/connecticut-business-scraper.webp",
       "apifyCategories": [
         "RESEARCH_MARKETS_AND_COMPETITORS",
         "PROFILE_COMPANIES_AND_DUE_DILIGENCE",
@@ -17803,7 +17803,7 @@
       "storeTitle": "Kentucky Business & UCC Lien Search 🏛️ Officers & Filings",
       "storeDescription": "Search Kentucky Secretary of State business entities by name, organization number, city, ZIP, industry, county, registered agent or officer. Get status, standing, file date, registered agent, principal office, officers, filing history and the UCC lien filings on each entity.",
       "storeUrl": "https://apify.com/dz_omar/kentucky-business-scraper?fpr=smcx63",
-      "icon": null,
+      "icon": "/icons/kentucky-business-scraper.webp",
       "apifyCategories": [
         "RESEARCH_MARKETS_AND_COMPETITORS",
         "PROFILE_COMPANIES_AND_DUE_DILIGENCE",
@@ -20713,7 +20713,7 @@
       "storeTitle": "Minnesota Business Search 🏛️ Agent, Officers & Filing History",
       "storeDescription": "Search the Minnesota Secretary of State business register by name or file number, with its Begins With, Contains, status and prior-name options. Get status, type, MN statute, filing and renewal dates, registered office and agent, officers and full filing history.",
       "storeUrl": "https://apify.com/dz_omar/minnesota-business-scraper?fpr=smcx63",
-      "icon": null,
+      "icon": "/icons/minnesota-business-scraper.webp",
       "apifyCategories": [
         "RESEARCH_MARKETS_AND_COMPETITORS",
         "PROFILE_COMPANIES_AND_DUE_DILIGENCE",
@@ -21194,7 +21194,7 @@
       "storeTitle": "New Jersey Business Entity Search 🏛️ UCC Liens & Bulk Lookup",
       "storeDescription": "Search New Jersey's business register by business name, keywords or entity ID, and the state's UCC lien index by debtor or filing number. Get entity ID, type, city and incorporation date, plus each company's UCC filings with status, filing date and page count.",
       "storeUrl": "https://apify.com/dz_omar/new-jersey-business-scraper?fpr=smcx63",
-      "icon": null,
+      "icon": "/icons/new-jersey-business-scraper.webp",
       "apifyCategories": [
         "RESEARCH_MARKETS_AND_COMPETITORS",
         "PROFILE_COMPANIES_AND_DUE_DILIGENCE",
@@ -32755,7 +32755,7 @@
       "storeTitle": "Wisconsin UCC Lien Search 🏛️ Debtor, Secured Party & Filings",
       "storeDescription": "Search Wisconsin DFI UCC lien records by debtor name (organization or individual) or IFS/filing number, with the site's own filters: match type, lien status, city, state and filing dates. Get status, filing and lapse dates, secured party, debtor address and the full filing history.",
       "storeUrl": "https://apify.com/dz_omar/wisconsin-ucc-lien-scraper?fpr=smcx63",
-      "icon": null,
+      "icon": "/icons/wisconsin-ucc-lien-scraper.webp",
       "apifyCategories": [
         "RESEARCH_MARKETS_AND_COMPETITORS",
         "PROFILE_COMPANIES_AND_DUE_DILIGENCE",
