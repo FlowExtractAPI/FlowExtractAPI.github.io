@@ -36,7 +36,7 @@
     },
     {
       "q": "Does it work on passcode-protected or private recordings?",
-      "a": "No. It reads what the shared link shows to any visitor. A recording that asks for a passcode or a sign-in, or one that was deleted or expired, comes back with status failed and the reason."
+      "a": "With a passcode, yes: for cloud recordings (links with /rec/), enter the passcode the host gave you in \"Recording Passcode\". One passcode for all links works, or one line per recording. It is stored encrypted, sent only to Zoom and tried once per link. A recording that asks for a sign-in, or one that was deleted or expired, cannot be opened; the run tells you the reason."
     },
     {
       "q": "Do I need a browser extension or a Zoom account?",
@@ -48,7 +48,7 @@
     }
   ],
   "lastKeywordChange": "2026-11-13",
-  "officialApi": "Zoom's Cloud Recording API lets an account's owner or admins list and download their own recordings, after creating an OAuth app and getting it approved. It cannot open a recording someone else shared with you. This actor works from the shared link alone, for any recording that opens without a passcode.",
+  "officialApi": "Zoom's Cloud Recording API lets an account's owner or admins list and download their own recordings, after creating an OAuth app and getting it approved. It cannot open a recording someone else shared with you. This actor works from the shared link alone, plus the passcode if the recording asks for one.",
   "demo": {
     "url": "zoom.us/clips/share/…",
     "fields": [
@@ -62,6 +62,6 @@
     ],
     "tab": "Zoom"
   },
-  "updated": "2026-11-18",
+  "updated": "2026-12-31",
   "h1Override": true
 }

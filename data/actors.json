@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T20:11:22.217Z",
+  "fetchedAt": "2026-12-31T22:19:10.508Z",
   "owner": "dz_omar",
   "actors": [
     {
@@ -13552,7 +13552,7 @@
         "SEARCH_RESULTS",
         "RUN"
       ],
-      "usersRank": 100,
+      "usersRank": 101,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -36040,6 +36040,13 @@
           "type": "array",
           "required": true,
           "description": "📋 The Zoom links to process."
+        },
+        {
+          "name": "passcode",
+          "title": "🔒 Recording Passcode",
+          "type": "string",
+          "required": false,
+          "description": "Only for cloud recordings that ask for a passcode."
         },
         {
           "name": "download_videos",
