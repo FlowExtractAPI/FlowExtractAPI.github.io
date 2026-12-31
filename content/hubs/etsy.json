@@ -10,8 +10,13 @@
   "title": "Etsy Scraper: Search, Shops, Listings & Reviews",
   "h1": "Etsy scraper: pick the right tool for your job",
   "metaDescription": "Three Etsy scrapers cover search results, whole shops, and single listings with buyer reviews. Public data, no Etsy login or API key. Export JSON or CSV.",
-  "intro": "Etsy data comes in three shapes, and each scraper starts from a different link: a search or category (Etsy Search Scraper), a shop (Etsy Shop Scraper), or a listing (Etsy Reviews Scraper, which also returns buyer reviews). All three read public pages, so you need no Etsy login or API key.",
+  "intro": "Etsy Scraper does it all in one run: type search words or paste any Etsy link, and get products, shops and buyer reviews. Two smaller scrapers do one job each: Etsy Search Scraper reads result lists, Etsy Shop Scraper reads whole shops. All three read public pages, so you need no Etsy login or API key.",
   "chooser": [
+    {
+      "start": "Search words, or any Etsy link",
+      "want": "Products, shops and buyer reviews in one run",
+      "slug": "etsy-product-reviews-scraper"
+    },
     {
       "start": "A keyword, category or search link",
       "want": "Every matching listing with price, shop and rating",
@@ -21,11 +26,6 @@
       "start": "A shop URL, name or ID",
       "want": "The shop profile and its whole catalog",
       "slug": "etsy-shop-scraper"
-    },
-    {
-      "start": "One or more listing URLs",
-      "want": "Full listing details and buyer reviews",
-      "slug": "etsy-product-reviews-scraper"
     }
   ],
   "faq": [
@@ -35,11 +35,11 @@
     },
     {
       "q": "Which Etsy scraper should I start with?",
-      "a": "Start from what you have. A keyword: Etsy Search Scraper. A competitor shop: Etsy Shop Scraper. A product you want reviews for: Etsy Reviews Scraper."
+      "a": "Etsy Scraper: it takes search words, shops and product links, and it returns the reviews too. The other two do one job each: result lists (Etsy Search Scraper) and whole shops (Etsy Shop Scraper)."
     },
     {
       "q": "Can I combine them?",
-      "a": "Yes. A common chain is search first, then send the shops you found to the shop scraper, or the best listings to the reviews scraper."
+      "a": "You rarely need to: Etsy Scraper goes from a search to the products, their shops and their reviews in the same run. With the two smaller scrapers, search first, then send the shops you found to the shop scraper."
     }
   ],
   "lastKeywordChange": "2026-11-13"

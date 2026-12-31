@@ -1,6 +1,6 @@
 {
   "slug": "etsy-product-reviews-scraper",
-  "label": "Etsy Product & Reviews Scraper",
+  "label": "Etsy Scraper",
   "category": "ecommerce",
   "source": "Etsy",
   "sourceHub": "etsy",
@@ -14,16 +14,16 @@
   "title": "Etsy Reviews Scraper: Listings & Buyer Reviews to CSV",
   "h1": "Etsy Reviews Scraper",
   "metaDescription": "Scrape Etsy listing data and buyer reviews from any listing URL: price, shop, variations, shipping, ratings and review text. Export JSON or CSV.",
-  "intro": "Paste Etsy listing links and get each product's full listing record (price, shop, variations, shipping, policies, ratings) plus, if you switch it on, every buyer review with its star rating, text, photos and date. Public data, no Etsy login.",
+  "intro": "Type a search word or paste any Etsy link: a product, a shop, a search or a category. You get one row per product with its price, sale, tags, shipping and shop, how many carts it is in and when it last sold. Switch reviews on and each buyer review comes with its stars, text, photo and date. Public data, no Etsy login.",
   "useCases": [
-    "See what buyers praise or complain about in a niche before you launch a product",
-    "Monitor reviews on competing listings and on your own shop",
+    "Find what sells in a niche (carts, last sale, favorites) and what buyers praise or complain about before you launch a product",
+    "Watch competing shops: new products, prices, shop sales and reviews",
     "Feed review text into sentiment analysis or product research"
   ],
   "faq": [
     {
       "q": "Does Etsy have an API for reviews?",
-      "a": "Etsy's Open API v3 needs a registered app and an API key. This actor needs no key: you give it public listing URLs and get the listing and its reviews back as data."
+      "a": "Etsy's Open API v3 needs a registered app and an API key. This actor needs no key: you give it search words or public Etsy links and get products, shops and reviews back as data."
     },
     {
       "q": "Can I export Etsy reviews to CSV or Excel?",
@@ -31,7 +31,7 @@
     },
     {
       "q": "Is there an Etsy rank API?",
-      "a": "Etsy does not publish search positions through an API. To see where listings rank for a keyword, run Etsy Search Scraper: results come back in the order Etsy shows them for that search and sort."
+      "a": "Etsy does not publish search positions through an API. Search for your keyword with this scraper: each product comes with its place in the results, and paid places are marked as adverts."
     }
   ],
   "explorer": {
@@ -96,8 +96,8 @@
     ],
     "tab": "Etsy reviews"
   },
-  "officialApi": "Etsy's Open API v3 is free, but you register an app, get an API key and work within its rate limits and endpoint shapes. These scrapers need no key: they return what the public Etsy pages show, ready to export. This one returns a listing and its buyer reviews in one run from a plain listing URL.",
-  "updated": "2026-11-18",
+  "officialApi": "Etsy's Open API v3 is free, but you register an app, get an API key and work within its rate limits and endpoint shapes. These scrapers need no key: they return what the public Etsy pages show, ready to export. This one covers searches, shops, products and buyer reviews in one run.",
+  "updated": "2026-12-31",
   "lastKeywordChange": "2026-11-13",
   "liveDemo": {
     "actor": "etsy-reviews",

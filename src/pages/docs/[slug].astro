@@ -36,9 +36,11 @@ const toc = [
   ...(a.officialApi ? [['official-api', 'Official API']] : []),
   ['uses', 'Use cases'], ['faq', 'Questions'], ['related', 'Related scrapers'],
 ];
-// Real cost of the run behind the data table (Apify's own numbers from run.json), never estimated.
+// Real cost of the run behind the data table (Apify's own numbers from run.json), never estimated. Hidden when today's
+// price started after that run: the run then paid another price (refresh-sample.mjs brings the line back).
 const run = a.sample && a.sample.run;
-const realCost = run && typeof run.costUsd === 'number' ? `$${run.costUsd < 0.01 ? run.costUsd.toFixed(4) : run.costUsd.toFixed(3)}` : null;
+const samePrice = run && (!a.facts.pricing.since || run.finishedAt >= a.facts.pricing.since);
+const realCost = samePrice && typeof run.costUsd === 'number' ? `$${run.costUsd < 0.01 ? run.costUsd.toFixed(4) : run.costUsd.toFixed(3)}` : null;
 ---
 <Base title={a.title} description={a.metaDescription} path={a.url} breadcrumbs={crumbs} jsonLd={[softwareJsonLd(a), faqJsonLd(faq)]} hideCrumbs>
   <div class="actor-head">
@@ -129,6 +131,7 @@ const realCost = run && typeof run.costUsd === 'number' ? `$${run.costUsd < 0.01
             </table>
           </div>
         )}
+        {a.priceNote && <p class="note" style="margin-top:14px">{a.priceNote}</p>}
         {realCost && <p class="note" style="margin-top:14px"><b>Real cost check:</b> the test run behind the table above ({run.date}) returned {run.itemCount} {run.itemCount === 1 ? 'result' : 'results'} and cost our test account {realCost} in total, on Apify's free plan{run.costNote ? <> ({run.costNote})</> : null}.</p>}
         <p class="muted small" style="margin-top:10px">Prices as listed on the Apify Store on {pricesFetchedAt}. The Store page always shows the current price.</p>
       </section>

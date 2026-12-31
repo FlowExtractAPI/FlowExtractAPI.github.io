@@ -184,8 +184,25 @@ async function liveDefinition(name) {
     } catch (e) { if (attempt === 3) { console.warn(`live build ${name}: ${e.message} (local schema used)`); return null; } await new Promise((ok) => setTimeout(ok, 2000 * attempt)); }
   }
 }
+// Start of the price in effect now (public endpoint). The page's "Real cost check" is the cost of one sample run: it is
+// only true while the price is the one that run paid, so a page hides the line when its price started after the run
+// (2026-12-31: 45 prices lowered in one day, the sample runs were from November).
+async function priceSince(name) {
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    try {
+      const r = await fetch(`https://api.apify.com/v2/acts/${OWNER}~${name}`, { signal: AbortSignal.timeout(60000) });
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      const nowIso = new Date().toISOString();
+      const started = ((await r.json()).data.pricingInfos || []).filter((x) => x.startedAt && x.startedAt <= nowIso);
+      return started.length ? started[started.length - 1].startedAt : null;
+    } catch (e) { if (attempt === 3) throw new Error(`price start of ${name}: ${e.message}`); await new Promise((ok) => setTimeout(ok, 2000 * attempt)); }
+  }
+}
 const live = {};
-for (let i = 0; i < store.length; i += 8) await Promise.all(store.slice(i, i + 8).map(async (a) => { live[a.name] = await liveDefinition(a.name); }));
+const since = {};
+for (let i = 0; i < store.length; i += 8) {
+  await Promise.all(store.slice(i, i + 8).map(async (a) => { [live[a.name], since[a.name]] = await Promise.all([liveDefinition(a.name), priceSince(a.name)]); }));
+}
 const actors = [];
 const missing = [];
 for (const a of store.sort((x, y) => x.name.localeCompare(y.name))) {
@@ -201,7 +218,7 @@ for (const a of store.sort((x, y) => x.name.localeCompare(y.name))) {
     icon: await downloadIcon(a),
     apifyCategories: a.categories || [],
     usersRank: (a.stats && a.stats.totalUsers) || 0, // public Store number; used only to order "most used", never displayed
-    pricing: pricing(a.currentPricingInfo),
+    pricing: { ...pricing(a.currentPricingInfo), since: since[a.name] },
     input: inputFields(dir, live[a.name]),
     output: outputFields(dir, live[a.name]),
   });

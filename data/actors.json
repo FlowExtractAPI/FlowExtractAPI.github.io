@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T20:15:24.962Z",
+  "fetchedAt": "2026-12-31T19:08:24.937Z",
   "owner": "dz_omar",
   "actors": [
     {
@@ -17,18 +17,18 @@
         "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 1,
+      "usersRank": 2,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.0015
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "absentee-owner-lead",
@@ -36,10 +36,11 @@
             "description": "One property whose owner lives at another address (or in another state) delivered with its full record: owner names and type, mailing address, owner portfolio, equity, mortgages, last sale and tax.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.0013,
-            "priceLowestUsd": 0.00095
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           }
-        ]
+        ],
+        "since": "2026-12-31T08:35:12.705Z"
       },
       "input": [
         {
@@ -275,7 +276,8 @@
             "priceFreePlanUsd": 0.003,
             "priceLowestUsd": 0.002
           }
-        ]
+        ],
+        "since": "2026-12-11T19:10:34.994Z"
       },
       "input": [
         {
@@ -1009,7 +1011,8 @@
             "priceFreePlanUsd": 0.005,
             "priceLowestUsd": 0.005
           }
-        ]
+        ],
+        "since": "2026-07-20T21:21:45.525Z"
       },
       "input": [
         {
@@ -1125,12 +1128,12 @@
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.005,
-            "priceLowestUsd": 0.005
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "podcast",
@@ -1138,8 +1141,8 @@
             "description": "One Apple Podcasts show delivered to your dataset: title, author, genres, rating and rating count with the star breakdown, episode count, last release, RSS feed URL, website, artwork, explicit flag,…",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.002
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           },
           {
             "id": "episode",
@@ -1147,8 +1150,8 @@
             "description": "One podcast episode delivered to your dataset: title, release date, duration, description, audio URL, season and episode numbers, Apple episode link and the show it belongs to.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.0004,
-            "priceLowestUsd": 0.00025
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           },
           {
             "id": "review",
@@ -1156,10 +1159,11 @@
             "description": "One customer review delivered to your dataset (only when Customer reviews is on): rating, title, text, author and date.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.0004,
-            "priceLowestUsd": 0.00025
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           }
-        ]
+        ],
+        "since": "2026-12-31T07:59:14.518Z"
       },
       "input": [
         {
@@ -1640,18 +1644,18 @@
         "SEARCH_RESULTS",
         "RUN"
       ],
-      "usersRank": 2,
+      "usersRank": 3,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.003,
-            "priceLowestUsd": 0.002
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "listing",
@@ -1659,8 +1663,8 @@
             "description": "One vehicle listing delivered to your dataset: price, mileage, year, make, model, specs, seller location and photos.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.0005,
-            "priceLowestUsd": 0.00047
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           },
           {
             "id": "listing-details",
@@ -1668,10 +1672,11 @@
             "description": "Add-on per listing when full details are included: registration, seller phone and website, description, equipment, vehicle check, price rating, running costs and every photo.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.00025,
-            "priceLowestUsd": 0.00023
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           }
-        ]
+        ],
+        "since": "2026-12-31T08:50:10.092Z"
       },
       "input": [
         {
@@ -1748,7 +1753,8 @@
             "priceFreePlanUsd": 0.006,
             "priceLowestUsd": 0.0045
           }
-        ]
+        ],
+        "since": "2026-11-12T14:12:28.000Z"
       },
       "input": [
         {
@@ -1896,7 +1902,8 @@
             "priceFreePlanUsd": 0.002,
             "priceLowestUsd": 0.001
           }
-        ]
+        ],
+        "since": "2026-11-11T11:07:45.000Z"
       },
       "input": [
         {
@@ -2413,20 +2420,21 @@
         "AI_TOOLS",
         "RUN"
       ],
-      "usersRank": 2,
+      "usersRank": 3,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "push-image-result",
             "title": "Image Extracted",
-            "description": "Charged per Bing image result successfully extracted and saved to the dataset.",
+            "description": "Charged per Bing image result extracted and saved to the dataset.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.0025,
-            "priceLowestUsd": 0.0012
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00004
           }
-        ]
+        ],
+        "since": "2026-12-31T08:55:23.280Z"
       },
       "input": [
         {
@@ -2691,7 +2699,8 @@
             "priceFreePlanUsd": 0.00003,
             "priceLowestUsd": 0.00002
           }
-        ]
+        ],
+        "since": "2026-12-28T22:18:02.601Z"
       },
       "input": [
         {
@@ -3155,7 +3164,8 @@
             "priceFreePlanUsd": 0.006,
             "priceLowestUsd": 0.004
           }
-        ]
+        ],
+        "since": "2026-10-16T09:42:58.257Z"
       },
       "input": [
         {
@@ -3715,18 +3725,18 @@
         "SEARCH_RESULTS",
         "RUN"
       ],
-      "usersRank": 8,
+      "usersRank": 9,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.003,
-            "priceLowestUsd": 0.002
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "listing",
@@ -3734,8 +3744,8 @@
             "description": "One car listing delivered to your dataset: price, odometer, year, make, model, specs, price rating, seller type, location and photos.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.0005,
-            "priceLowestUsd": 0.00047
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           },
           {
             "id": "listing-details",
@@ -3743,10 +3753,11 @@
             "description": "Add-on per listing when its full page is included: specification sheet, dealer comments, dealer phone, dealer profile and listing metadata.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.0004,
-            "priceLowestUsd": 0.00037
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           }
-        ]
+        ],
+        "since": "2026-12-31T08:25:23.680Z"
       },
       "input": [
         {
@@ -3952,12 +3963,12 @@
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.003,
-            "priceLowestUsd": 0.002
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "entity-found",
@@ -3965,8 +3976,8 @@
             "description": "One Colorado business entity, trade name or trademark delivered to your dataset with its ID number, name, status, form and formation date, and the result lines that matched your search.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.001,
-            "priceLowestUsd": 0.0007
+            "priceFreePlanUsd": 0.00025,
+            "priceLowestUsd": 0.0002
           },
           {
             "id": "entity-details",
@@ -3974,8 +3985,8 @@
             "description": "Add-on per record whose page was read: principal office addresses, registered agent, jurisdiction, periodic report month (registrant, renewal and expiration for trade names and trademarks) and the…",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.0014
+            "priceFreePlanUsd": 0.00025,
+            "priceLowestUsd": 0.0002
           },
           {
             "id": "ucc-filing",
@@ -3983,10 +3994,11 @@
             "description": "One UCC filing (record number) delivered - attached to a business or found by the UCC lien search - with its type, filing and lapse dates, status, debtors and secured parties with addresses,…",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.0014
+            "priceFreePlanUsd": 0.00025,
+            "priceLowestUsd": 0.0002
           }
-        ]
+        ],
+        "since": "2026-12-31T08:19:45.777Z"
       },
       "input": [
         {
@@ -4333,18 +4345,18 @@
         "CONTACT_DETAILS",
         "RUN"
       ],
-      "usersRank": 1,
+      "usersRank": 2,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.003,
-            "priceLowestUsd": 0.002
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "entity-found",
@@ -4352,8 +4364,8 @@
             "description": "One Connecticut business delivered to your dataset with its ALEI, name, status, sub status, entity type, registration date, principal office and mailing address, email and NAICS code.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.001,
-            "priceLowestUsd": 0.0007
+            "priceFreePlanUsd": 0.00025,
+            "priceLowestUsd": 0.0002
           },
           {
             "id": "entity-details",
@@ -4361,8 +4373,8 @@
             "description": "Add-on per business whose details were read: principals (officers, directors, members, managers), registered agent, full filing history and name changes.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.0014
+            "priceFreePlanUsd": 0.00025,
+            "priceLowestUsd": 0.0002
           },
           {
             "id": "ucc-filing",
@@ -4370,10 +4382,11 @@
             "description": "One UCC lien (financing statement, IRS, aircraft, vessel or judgment lien) from the Connecticut lien search, with its debtors, secured parties and every related filing - on a business or as a UCC…",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.0014
+            "priceFreePlanUsd": 0.00025,
+            "priceLowestUsd": 0.0002
           }
-        ]
+        ],
+        "since": "2026-12-31T08:11:25.380Z"
       },
       "input": [
         {
@@ -4761,18 +4774,18 @@
         "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 3,
+      "usersRank": 5,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.002
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "listing",
@@ -4780,8 +4793,8 @@
             "description": "One Crexi listing delivered to your dataset: price, property type, size, address, brokers, status, dates and photos.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.0005,
-            "priceLowestUsd": 0.0005
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           },
           {
             "id": "listing-details",
@@ -4789,8 +4802,8 @@
             "description": "Add-on per listing when its details are included: full listing record, brokers, all photos, cap rate / NOI / year built / tenancy filled in from the search record, offering-memorandum status and…",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.0004,
-            "priceLowestUsd": 0.0004
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           },
           {
             "id": "brokerage-email",
@@ -4798,10 +4811,11 @@
             "description": "Add-on for each distinct business email found on a brokerage's own website, charged once per address per run.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.01,
-            "priceLowestUsd": 0.01
+            "priceFreePlanUsd": 0.005,
+            "priceLowestUsd": 0.004
           }
-        ]
+        ],
+        "since": "2026-12-31T08:54:29.849Z"
       },
       "input": [
         {
@@ -5074,7 +5088,8 @@
             "priceFreePlanUsd": 0.0015,
             "priceLowestUsd": 0.00105
           }
-        ]
+        ],
+        "since": "2026-10-21T20:33:53.120Z"
       },
       "input": [
         {
@@ -5293,7 +5308,8 @@
             "priceFreePlanUsd": 0.0015,
             "priceLowestUsd": 0.0008
           }
-        ]
+        ],
+        "since": "2026-09-05T11:11:59.925Z"
       },
       "input": [
         {
@@ -5580,7 +5596,8 @@
             "priceFreePlanUsd": 0.001,
             "priceLowestUsd": 0.0005
           }
-        ]
+        ],
+        "since": "2026-12-06T15:21:55.912Z"
       },
       "input": [
         {
@@ -5793,7 +5810,8 @@
             "priceFreePlanUsd": 0.001,
             "priceLowestUsd": 0.0005
           }
-        ]
+        ],
+        "since": "2026-12-27T21:23:48.638Z"
       },
       "input": [
         {
@@ -6128,8 +6146,8 @@
       "slug": "etsy-product-reviews-scraper",
       "pageSlug": "etsy-product-reviews-scraper",
       "id": "0MxDII43AO9efVmmD",
-      "storeTitle": "Etsy Product & Reviews Scraper 🛍️ Variations, Shops & Ratings",
-      "storeDescription": "Scrape full Etsy product data from any listing URL: pricing, variations, shop, shipping, policies, ratings and media, plus optional buyer reviews with sub-ratings and seller responses. Filter reviews by sort, star rating and photos or videos. Public data, no login.",
+      "storeTitle": "Etsy Scraper 🛍️ Products, Shops, Reviews & Sales Data",
+      "storeDescription": "🛍️ Scrape Etsy by keyword, category, shop or product link: price, sale, tags, carts right now, last sale, favorites, ratings and reviews, plus the shop's sales and contact links. Filter by what sold in the last days. Public data, no login.",
       "storeUrl": "https://apify.com/dz_omar/etsy-product-reviews-scraper?fpr=smcx63",
       "icon": "/icons/etsy-product-reviews-scraper.webp",
       "apifyCategories": [
@@ -6144,58 +6162,80 @@
         "REVIEWS",
         "RUN"
       ],
-      "usersRank": 171,
+      "usersRank": 173,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "push-review",
-            "title": "Review Extracted",
-            "description": "Charged per Etsy review successfully extracted and saved to the dataset.",
+            "title": "Review, or product from the search list",
+            "description": "One review, or one product as the search or the shop's list shows it (price, sale, carts, last sale, shop, pictures) when 'Read each product's page' is off.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.0004
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           },
           {
             "id": "push-listing-details",
-            "title": "Listing Details Extracted",
-            "description": "Charged per Etsy listing/product details record successfully extracted and saved to the dataset.",
+            "title": "Product with its page, or shop",
+            "description": "One Etsy product with everything on its page (description, tags, favorites, reviews summary, options, shipping, shop), or one shop with its profile.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.005,
-            "priceLowestUsd": 0.003
+            "priceFreePlanUsd": 0.00025,
+            "priceLowestUsd": 0.0002
           }
-        ]
+        ],
+        "since": "2026-12-31T06:52:28.399Z"
       },
       "input": [
         {
-          "name": "startUrls",
-          "title": "🔗 Etsy listing URLs",
+          "name": "searchTerms",
+          "title": "🔎 What to search on Etsy",
           "type": "array",
-          "required": true,
-          "description": "One or more Etsy listing URLs to scrape reviews from."
+          "required": false,
+          "description": "Words as you would type them into Etsy's search bar, one search per line."
+        },
+        {
+          "name": "startUrls",
+          "title": "🔗 Etsy links (products, shops, searches, categories)",
+          "type": "array",
+          "required": false,
+          "description": "Any Etsy link, mixed as you like."
+        },
+        {
+          "name": "maxResults",
+          "title": "🔢 Max products per search or shop",
+          "type": "integer",
+          "required": false,
+          "description": "Counted for each search, category and shop separately."
+        },
+        {
+          "name": "includeDetails",
+          "title": "📄 Read each product's page",
+          "type": "boolean",
+          "required": false,
+          "description": "On: every row has everything, such as description, tags, favorites, reviews summary, variations, shipping, and the shop's profile."
         },
         {
           "name": "includeReviews",
-          "title": "💬 Include reviews",
+          "title": "⭐ Also get the reviews",
           "type": "boolean",
           "required": false,
-          "description": "Listing/product details are always fetched for each URL."
+          "description": "One row per review, for every product in the results."
         },
         {
           "name": "maxReviews",
-          "title": "🔢 Max reviews per listing",
+          "title": "🔢 Max reviews per product",
           "type": "integer",
           "required": false,
-          "description": "Maximum reviews to collect per listing (applies to each URL separately, not a global total)."
+          "description": "Counted for each product separately."
         },
         {
           "name": "sort",
-          "title": "↕️ Sort by",
+          "title": "↕️ Order of the reviews",
           "type": "string",
           "required": false,
-          "description": "Order reviews are returned in, matching the Etsy app.",
+          "description": "The same choices as in the Etsy app.",
           "options": [
             "Suggested",
             "Most recent",
@@ -6205,10 +6245,10 @@
         },
         {
           "name": "rating",
-          "title": "⭐ Filter by rating",
+          "title": "⭐ Only reviews with this rating",
           "type": "string",
           "required": false,
-          "description": "Return only reviews with this star rating.",
+          "description": "Leave empty for all ratings.",
           "options": [
             "5",
             "4",
@@ -6219,371 +6259,1399 @@
         },
         {
           "name": "reviewMedia",
-          "title": "📷 Media filter",
+          "title": "📷 Only reviews with photos or videos",
           "type": "string",
           "required": false,
-          "description": "Limit to reviews that include buyer photos or videos.",
+          "description": "One of the two can be chosen, as in the Etsy app.",
           "options": [
             "Any",
             "With photos",
             "With videos"
           ]
+        },
+        {
+          "name": "searchSort",
+          "title": "↕️ Order of the products",
+          "type": "string",
+          "required": false,
+          "description": "Also decides which products you get when you limit their number.",
+          "options": [
+            "Relevance",
+            "Most recent",
+            "Lowest price",
+            "Highest price"
+          ]
+        },
+        {
+          "name": "category",
+          "title": "🗂️ Category",
+          "type": "string",
+          "required": false,
+          "description": "Leave the search empty to read a whole category."
+        },
+        {
+          "name": "minPrice",
+          "title": "💲 Lowest price",
+          "type": "integer",
+          "required": false,
+          "description": "Whole numbers, in the currency of 'Ships to'."
+        },
+        {
+          "name": "maxPrice",
+          "title": "💲 Highest price",
+          "type": "integer",
+          "required": false,
+          "description": "Whole numbers, in the currency of 'Ships to'."
+        },
+        {
+          "name": "onSale",
+          "title": "🏷️ On sale",
+          "type": "boolean",
+          "required": false,
+          "description": "Only products with a running discount."
+        },
+        {
+          "name": "freeShipping",
+          "title": "🚚 Free shipping",
+          "type": "boolean",
+          "required": false,
+          "description": "Only products that ship without a shipping fee to the country in 'Ships to'."
+        },
+        {
+          "name": "starSeller",
+          "title": "🌟 Star Sellers",
+          "type": "boolean",
+          "required": false,
+          "description": "Only shops with Etsy's Star Seller badge."
+        },
+        {
+          "name": "etsysPicks",
+          "title": "🧡 Etsy's Picks",
+          "type": "boolean",
+          "required": false,
+          "description": "Only products Etsy's own editors chose."
+        },
+        {
+          "name": "personalizable",
+          "title": "✍️ Can be personalized",
+          "type": "boolean",
+          "required": false,
+          "description": "Only products the seller personalizes, for example with a name."
+        },
+        {
+          "name": "itemType",
+          "title": "🏺 Handmade or vintage",
+          "type": "string",
+          "required": false,
+          "description": "As in Etsy's filter 'Item type'.",
+          "options": [
+            "Any",
+            "Handmade",
+            "Vintage"
+          ]
+        },
+        {
+          "name": "itemFormat",
+          "title": "📦 Physical or digital",
+          "type": "string",
+          "required": false,
+          "description": "Digital = files to download.",
+          "options": [
+            "Any",
+            "Physical",
+            "Digital"
+          ]
+        },
+        {
+          "name": "readyToShip",
+          "title": "⏱️ Ready to ship within",
+          "type": "string",
+          "required": false,
+          "description": "How fast the seller sends the order.",
+          "options": [
+            "Any",
+            "1 business day",
+            "3 business days"
+          ]
+        },
+        {
+          "name": "shipTo",
+          "title": "🌍 Ships to",
+          "type": "string",
+          "required": false,
+          "description": "The buyer's country. It decides the currency of every price, the shipping cost, and which products Etsy shows.",
+          "options": [
+            "US",
+            "GB",
+            "CA",
+            "AU",
+            "DE",
+            "FR",
+            "NL",
+            "ES",
+            "IT"
+          ]
+        },
+        {
+          "name": "soldWithinDays",
+          "title": "🔥 Sold in the last … days",
+          "type": "integer",
+          "required": false,
+          "description": "Only products with a sale in this time."
+        },
+        {
+          "name": "minInCarts",
+          "title": "🛒 In at least … carts",
+          "type": "integer",
+          "required": false,
+          "description": "How many shoppers have the product in their cart right now."
+        },
+        {
+          "name": "listedWithinDays",
+          "title": "🆕 First listed in the last … days",
+          "type": "integer",
+          "required": false,
+          "description": "New products only. A renewed old product does not count as new."
+        },
+        {
+          "name": "bestsellersOnly",
+          "title": "🏆 Bestsellers",
+          "type": "boolean",
+          "required": false,
+          "description": "Only products with Etsy's Bestseller badge."
+        },
+        {
+          "name": "minShopSales",
+          "title": "🏪 Shop has at least … sales",
+          "type": "integer",
+          "required": false,
+          "description": "All sales since the shop opened."
+        },
+        {
+          "name": "minShopReviews",
+          "title": "🏪 Shop has at least … reviews",
+          "type": "integer",
+          "required": false,
+          "description": "All reviews of the shop."
+        },
+        {
+          "name": "minShopRating",
+          "title": "🏪 Shop rating at least",
+          "type": "string",
+          "required": false,
+          "description": "The shop's average rating.",
+          "options": [
+            "any",
+            "4",
+            "4.5",
+            "4.7",
+            "4.9"
+          ]
+        },
+        {
+          "name": "shipsFrom",
+          "title": "📍 Ships from",
+          "type": "array",
+          "required": false,
+          "description": "Only products sent from these countries."
+        },
+        {
+          "name": "outputFormat",
+          "title": "🧾 Columns",
+          "type": "string",
+          "required": false,
+          "description": "Clean: readable columns with clear names, the same in every row.",
+          "options": [
+            "clean",
+            "full"
+          ]
+        },
+        {
+          "name": "uniqueProducts",
+          "title": "♻️ Every product once",
+          "type": "boolean",
+          "required": false,
+          "description": "A product that several searches or shops bring is delivered once."
+        },
+        {
+          "name": "includeSponsored",
+          "title": "📣 Include adverts",
+          "type": "boolean",
+          "required": false,
+          "description": "Etsy mixes paid places into its results; such rows say isAd = true."
+        },
+        {
+          "name": "includeShopProducts",
+          "title": "🏪 Products of the shops",
+          "type": "boolean",
+          "required": false,
+          "description": "On: a shop link brings the shop's profile and its products."
         }
       ],
       "output": [
         {
+          "name": "type",
+          "label": "Type",
+          "type": "string",
+          "description": "What the row is: a product, a review, a shop, or a notice (why an input brought nothing; never charged)."
+        },
+        {
+          "name": "searchTerm",
+          "label": "Search",
+          "type": "string",
+          "description": "The words, category or shop this product was found with."
+        },
+        {
+          "name": "rank",
+          "label": "Rank",
+          "type": "integer",
+          "description": "Place among the search results, adverts not counted; empty past the place where Etsy itself ends a search."
+        },
+        {
+          "name": "page",
+          "label": "Page",
+          "type": "integer",
+          "description": "Result page the product stood on."
+        },
+        {
+          "name": "isAd",
+          "label": "Advert",
+          "type": "boolean",
+          "description": "True = the seller paid for this place."
+        },
+        {
+          "name": "adSlot",
+          "label": "Advert place",
+          "type": "integer",
+          "description": "Which advert place of the search it was."
+        },
+        {
+          "name": "searchTotal",
+          "label": "Results on Etsy",
+          "type": "integer",
+          "description": "How many products Etsy counts for this search or shop."
+        },
+        {
+          "name": "input",
+          "label": "Your input",
+          "type": "string",
+          "description": "The search words or the link this row belongs to."
+        },
+        {
+          "name": "scrapedAt",
+          "label": "Read at",
+          "type": "string",
+          "description": "When the row was read (UTC)."
+        },
+        {
+          "name": "hasDetails",
+          "label": "Page was read",
+          "type": "boolean",
+          "description": "True = the product's own page was read; False = only what the search or shop list shows."
+        },
+        {
+          "name": "listingId",
+          "label": "Product number",
+          "type": "integer",
+          "description": "Etsy's number of the product."
+        },
+        {
+          "name": "title",
+          "label": "Title",
+          "type": "string",
+          "description": "Product title."
+        },
+        {
+          "name": "url",
+          "label": "Link",
+          "type": "string",
+          "description": "Link to the product."
+        },
+        {
+          "name": "price",
+          "label": "Price",
+          "type": "number",
+          "description": "Price now, after a running sale, in currency."
+        },
+        {
+          "name": "originalPrice",
+          "label": "Before the sale",
+          "type": "number",
+          "description": "Empty when there is no sale."
+        },
+        {
+          "name": "currency",
+          "label": "Currency",
+          "type": "string",
+          "description": "Currency of every price in the row."
+        },
+        {
+          "name": "discountPercent",
+          "label": "Discount %",
+          "type": "number",
+          "description": "Discount of the running sale."
+        },
+        {
+          "name": "saleEndsAt",
+          "label": "Sale ends",
+          "type": "string",
+          "description": "When the running sale ends (UTC)."
+        },
+        {
+          "name": "priceMin",
+          "label": "Lowest option price",
+          "type": "number",
+          "description": "Price of the cheapest option."
+        },
+        {
+          "name": "priceMax",
+          "label": "Highest option price",
+          "type": "number",
+          "description": "Price of the most expensive option."
+        },
+        {
+          "name": "freeShipping",
+          "label": "Free shipping",
+          "type": "boolean",
+          "description": "Ships without a shipping fee to the chosen country."
+        },
+        {
+          "name": "inCartCount",
+          "label": "In carts now",
+          "type": "integer",
+          "description": "How many shoppers have it in their cart right now."
+        },
+        {
+          "name": "boughtLast24h",
+          "label": "Bought in 24 h",
+          "type": "integer",
+          "description": "Buyers in the last 24 hours, when Etsy shows it."
+        },
+        {
+          "name": "lastSaleAt",
+          "label": "Last sale",
+          "type": "string",
+          "description": "When it was last sold (UTC)."
+        },
+        {
+          "name": "favorites",
+          "label": "Favorites",
+          "type": "integer",
+          "description": "How many people saved it."
+        },
+        {
+          "name": "demandMessage",
+          "label": "Etsy's demand message",
+          "type": "string",
+          "description": "What Etsy tells shoppers about the demand."
+        },
+        {
+          "name": "quantity",
+          "label": "Quantity",
+          "type": "integer",
+          "description": "Pieces for sale."
+        },
+        {
+          "name": "isScarce",
+          "label": "Only few left",
+          "type": "boolean",
+          "description": "Etsy marks it as nearly sold out."
+        },
+        {
+          "name": "isSoldOut",
+          "label": "Sold out",
+          "type": "boolean",
+          "description": "True = cannot be bought now."
+        },
+        {
+          "name": "isBestseller",
+          "label": "Bestseller",
+          "type": "boolean",
+          "description": "Carries Etsy's Bestseller badge."
+        },
+        {
+          "name": "isTopRated",
+          "label": "Top rated",
+          "type": "boolean",
+          "description": "Etsy marks it as top rated."
+        },
+        {
+          "name": "isEtsysPick",
+          "label": "Etsy's Pick",
+          "type": "boolean",
+          "description": "Chosen by Etsy's own editors."
+        },
+        {
+          "name": "rating",
+          "label": "Rating",
+          "type": "number",
+          "description": "Average stars of the product; in a review row: the stars of this review."
+        },
+        {
+          "name": "reviewCount",
+          "label": "Reviews",
+          "type": "integer",
+          "description": "Reviews of this product."
+        },
+        {
+          "name": "ratingBreakdown",
+          "label": "Reviews per star",
+          "type": "object",
+          "description": "Number of reviews for 5, 4, 3, 2 and 1 stars."
+        },
+        {
+          "name": "reviewPhotoCount",
+          "label": "Photos in reviews",
+          "type": "integer",
+          "description": "Buyer photos of this product."
+        },
+        {
+          "name": "reviewVideoCount",
+          "label": "Videos in reviews",
+          "type": "integer",
+          "description": "Buyer videos of this product."
+        },
+        {
+          "name": "categoryId",
+          "label": "Category number",
+          "type": "integer",
+          "description": "Etsy's number of the category."
+        },
+        {
+          "name": "category",
+          "label": "Category",
+          "type": "string",
+          "description": "The smallest category it belongs to."
+        },
+        {
+          "name": "categoryPath",
+          "label": "Category path",
+          "type": "string",
+          "description": "From the main category to the smallest one."
+        },
+        {
+          "name": "description",
+          "label": "Description",
+          "type": "string",
+          "description": "Full text of the seller."
+        },
+        {
+          "name": "tags",
+          "label": "Tags",
+          "type": "array",
+          "description": "The search tags the seller chose."
+        },
+        {
+          "name": "materials",
+          "label": "Materials",
+          "type": "array",
+          "description": "Materials the seller named."
+        },
+        {
+          "name": "attributes",
+          "label": "Attributes",
+          "type": "array",
+          "description": "Other facts from the item details."
+        },
+        {
+          "name": "whenMade",
+          "label": "When made",
+          "type": "string",
+          "description": "Time the item was made."
+        },
+        {
+          "name": "howItsMade",
+          "label": "How it is made",
+          "type": "string",
+          "description": "Etsy's label for how the shop makes it."
+        },
+        {
+          "name": "isHandmade",
+          "label": "Handmade",
+          "type": "boolean",
+          "description": "Made by the seller."
+        },
+        {
+          "name": "isVintage",
+          "label": "Vintage",
+          "type": "boolean",
+          "description": "At least 20 years old."
+        },
+        {
+          "name": "isDigital",
+          "label": "Digital",
+          "type": "boolean",
+          "description": "A file to download."
+        },
+        {
+          "name": "isMadeToOrder",
+          "label": "Made to order",
+          "type": "boolean",
+          "description": "Made after the order."
+        },
+        {
+          "name": "isPersonalizable",
+          "label": "Can be personalized",
+          "type": "boolean",
+          "description": "The seller adds a name or text."
+        },
+        {
+          "name": "isCustomizable",
+          "label": "Can be customized",
+          "type": "boolean",
+          "description": "The seller takes special wishes."
+        },
+        {
+          "name": "personalizationInstructions",
+          "label": "Personalization text",
+          "type": "string",
+          "description": "What the seller asks the buyer for."
+        },
+        {
+          "name": "hasVariations",
+          "label": "Has options",
+          "type": "boolean",
+          "description": "There are sizes, colors or other options."
+        },
+        {
+          "name": "variations",
+          "label": "Options",
+          "type": "",
+          "description": "Every option group with its options: name, price, whether it can be bought, picture."
+        },
+        {
+          "name": "imageUrl",
+          "label": "Picture",
+          "type": "string",
+          "description": "Main picture."
+        },
+        {
+          "name": "images",
+          "label": "Pictures",
+          "type": "array",
+          "description": "All pictures."
+        },
+        {
+          "name": "imageCount",
+          "label": "Number of pictures",
+          "type": "integer",
+          "description": "How many pictures the product has."
+        },
+        {
+          "name": "videoUrl",
+          "label": "Video",
+          "type": "string",
+          "description": "The product's video."
+        },
+        {
+          "name": "createdAt",
+          "label": "First listed",
+          "type": "string",
+          "description": "When it was listed for the first time (UTC)."
+        },
+        {
+          "name": "renewedAt",
+          "label": "Last renewed",
+          "type": "string",
+          "description": "When the seller last renewed it (UTC)."
+        },
+        {
+          "name": "updatedAt",
+          "label": "Last changed",
+          "type": "string",
+          "description": "When it was last changed (UTC)."
+        },
+        {
+          "name": "shippingCost",
+          "label": "Shipping cost",
+          "type": "number",
+          "description": "To the chosen country."
+        },
+        {
+          "name": "processingDaysMin",
+          "label": "Sent after at least … days",
+          "type": "integer",
+          "description": "Working days until it is sent, at least."
+        },
+        {
+          "name": "processingDaysMax",
+          "label": "Sent after at most … days",
+          "type": "integer",
+          "description": "Working days until it is sent, at most."
+        },
+        {
+          "name": "deliveryEstimate",
+          "label": "Delivery",
+          "type": "string",
+          "description": "Etsy's estimated delivery."
+        },
+        {
+          "name": "shipsFromCountry",
+          "label": "Ships from",
+          "type": "string",
+          "description": "Country code."
+        },
+        {
+          "name": "shipsFromCity",
+          "label": "Ships from city",
+          "type": "string",
+          "description": "City the order is sent from."
+        },
+        {
+          "name": "shipsFromRegion",
+          "label": "Ships from region",
+          "type": "string",
+          "description": "State or region the order is sent from."
+        },
+        {
+          "name": "shipsWorldwide",
+          "label": "Ships worldwide",
+          "type": "boolean",
+          "description": "True = to every country."
+        },
+        {
+          "name": "shipsTo",
+          "label": "Ships to",
+          "type": "array",
+          "description": "Country codes, when the seller limits them."
+        },
+        {
+          "name": "returnsAccepted",
+          "label": "Returns",
+          "type": "boolean",
+          "description": "The seller takes returns."
+        },
+        {
+          "name": "exchangesAccepted",
+          "label": "Exchanges",
+          "type": "boolean",
+          "description": "The seller exchanges items."
+        },
+        {
+          "name": "returnDays",
+          "label": "Days to return",
+          "type": "integer",
+          "description": "Days a buyer has to send it back."
+        },
+        {
+          "name": "sampleReviews",
+          "label": "First reviews",
+          "type": "array",
+          "description": "The few reviews shown on the product's page: rating, text, date."
+        },
+        {
+          "name": "shopId",
+          "label": "Shop number",
+          "type": "integer",
+          "description": "Etsy's number of the shop."
+        },
+        {
+          "name": "shopName",
+          "label": "Shop",
+          "type": "string",
+          "description": "Name of the shop."
+        },
+        {
+          "name": "shopUrl",
+          "label": "Shop link",
+          "type": "string",
+          "description": "Link to the shop."
+        },
+        {
+          "name": "shopSales",
+          "label": "Shop sales",
+          "type": "integer",
+          "description": "All sales since the shop opened."
+        },
+        {
+          "name": "shopRating",
+          "label": "Rating",
+          "type": "number",
+          "description": "Average stars of the shop."
+        },
+        {
+          "name": "shopReviewCount",
+          "label": "Reviews",
+          "type": "integer",
+          "description": "All reviews of the shop."
+        },
+        {
+          "name": "shopItemQualityRating",
+          "label": "Shop rating: quality",
+          "type": "number",
+          "description": "Average stars for item quality (shop rows)."
+        },
+        {
+          "name": "shopShippingRating",
+          "label": "Shop rating: shipping",
+          "type": "number",
+          "description": "Average stars for shipping (shop rows)."
+        },
+        {
+          "name": "shopServiceRating",
+          "label": "Shop rating: service",
+          "type": "number",
+          "description": "Average stars for customer service (shop rows)."
+        },
+        {
+          "name": "isStarSeller",
+          "label": "Star Seller",
+          "type": "boolean",
+          "description": "The shop has Etsy's Star Seller badge."
+        },
+        {
+          "name": "shopOpenedAt",
+          "label": "Opened",
+          "type": "string",
+          "description": "When the shop opened (UTC)."
+        },
+        {
+          "name": "shopFavorites",
+          "label": "Fans",
+          "type": "integer",
+          "description": "How many people follow the shop."
+        },
+        {
+          "name": "shopActiveListings",
+          "label": "Products",
+          "type": "integer",
+          "description": "Products for sale right now."
+        },
+        {
+          "name": "shopDigitalListings",
+          "label": "Digital products in the shop",
+          "type": "integer",
+          "description": "Files for sale (shop rows)."
+        },
+        {
+          "name": "shopOwner",
+          "label": "Owner",
+          "type": "string",
+          "description": "The name the owner shows on Etsy."
+        },
+        {
+          "name": "shopCountry",
+          "label": "Country",
+          "type": "string",
+          "description": "Country code."
+        },
+        {
+          "name": "shopLocation",
+          "label": "Location",
+          "type": "string",
+          "description": "The place the shop shows."
+        },
+        {
+          "name": "shopLanguages",
+          "label": "Shop languages",
+          "type": "array",
+          "description": "Languages the shop offers."
+        },
+        {
+          "name": "shopHeadline",
+          "label": "Shop headline",
+          "type": "string",
+          "description": "The shop's one-line description."
+        },
+        {
+          "name": "shopStory",
+          "label": "Shop story",
+          "type": "string",
+          "description": "The shop's own text about itself."
+        },
+        {
+          "name": "shopAnnouncement",
+          "label": "Shop announcement",
+          "type": "string",
+          "description": "The message at the top of the shop (shop rows)."
+        },
+        {
+          "name": "shopSignals",
+          "label": "Shop strengths",
+          "type": "array",
+          "description": "What Etsy tells shoppers about the shop."
+        },
+        {
+          "name": "shopResponseTime",
+          "label": "Shop reply time",
+          "type": "string",
+          "description": "How fast the shop answers messages."
+        },
+        {
+          "name": "shopIsBusiness",
+          "label": "Shop is a business",
+          "type": "boolean",
+          "description": "The seller is registered as a business."
+        },
+        {
+          "name": "shopOnVacation",
+          "label": "Shop is on a break",
+          "type": "boolean",
+          "description": "True = nothing can be ordered now."
+        },
+        {
+          "name": "shopAcceptsCustomOrders",
+          "label": "Shop takes custom orders",
+          "type": "boolean",
+          "description": "Buyers can ask for something made for them."
+        },
+        {
+          "name": "shopEmail",
+          "label": "Email",
+          "type": "string",
+          "description": "An address the shop itself published for its customers."
+        },
+        {
+          "name": "shopWebsite",
+          "label": "Website",
+          "type": "string",
+          "description": "The shop's own website."
+        },
+        {
+          "name": "shopInstagram",
+          "label": "Instagram",
+          "type": "string",
+          "description": "Link to the shop's Instagram page."
+        },
+        {
+          "name": "shopFacebook",
+          "label": "Facebook",
+          "type": "string",
+          "description": "Link to the shop's Facebook page."
+        },
+        {
+          "name": "shopPinterest",
+          "label": "Pinterest",
+          "type": "string",
+          "description": "Link to the shop's Pinterest page."
+        },
+        {
+          "name": "shopOtherLinks",
+          "label": "Other shop links",
+          "type": "array",
+          "description": "Every other link the shop shows."
+        },
+        {
+          "name": "shopIconUrl",
+          "label": "Icon",
+          "type": "string",
+          "description": "The shop's picture."
+        },
+        {
+          "name": "shopBannerUrl",
+          "label": "Shop banner",
+          "type": "string",
+          "description": "The shop's wide picture (shop rows)."
+        },
+        {
+          "name": "shopCurrency",
+          "label": "Shop currency",
+          "type": "string",
+          "description": "The currency the shop sells in (shop rows)."
+        },
+        {
+          "name": "shopMembers",
+          "label": "Shop members",
+          "type": "array",
+          "description": "The people the shop introduces: name, role, text (shop rows)."
+        },
+        {
+          "name": "shopSections",
+          "label": "Shop sections",
+          "type": "array",
+          "description": "The shop's own groups and how many products each has (shop rows)."
+        },
+        {
+          "name": "shopBestSellers",
+          "label": "Shop bestsellers",
+          "type": "array",
+          "description": "The products the shop sells most: number, title, price, link (shop rows)."
+        },
+        {
+          "name": "shopReviewTopics",
+          "label": "Topics in the shop's reviews",
+          "type": "array",
+          "description": "What buyers write about and how often (shop rows)."
+        },
+        {
+          "name": "shopFaq",
+          "label": "Shop questions",
+          "type": "array",
+          "description": "The shop's questions and answers (shop rows)."
+        },
+        {
+          "name": "shopShippingPolicy",
+          "label": "Shop shipping terms",
+          "type": "string",
+          "description": "The shop's own text on shipping (shop rows)."
+        },
+        {
+          "name": "shopReturnPolicy",
+          "label": "Shop return terms",
+          "type": "string",
+          "description": "The shop's own text on returns (shop rows)."
+        },
+        {
+          "name": "reviewId",
+          "label": "Review number",
+          "type": "integer",
+          "description": "Etsy's number of the review."
+        },
+        {
+          "name": "text",
+          "label": "Review",
+          "type": "string",
+          "description": "What the buyer wrote."
+        },
+        {
+          "name": "translation",
+          "label": "In English",
+          "type": "string",
+          "description": "Etsy's translation, when it has one."
+        },
+        {
+          "name": "language",
+          "label": "Language",
+          "type": "string",
+          "description": "Language of the review."
+        },
+        {
+          "name": "reviewedAt",
+          "label": "Date",
+          "type": "string",
+          "description": "When the review was written (UTC)."
+        },
+        {
+          "name": "itemQualityRating",
+          "label": "Quality",
+          "type": "integer",
+          "description": "The buyer's stars for item quality."
+        },
+        {
+          "name": "shippingRating",
+          "label": "Shipping",
+          "type": "integer",
+          "description": "The buyer's stars for shipping."
+        },
+        {
+          "name": "serviceRating",
+          "label": "Service",
+          "type": "integer",
+          "description": "The buyer's stars for customer service."
+        },
+        {
+          "name": "isRecommended",
+          "label": "Recommended",
+          "type": "boolean",
+          "description": "True = the buyer recommends the item; False = the buyer did not say so."
+        },
+        {
+          "name": "helpfulCount",
+          "label": "Helpful",
+          "type": "integer",
+          "description": "How many shoppers found the review helpful."
+        },
+        {
+          "name": "photoUrl",
+          "label": "Photo",
+          "type": "string",
+          "description": "The buyer's photo."
+        },
+        {
+          "name": "sellerReply",
+          "label": "Seller's answer",
+          "type": "string",
+          "description": "What the seller answered."
+        },
+        {
+          "name": "sellerRepliedAt",
+          "label": "Date of the answer",
+          "type": "string",
+          "description": "When the seller answered (UTC)."
+        },
+        {
+          "name": "buyerName",
+          "label": "Buyer",
+          "type": "string",
+          "description": "The name Etsy shows with the review."
+        },
+        {
+          "name": "listingTitle",
+          "label": "Product",
+          "type": "string",
+          "description": "Title of the reviewed product."
+        },
+        {
+          "name": "listingUrl",
+          "label": "Product link",
+          "type": "string",
+          "description": "Link to the reviewed product."
+        },
+        {
+          "name": "status",
+          "label": "Notice",
+          "type": "string",
+          "description": "Why an input brought nothing: notfound, unavailable, noresults or invalidinput."
+        },
+        {
+          "name": "message",
+          "label": "Notice",
+          "type": "string",
+          "description": "The same in words."
+        },
+        {
           "name": "_type",
           "label": "Type",
           "type": "string",
-          "description": "Record shape."
+          "description": "Full format: which record of Etsy the row holds."
         },
         {
           "name": "_status",
           "label": "Status",
           "type": "string",
-          "description": "Present only on not-found records (notfound), listings that could not be retrieved in this run (unavailable, not charged) and runincomplete rows; absent on successful records."
+          "description": "Full format: only on products that do not exist (notfound) or could not be read (unavailable)."
         },
         {
           "name": "_source",
-          "label": "",
+          "label": "Source",
           "type": "string",
-          "description": "Source actor tag."
+          "description": "Full format: name of this tool."
+        },
+        {
+          "name": "_guidance",
+          "label": "What to change",
+          "type": "string",
+          "description": "Only when the input holds nothing to read: what is wrong with it."
+        },
+        {
+          "name": "hint",
+          "label": "Hint",
+          "type": "string",
+          "description": "Only when the input holds nothing to read: how to fix it."
         },
         {
           "name": "source_url",
           "label": "Listing URL",
           "type": "string",
-          "description": "Etsy listing URL the record came from."
+          "description": "Full format: the Etsy page the record belongs to."
         },
         {
           "name": "scraped_listing_id",
           "label": "Listing",
           "type": "integer",
-          "description": "Etsy listing id."
+          "description": "Full format: the same as listingId."
         },
         {
           "name": "includeReviews",
           "label": "Reviews requested",
           "type": "boolean",
-          "description": "On listingdetails records — whether reviews were requested for this run."
+          "description": "Full format: whether the run also reads this product's reviews."
         },
         {
           "name": "error",
           "label": "Error (not found)",
           "type": "string",
-          "description": "On notfound and unavailable records — human-readable reason."
+          "description": "Full format: why a product was not found or could not be read."
         },
         {
           "name": "etsy_error",
-          "label": "",
+          "label": "Etsy's answer",
           "type": "string",
-          "description": "On notfound records — Etsy's raw error response, preserved for debugging."
+          "description": "Full format: Etsy's own error text."
         },
         {
-          "name": "rating",
-          "label": "Rating",
-          "type": "integer",
-          "description": "Review star rating (1–5)."
+          "name": "searchCard",
+          "label": "Search result record",
+          "type": "",
+          "description": "Full format: everything the search or shop list sent for this product."
         },
         {
           "name": "review",
           "label": "Review",
-          "type": "string",
-          "description": "Review text."
+          "type": "",
+          "description": "Full format, Etsy's own field: review text."
         },
         {
           "name": "review_translated",
-          "label": "",
+          "label": "Review translated",
           "type": "",
-          "description": "Machine translation of the review, if any."
+          "description": "Full format, Etsy's own field: machine translation of the review, if any."
         },
         {
           "name": "date",
           "label": "Date",
-          "type": "integer",
-          "description": "Review date (Unix timestamp, seconds)."
+          "type": "",
+          "description": "Full format, Etsy's own field: review date (Unix timestamp, seconds)."
         },
         {
           "name": "update_date",
-          "label": "",
-          "type": "integer",
-          "description": ""
-        },
-        {
-          "name": "language",
-          "label": "Lang",
-          "type": "string",
-          "description": ""
+          "label": "Update date",
+          "type": "",
+          "description": "Full format, Etsy's own field: update date."
         },
         {
           "name": "is_recommended",
           "label": "Recommended",
-          "type": "boolean",
-          "description": ""
+          "type": "",
+          "description": "Full format, Etsy's own field: is recommended."
         },
         {
           "name": "upvotes_count",
           "label": "Upvotes",
-          "type": "integer",
-          "description": ""
+          "type": "",
+          "description": "Full format, Etsy's own field: upvotes count."
         },
         {
           "name": "response",
           "label": "Seller response",
           "type": "",
-          "description": "Seller's response to the review, if any — an object ({message, createdate, language, isdeleted}) when the seller replied, otherwise null."
+          "description": "Full format, Etsy's own field: seller's response to the review, if any — an object ({message, createdate, language, isdeleted}) when the seller replied, otherwise null."
         },
         {
           "name": "is_response_deleted",
-          "label": "",
-          "type": "boolean",
-          "description": ""
+          "label": "Is response deleted",
+          "type": "",
+          "description": "Full format, Etsy's own field: is response deleted."
         },
         {
           "name": "transaction_id",
           "label": "Transaction",
-          "type": "integer",
-          "description": ""
+          "type": "",
+          "description": "Full format, Etsy's own field: transaction id."
         },
         {
           "name": "receipt_id",
           "label": "Receipt",
-          "type": "integer",
-          "description": ""
+          "type": "",
+          "description": "Full format, Etsy's own field: receipt id."
         },
         {
           "name": "buyer_user_id",
-          "label": "",
-          "type": "integer",
-          "description": ""
+          "label": "Buyer user id",
+          "type": "",
+          "description": "Full format, Etsy's own field: buyer user id."
         },
         {
           "name": "buyer_real_name",
           "label": "Buyer",
-          "type": "string",
-          "description": ""
+          "type": "",
+          "description": "Full format, Etsy's own field: buyer real name."
         },
         {
           "name": "buyer_login_name",
           "label": "Login",
-          "type": "string",
-          "description": ""
+          "type": "",
+          "description": "Full format, Etsy's own field: buyer login name."
         },
         {
           "name": "buyer_avatar_url",
-          "label": "",
-          "type": "string",
-          "description": ""
+          "label": "Buyer avatar url",
+          "type": "",
+          "description": "Full format, Etsy's own field: buyer avatar url."
         },
         {
           "name": "buyer_is_anonymous",
-          "label": "",
-          "type": "boolean",
-          "description": ""
+          "label": "Buyer is anonymous",
+          "type": "",
+          "description": "Full format, Etsy's own field: buyer is anonymous."
         },
         {
           "name": "buyer_is_active",
-          "label": "",
-          "type": "boolean",
-          "description": ""
+          "label": "Buyer is active",
+          "type": "",
+          "description": "Full format, Etsy's own field: buyer is active."
         },
         {
           "name": "buyer_is_guest",
-          "label": "",
-          "type": "boolean",
-          "description": ""
+          "label": "Buyer is guest",
+          "type": "",
+          "description": "Full format, Etsy's own field: buyer is guest."
         },
         {
           "name": "buyer_is_name_withheld",
-          "label": "",
-          "type": "boolean",
-          "description": ""
+          "label": "Buyer is name withheld",
+          "type": "",
+          "description": "Full format, Etsy's own field: buyer is name withheld."
         },
         {
           "name": "listing_id",
-          "label": "",
-          "type": "integer",
-          "description": ""
+          "label": "Listing id",
+          "type": "",
+          "description": "Full format, Etsy's own field: listing id."
         },
         {
           "name": "listing_title",
-          "label": "",
-          "type": "string",
-          "description": ""
+          "label": "Listing title",
+          "type": "",
+          "description": "Full format, Etsy's own field: listing title."
         },
         {
           "name": "listing_image_url",
-          "label": "",
-          "type": "string",
-          "description": ""
+          "label": "Listing image url",
+          "type": "",
+          "description": "Full format, Etsy's own field: listing image url."
         },
         {
           "name": "subratings",
           "label": "Subratings",
           "type": "",
-          "description": "Review sub-ratings — item quality, shipping, customer service."
+          "description": "Full format, Etsy's own field: review sub-ratings — item quality, shipping, customer service."
         },
         {
           "name": "buyer_avatar_image_key",
-          "label": "",
+          "label": "Buyer avatar image key",
           "type": "",
-          "description": "Buyer avatar image reference."
+          "description": "Full format, Etsy's own field: buyer avatar image reference."
         },
         {
           "name": "listing",
-          "label": "",
+          "label": "Listing",
           "type": "",
-          "description": "Core product data — title, price, currency, quantity, description, when-made, url."
+          "description": "Full format, Etsy's own field: core product data — title, price, currency, quantity, description, when-made, url."
         },
         {
           "name": "listing_image",
-          "label": "",
+          "label": "Listing image",
           "type": "",
-          "description": "Listing image reference (on review records)."
+          "description": "Full format, Etsy's own field: listing image reference (on review records)."
         },
         {
           "name": "shop",
-          "label": "",
+          "label": "Shop",
           "type": "",
-          "description": "Shop info — name, ratings, policies."
+          "description": "Full format, Etsy's own field: shop info — name, ratings, policies."
         },
         {
           "name": "item_details",
-          "label": "",
+          "label": "Item details",
           "type": "",
-          "description": "Item detail badges/attributes."
+          "description": "Full format, Etsy's own field: item detail badges/attributes."
         },
         {
           "name": "item_details_v2",
-          "label": "",
+          "label": "Item details v2",
           "type": "",
-          "description": "Item details (v2)."
-        },
-        {
-          "name": "variations",
-          "label": "",
-          "type": "",
-          "description": "Variation options and per-variation pricing."
+          "description": "Full format, Etsy's own field: item details (v2)."
         },
         {
           "name": "offerings",
-          "label": "",
+          "label": "Offerings",
           "type": "",
-          "description": "Offerings / inventory / variation selects."
+          "description": "Full format, Etsy's own field: offerings / inventory / variation selects."
         },
         {
           "name": "shipping",
-          "label": "",
+          "label": "Shipping",
           "type": "",
-          "description": "Shipping options and costs."
+          "description": "Full format, Etsy's own field: shipping options and costs."
         },
         {
           "name": "structured_policies",
-          "label": "",
+          "label": "Structured policies",
           "type": "",
-          "description": "Structured shop/return policies."
+          "description": "Full format, Etsy's own field: structured shop/return policies."
         },
         {
           "name": "policies",
-          "label": "",
+          "label": "Policies",
           "type": "",
-          "description": "Shop policies."
+          "description": "Full format, Etsy's own field: shop policies."
         },
         {
           "name": "listing_rating",
-          "label": "",
+          "label": "Listing rating",
           "type": "",
-          "description": "Overall listing rating and star breakdown."
+          "description": "Full format, Etsy's own field: overall listing rating and star breakdown."
         },
         {
           "name": "shop_rating",
-          "label": "",
+          "label": "Shop rating",
           "type": "",
-          "description": "Shop-level rating."
+          "description": "Full format, Etsy's own field: shop-level rating."
         },
         {
           "name": "shop_reviews",
-          "label": "",
+          "label": "Shop reviews",
           "type": "",
-          "description": "Shop-level reviews summary."
+          "description": "Full format, Etsy's own field: shop-level reviews summary."
         },
         {
           "name": "seller",
-          "label": "",
+          "label": "Seller",
           "type": "",
-          "description": "Seller info."
+          "description": "Full format, Etsy's own field: seller info."
         },
         {
           "name": "seller_details",
-          "label": "",
+          "label": "Seller details",
           "type": "",
-          "description": "Seller details."
+          "description": "Full format, Etsy's own field: seller details."
         },
         {
           "name": "faqs",
-          "label": "",
+          "label": "Faqs",
           "type": "",
-          "description": "Listing/shop FAQs."
+          "description": "Full format, Etsy's own field: listing/shop FAQs."
         },
         {
           "name": "production_partners",
-          "label": "",
+          "label": "Production partners",
           "type": "",
-          "description": "Production partners."
+          "description": "Full format, Etsy's own field: production partners."
         },
         {
           "name": "manufacturers",
-          "label": "",
+          "label": "Manufacturers",
           "type": "",
-          "description": "Manufacturers."
+          "description": "Full format, Etsy's own field: manufacturers."
         },
         {
           "name": "sustainability",
-          "label": "",
+          "label": "Sustainability",
           "type": "",
-          "description": "Sustainability info."
+          "description": "Full format, Etsy's own field: sustainability info."
         },
         {
           "name": "personalization",
-          "label": "",
+          "label": "Personalization",
           "type": "",
-          "description": "Personalization options."
+          "description": "Full format, Etsy's own field: personalization options."
         },
         {
           "name": "listing_images",
-          "label": "",
+          "label": "Listing images",
           "type": "",
-          "description": "Listing image gallery."
+          "description": "Full format, Etsy's own field: listing image gallery."
         },
         {
           "name": "listing_video",
-          "label": "",
+          "label": "Listing video",
           "type": "",
-          "description": "Listing video."
+          "description": "Full format, Etsy's own field: listing video."
         },
         {
           "name": "review_images",
-          "label": "",
+          "label": "Review images",
           "type": "",
-          "description": "Review image references."
+          "description": "Full format, Etsy's own field: review image references."
         },
         {
           "name": "review_videos",
-          "label": "",
+          "label": "Review videos",
           "type": "",
-          "description": "Review video references."
+          "description": "Full format, Etsy's own field: review video references."
         },
         {
           "name": "reviews",
-          "label": "",
+          "label": "Reviews",
           "type": "",
-          "description": "Featured/inline reviews carried in the listing payload."
+          "description": "Full format, Etsy's own field: featured/inline reviews carried in the listing payload."
         },
         {
           "name": "headline_price",
-          "label": "",
+          "label": "Headline price",
           "type": "",
-          "description": "Headline price info."
+          "description": "Full format, Etsy's own field: headline price info."
         }
       ]
     },
@@ -6626,7 +7694,8 @@
             "priceFreePlanUsd": 0.005,
             "priceLowestUsd": 0.003
           }
-        ]
+        ],
+        "since": "2026-10-30T10:32:11.111Z"
       },
       "input": [
         {
@@ -7607,7 +8676,8 @@
             "priceFreePlanUsd": 0.003,
             "priceLowestUsd": 0.0016
           }
-        ]
+        ],
+        "since": "2026-10-30T11:15:43.257Z"
       },
       "input": [
         {
@@ -8094,12 +9164,12 @@
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.0015
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "expired-listing",
@@ -8107,10 +9177,11 @@
             "description": "One property whose listing expired, was withdrawn or cancelled, delivered with its full record: listing history, last agent, list prices and dates, owner and mailing address, equity, mortgages and…",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.0012,
-            "priceLowestUsd": 0.00088
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           }
-        ]
+        ],
+        "since": "2026-12-31T08:20:35.552Z"
       },
       "input": [
         {
@@ -8298,7 +9369,7 @@
         "SERVER_ACTOR",
         "SINGLE_TENANT_SERVER"
       ],
-      "usersRank": 1650,
+      "usersRank": 1651,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -8320,7 +9391,8 @@
             "priceFreePlanUsd": 0.0025,
             "priceLowestUsd": 0.0006
           }
-        ]
+        ],
+        "since": "2026-07-15T23:08:19.378Z"
       },
       "input": [
         {
@@ -8620,18 +9692,18 @@
         "PROFILES",
         "RUN"
       ],
-      "usersRank": 23,
+      "usersRank": 24,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.001,
-            "priceLowestUsd": 0.001
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "push-success-result",
@@ -8639,10 +9711,11 @@
             "description": "Charged for each Facebook ad delivered to your dataset by this Actor.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.0003,
-            "priceLowestUsd": 0.0002
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00004
           }
-        ]
+        ],
+        "since": "2026-12-31T08:31:13.755Z"
       },
       "input": [
         {
@@ -8916,7 +9989,8 @@
             "priceFreePlanUsd": 0.02,
             "priceLowestUsd": 0.005
           }
-        ]
+        ],
+        "since": "2026-09-21T15:17:56.615Z"
       },
       "input": [
         {
@@ -9013,7 +10087,7 @@
         "PROFILES",
         "RUN"
       ],
-      "usersRank": 1,
+      "usersRank": 2,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -9023,19 +10097,20 @@
             "description": "Each Facebook event delivered to the dataset, with its details, from a search, a city, a page, a group or an event link.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.0025,
-            "priceLowestUsd": 0.0015
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           },
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.002
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           }
-        ]
+        ],
+        "since": "2026-12-31T07:57:35.807Z"
       },
       "input": [
         {
@@ -9407,7 +10482,7 @@
         "SEARCH_RESULTS",
         "RUN"
       ],
-      "usersRank": 14,
+      "usersRank": 17,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -9417,8 +10492,8 @@
             "description": "Once per keyword search, category or Marketplace link that returned at least one listing.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.001,
-            "priceLowestUsd": 0.001
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           },
           {
             "id": "listing",
@@ -9426,8 +10501,8 @@
             "description": "One Marketplace listing saved to the dataset: title, price, seller, city, photo and link.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.0008,
-            "priceLowestUsd": 0.0005
+            "priceFreePlanUsd": 0.00025,
+            "priceLowestUsd": 0.0002
           },
           {
             "id": "listing-details",
@@ -9435,10 +10510,11 @@
             "description": "Add-on per listing when full details are on: description, condition, all photos, exact location, listing date and seller profile.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.001,
-            "priceLowestUsd": 0.0007
+            "priceFreePlanUsd": 0.00025,
+            "priceLowestUsd": 0.0002
           }
-        ]
+        ],
+        "since": "2026-12-31T08:45:43.715Z"
       },
       "input": [
         {
@@ -10117,7 +11193,8 @@
             "priceFreePlanUsd": 0.002,
             "priceLowestUsd": 0.002
           }
-        ]
+        ],
+        "since": "2026-10-02T13:15:48.438Z"
       },
       "input": [
         {
@@ -10333,7 +11410,7 @@
         "REVIEWS",
         "RUN"
       ],
-      "usersRank": 2,
+      "usersRank": 3,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -10343,8 +11420,8 @@
             "description": "Each Facebook review delivered to the dataset.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.0011
+            "priceFreePlanUsd": 0.00045,
+            "priceLowestUsd": 0.00036
           },
           {
             "id": "page-scraped",
@@ -10352,19 +11429,20 @@
             "description": "Once per Facebook page that returns at least one review in the run.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.002
+            "priceFreePlanUsd": 0.00045,
+            "priceLowestUsd": 0.00036
           },
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.002
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           }
-        ]
+        ],
+        "since": "2026-12-31T08:58:13.330Z"
       },
       "input": [
         {
@@ -10606,7 +11684,8 @@
             "priceFreePlanUsd": 0.0035,
             "priceLowestUsd": 0.002
           }
-        ]
+        ],
+        "since": "2026-12-14T23:11:31.734Z"
       },
       "input": [
         {
@@ -10961,18 +12040,18 @@
         "CONTACT_DETAILS",
         "RUN"
       ],
-      "usersRank": 2,
+      "usersRank": 3,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.005,
-            "priceLowestUsd": 0.003
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "record-scraped",
@@ -10980,8 +12059,8 @@
             "description": "One Florida business entity (Sunbiz) or one UCC lien filing (Florida Secured Transaction Registry) delivered to your dataset.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.003,
-            "priceLowestUsd": 0.002
+            "priceFreePlanUsd": 0.00025,
+            "priceLowestUsd": 0.0002
           },
           {
             "id": "record-enriched",
@@ -10989,10 +12068,11 @@
             "description": "Add-on per record whose detail pages were read: for an entity its addresses, registered agent, officers, annual reports and filed documents; for a UCC filing its debtors, secured parties, filing…",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.004,
-            "priceLowestUsd": 0.0025
+            "priceFreePlanUsd": 0.00025,
+            "priceLowestUsd": 0.0002
           }
-        ]
+        ],
+        "since": "2026-12-31T08:17:01.841Z"
       },
       "input": [
         {
@@ -11477,7 +12557,8 @@
             "priceFreePlanUsd": 0.004,
             "priceLowestUsd": 0.0028
           }
-        ]
+        ],
+        "since": "2026-12-10T20:34:43.984Z"
       },
       "input": [
         {
@@ -11843,18 +12924,18 @@
         "PROFILES",
         "RUN"
       ],
-      "usersRank": 2,
+      "usersRank": 3,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.005,
-            "priceLowestUsd": 0.005
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "book",
@@ -11862,8 +12943,8 @@
             "description": "One Goodreads book delivered to your dataset: title, authors, average rating, ratings count and cover and, with Full book details on (the default), the reviews count, star distribution, genres,…",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.0015
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           },
           {
             "id": "author",
@@ -11871,10 +12952,11 @@
             "description": "One author profile delivered to your dataset (author links only): name, photo, bio, followers, works count, average rating, ratings, reviews and shelved counts.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.002
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           }
-        ]
+        ],
+        "since": "2026-12-31T08:02:41.027Z"
       },
       "input": [
         {
@@ -12252,7 +13334,7 @@
         "SEO_ANALYTICS",
         "RUN"
       ],
-      "usersRank": 842,
+      "usersRank": 843,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -12265,7 +13347,8 @@
             "priceFreePlanUsd": 0.0018,
             "priceLowestUsd": 0.0007
           }
-        ]
+        ],
+        "since": "2026-09-08T14:11:57.464Z"
       },
       "input": [
         {
@@ -12469,7 +13552,7 @@
         "SEARCH_RESULTS",
         "RUN"
       ],
-      "usersRank": 99,
+      "usersRank": 100,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -12545,7 +13628,8 @@
             "priceFreePlanUsd": 0.001,
             "priceLowestUsd": 0.001
           }
-        ]
+        ],
+        "since": "2026-10-02T17:47:54.722Z"
       },
       "input": [
         {
@@ -13233,7 +14317,7 @@
         "PRODUCTS",
         "RUN"
       ],
-      "usersRank": 3,
+      "usersRank": 4,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -13243,8 +14327,8 @@
             "description": "Each hotel delivered to the dataset (name, lowest price, stay total, rating, reviews, class, amenities, coordinates, photos).",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.0006,
-            "priceLowestUsd": 0.0003
+            "priceFreePlanUsd": 0.00035,
+            "priceLowestUsd": 0.00028
           },
           {
             "id": "booking-options",
@@ -13252,8 +14336,8 @@
             "description": "Each hotel delivered with its hotel-page details: every booking site's nightly and total price with rooms, address, phone, full amenities, reviews by source and nearby places.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.0012
+            "priceFreePlanUsd": 0.001,
+            "priceLowestUsd": 0.0008
           },
           {
             "id": "search",
@@ -13261,19 +14345,20 @@
             "description": "Once per search (a location or a pasted search link) that returns at least one hotel.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.003,
-            "priceLowestUsd": 0.003
+            "priceFreePlanUsd": 0.001,
+            "priceLowestUsd": 0.0008
           },
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.001,
-            "priceLowestUsd": 0.001
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           }
-        ]
+        ],
+        "since": "2026-12-31T08:29:54.385Z"
       },
       "input": [
         {
@@ -13730,8 +14815,8 @@
             "description": "Charged once per Explore search delivered: one line of up to 5 compared terms (or one pasted Explore URL) with every chart you selected — interest over time, interest by region, related queries,…",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.005,
-            "priceLowestUsd": 0.0026
+            "priceFreePlanUsd": 0.0005,
+            "priceLowestUsd": 0.0004
           },
           {
             "id": "trending-search-result",
@@ -13739,10 +14824,11 @@
             "description": "Charged per Trending now search delivered, with its volume, growth, timing, categories, breakdown and any news articles.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.0006,
-            "priceLowestUsd": 0.00024
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           }
-        ]
+        ],
+        "since": "2026-12-31T08:48:49.042Z"
       },
       "input": [
         {
@@ -14368,7 +15454,8 @@
             "priceFreePlanUsd": 0.01,
             "priceLowestUsd": 0.0015
           }
-        ]
+        ],
+        "since": "2026-12-01T20:00:00.000Z"
       },
       "input": [
         {
@@ -15285,7 +16372,8 @@
             "priceFreePlanUsd": 0.01,
             "priceLowestUsd": 0.001
           }
-        ]
+        ],
+        "since": "2026-10-21T10:11:22.161Z"
       },
       "input": [
         {
@@ -15875,12 +16963,12 @@
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.005,
-            "priceLowestUsd": 0.003
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "listing-scraped",
@@ -15888,8 +16976,8 @@
             "description": "One property or new-build project saved to the dataset: price, price per m², living space, rooms, address, coordinates, energy class, agency and photos.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.001,
-            "priceLowestUsd": 0.0007
+            "priceFreePlanUsd": 0.0003,
+            "priceLowestUsd": 0.00024
           },
           {
             "id": "details-added",
@@ -15897,8 +16985,8 @@
             "description": "Added to a listing when its full detail page is included: description, all features, costs and purchase fees, energy certificate, documents, decoded street address, agent and phone.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.0008,
-            "priceLowestUsd": 0.0005
+            "priceFreePlanUsd": 0.0003,
+            "priceLowestUsd": 0.00024
           },
           {
             "id": "change-detected",
@@ -15906,10 +16994,11 @@
             "description": "Monitoring mode only: one price change or one removed (sold / delisted) listing reported since your previous run.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.0005,
-            "priceLowestUsd": 0.00035
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           }
-        ]
+        ],
+        "since": "2026-12-31T08:45:36.208Z"
       },
       "input": [
         {
@@ -16295,7 +17384,7 @@
         "PROFILES",
         "RUN"
       ],
-      "usersRank": 710,
+      "usersRank": 711,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -16308,7 +17397,8 @@
             "priceFreePlanUsd": 0.00025,
             "priceLowestUsd": 0.00018
           }
-        ]
+        ],
+        "since": "2026-12-28T18:41:51.383Z"
       },
       "input": [
         {
@@ -16435,7 +17525,8 @@
             "priceFreePlanUsd": 0.0018,
             "priceLowestUsd": 0.0011
           }
-        ]
+        ],
+        "since": "2026-10-10T10:02:23.223Z"
       },
       "input": [
         {
@@ -16722,18 +17813,18 @@
         "COMPANY_DATA",
         "RUN"
       ],
-      "usersRank": 1,
+      "usersRank": 2,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.003,
-            "priceLowestUsd": 0.002
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "entity-found",
@@ -16741,8 +17832,8 @@
             "description": "One Kentucky business entity delivered to your dataset with its organization number, name, status and company type.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.001,
-            "priceLowestUsd": 0.0007
+            "priceFreePlanUsd": 0.00025,
+            "priceLowestUsd": 0.0002
           },
           {
             "id": "entity-details",
@@ -16750,8 +17841,8 @@
             "description": "Add-on per entity whose full record was read: standing, file dates, registered agent, principal office, current and founding officers, assumed and former names, filing history and filed documents.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.0014
+            "priceFreePlanUsd": 0.00025,
+            "priceLowestUsd": 0.0002
           },
           {
             "id": "ucc-filing",
@@ -16759,10 +17850,11 @@
             "description": "One Kentucky UCC lien filing delivered with its record: file number, filing and lapse dates, status, debtors, secured parties, collateral, actions and document links (as its own row or inside an…",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.0014
+            "priceFreePlanUsd": 0.00025,
+            "priceLowestUsd": 0.0002
           }
-        ]
+        ],
+        "since": "2026-12-31T08:08:44.107Z"
       },
       "input": [
         {
@@ -17201,7 +18293,7 @@
         "SEARCH_RESULTS",
         "RUN"
       ],
-      "usersRank": 6,
+      "usersRank": 7,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -17211,8 +18303,8 @@
             "description": "Charged per listing added to your dataset: title, price, location, photos and category details.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.001,
-            "priceLowestUsd": 0.001
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           },
           {
             "id": "listing-details",
@@ -17220,10 +18312,11 @@
             "description": "Added per listing only when 'Include full details' is on and the details were retrieved: full description, seller name, rating, badges, active listings, view count, and phone/imprint for businesses.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.001,
-            "priceLowestUsd": 0.001
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           }
-        ]
+        ],
+        "since": "2026-12-31T07:55:09.494Z"
       },
       "input": [
         {
@@ -17658,18 +18751,18 @@
         "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 4,
+      "usersRank": 5,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.003,
-            "priceLowestUsd": 0.003
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "listing",
@@ -17677,8 +18770,8 @@
             "description": "One listing delivered with its full record: price and price history, photos, features, HOA, schools, agent and brokerage contacts, open houses, neighborhood statistics.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.0015,
-            "priceLowestUsd": 0.0009
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           },
           {
             "id": "listing-summary",
@@ -17686,10 +18779,11 @@
             "description": "One listing delivered with the search-result record only (address, price, status, size, photos, agent firm): the fast, small option.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.0006,
-            "priceLowestUsd": 0.0004
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00004
           }
-        ]
+        ],
+        "since": "2026-12-31T08:28:24.366Z"
       },
       "input": [
         {
@@ -18291,7 +19385,8 @@
             "priceFreePlanUsd": 0.003,
             "priceLowestUsd": 0.0009
           }
-        ]
+        ],
+        "since": "2026-08-10T20:53:14.923Z"
       },
       "input": [
         {
@@ -18540,7 +19635,8 @@
             "priceFreePlanUsd": 0.01,
             "priceLowestUsd": 0.01
           }
-        ]
+        ],
+        "since": "2026-10-16T19:38:34.779Z"
       },
       "input": [
         {
@@ -18675,18 +19771,18 @@
         "SOCIAL_POSTS",
         "RUN"
       ],
-      "usersRank": 11,
+      "usersRank": 12,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.003,
-            "priceLowestUsd": 0.0015
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "company-scraped",
@@ -18694,10 +19790,11 @@
             "description": "Charged once per company delivered to your dataset — the public company profile with description, website, industry, company type, founding year, specialties, employee count, followers, headquarters…",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.0015,
-            "priceLowestUsd": 0.001
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           }
-        ]
+        ],
+        "since": "2026-12-31T08:21:05.232Z"
       },
       "input": [
         {
@@ -18943,7 +20040,8 @@
             "priceFreePlanUsd": 0.0002,
             "priceLowestUsd": 0.00014
           }
-        ]
+        ],
+        "since": "2026-12-28T22:50:11.924Z"
       },
       "input": [
         {
@@ -19454,12 +20552,12 @@
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.005,
-            "priceLowestUsd": 0.002
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "video-scraped",
@@ -19467,8 +20565,8 @@
             "description": "Charged once per Loom video successfully scraped: title, description, duration, views, reactions, owner, thumbnails and all comments with replies.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.004,
-            "priceLowestUsd": 0.002
+            "priceFreePlanUsd": 0.0003,
+            "priceLowestUsd": 0.00024
           },
           {
             "id": "transcript-extracted",
@@ -19476,8 +20574,8 @@
             "description": "Charged only when a transcript is actually returned, as clean text plus an optional SRT, VTT, TXT or XML file.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.001
+            "priceFreePlanUsd": 0.00015,
+            "priceLowestUsd": 0.00012
           },
           {
             "id": "video-downloaded",
@@ -19485,10 +20583,11 @@
             "description": "Charged only when the video file (MP4, or WEBM for some 2019-2020 recordings) is stored with a download link.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.005,
-            "priceLowestUsd": 0.003
+            "priceFreePlanUsd": 0.0005,
+            "priceLowestUsd": 0.0004
           }
-        ]
+        ],
+        "since": "2026-12-31T08:05:50.146Z"
       },
       "input": [
         {
@@ -19630,12 +20729,12 @@
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.003,
-            "priceLowestUsd": 0.002
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "entity-found",
@@ -19643,8 +20742,8 @@
             "description": "One Minnesota business delivered to your dataset with its name, status, business type, name type, the names that matched and its record link.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.001,
-            "priceLowestUsd": 0.0007
+            "priceFreePlanUsd": 0.00025,
+            "priceLowestUsd": 0.0002
           },
           {
             "id": "entity-details",
@@ -19652,10 +20751,11 @@
             "description": "Add-on per business whose full record was read: file number, MN statute, filing and renewal dates, registered office and agent, chief executive officer or manager, principal office, plus the full…",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.0014
+            "priceFreePlanUsd": 0.00025,
+            "priceLowestUsd": 0.0002
           }
-        ]
+        ],
+        "since": "2026-12-31T08:07:19.772Z"
       },
       "input": [
         {
@@ -20041,7 +21141,8 @@
             "priceFreePlanUsd": 0.0002,
             "priceLowestUsd": 0.0001
           }
-        ]
+        ],
+        "since": "2025-12-19T11:44:40.113Z"
       },
       "input": [
         {
@@ -20109,12 +21210,12 @@
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.003,
-            "priceLowestUsd": 0.002
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "entity-found",
@@ -20122,8 +21223,8 @@
             "description": "One New Jersey business entity delivered to your dataset with its entity ID, name, city, entity type and incorporation date.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.001,
-            "priceLowestUsd": 0.0007
+            "priceFreePlanUsd": 0.00025,
+            "priceLowestUsd": 0.0002
           },
           {
             "id": "ucc-filing",
@@ -20131,10 +21232,11 @@
             "description": "One New Jersey UCC lien filing delivered with its filing number, status, filing date, page count and debtor: a row of the UCC lien search, or a filing added to an entity.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.0014
+            "priceFreePlanUsd": 0.00025,
+            "priceLowestUsd": 0.0002
           }
-        ]
+        ],
+        "since": "2026-12-31T08:10:04.337Z"
       },
       "input": [
         {
@@ -20362,18 +21464,18 @@
         "COMPANY_DATA",
         "RUN"
       ],
-      "usersRank": 2,
+      "usersRank": 3,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.003,
-            "priceLowestUsd": 0.002
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "entity-found",
@@ -20381,8 +21483,8 @@
             "description": "One New York business entity delivered to your dataset with its DOS ID, name, status, entity type, county, jurisdiction and initial filing date.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.001,
-            "priceLowestUsd": 0.0007
+            "priceFreePlanUsd": 0.00025,
+            "priceLowestUsd": 0.0002
           },
           {
             "id": "entity-details",
@@ -20390,10 +21492,11 @@
             "description": "Add-on per entity whose full record was read: service of process address, registered agent, CEO, principal executive office, stock, plus name, filing, merger and assumed name history.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.0014
+            "priceFreePlanUsd": 0.00025,
+            "priceLowestUsd": 0.0002
           }
-        ]
+        ],
+        "since": "2026-12-31T08:18:17.414Z"
       },
       "input": [
         {
@@ -20717,18 +21820,18 @@
         "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 1,
+      "usersRank": 2,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.0015
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "foreclosure-lead",
@@ -20736,10 +21839,11 @@
             "description": "One foreclosure lead delivered to your dataset with its full record: filing type and date, lender, borrower, trustee, case number, loan and bid amounts, auction details and status, owner and mailing…",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.003,
-            "priceLowestUsd": 0.002
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           }
-        ]
+        ],
+        "since": "2026-12-31T08:32:59.235Z"
       },
       "input": [
         {
@@ -20981,7 +22085,8 @@
             "priceFreePlanUsd": 0.003,
             "priceLowestUsd": 0.002
           }
-        ]
+        ],
+        "since": "2026-12-21T22:14:39.000Z"
       },
       "input": [
         {
@@ -21548,18 +22653,18 @@
         "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 2,
+      "usersRank": 3,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.0015
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "owner-record",
@@ -21567,10 +22672,11 @@
             "description": "One property looked up and delivered with its full record: owner names and type, mailing address, years owned, owner portfolio, mortgages, last sale, tax and parcel details.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.0018,
-            "priceLowestUsd": 0.0012
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           }
-        ]
+        ],
+        "since": "2026-12-31T08:29:16.553Z"
       },
       "input": [
         {
@@ -21646,7 +22752,7 @@
         "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 53,
+      "usersRank": 54,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -21659,7 +22765,8 @@
             "priceFreePlanUsd": 0.006,
             "priceLowestUsd": 0.002
           }
-        ]
+        ],
+        "since": "2026-04-04T20:47:34.232Z"
       },
       "input": [
         {
@@ -21972,18 +23079,18 @@
         "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 1,
+      "usersRank": 2,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.0015
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "property",
@@ -21991,8 +23098,8 @@
             "description": "One property delivered to your dataset: address, type, size, estimated value and equity, lead types, ownership kind and last sale.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.0006,
-            "priceLowestUsd": 0.00042
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           },
           {
             "id": "property-details",
@@ -22000,10 +23107,11 @@
             "description": "Add-on per property whose full record is included: owner names and mailing address, owner portfolio, mortgages, transfers, foreclosure filing, tax, parcel and building details, MLS history and…",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.0004,
-            "priceLowestUsd": 0.00028
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           }
-        ]
+        ],
+        "since": "2026-12-31T08:36:11.896Z"
       },
       "input": [
         {
@@ -22339,7 +23447,8 @@
             "priceFreePlanUsd": 0.0005,
             "priceLowestUsd": 0.0005
           }
-        ]
+        ],
+        "since": "2026-11-17T21:17:17.288Z"
       },
       "input": [
         {
@@ -22537,7 +23646,7 @@
         "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 12,
+      "usersRank": 15,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -22559,7 +23668,8 @@
             "priceFreePlanUsd": 0.0012,
             "priceLowestUsd": 0.0008
           }
-        ]
+        ],
+        "since": "2026-11-16T14:32:17.000Z"
       },
       "input": [
         {
@@ -22970,7 +24080,7 @@
         "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 36,
+      "usersRank": 38,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -22992,7 +24102,8 @@
             "priceFreePlanUsd": 0.0018,
             "priceLowestUsd": 0.0011
           }
-        ]
+        ],
+        "since": "2026-10-02T12:51:23.005Z"
       },
       "input": [
         {
@@ -23261,7 +24372,8 @@
             "priceFreePlanUsd": 0.0025,
             "priceLowestUsd": 0.0008
           }
-        ]
+        ],
+        "since": "2026-07-10T12:00:00.286Z"
       },
       "input": [
         {
@@ -23524,7 +24636,7 @@
         "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 68,
+      "usersRank": 69,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -23555,7 +24667,8 @@
             "priceFreePlanUsd": 0.0006,
             "priceLowestUsd": 0.0004
           }
-        ]
+        ],
+        "since": "2026-11-17T13:49:00.000Z"
       },
       "input": [
         {
@@ -24338,18 +25451,18 @@
         "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 2,
+      "usersRank": 3,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.002
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "listing",
@@ -24357,8 +25470,8 @@
             "description": "One Rent.com listing delivered to your dataset: name, address and coordinates, rent, bedrooms, bathrooms, size, availability, deals, leasing phone and de-duplicated photo links.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.0005,
-            "priceLowestUsd": 0.0005
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           },
           {
             "id": "listing-details",
@@ -24366,8 +25479,8 @@
             "description": "Add-on per listing when details are included: every floor plan with unit rents and availability dates, all amenities, fees and deposits, pet and parking policy, utilities, office hours, walk scores,…",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.0004,
-            "priceLowestUsd": 0.0004
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           },
           {
             "id": "contact-email",
@@ -24375,10 +25488,11 @@
             "description": "Add-on for each distinct business email found on a management company's own website, charged once per address per run.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.01,
-            "priceLowestUsd": 0.01
+            "priceFreePlanUsd": 0.005,
+            "priceLowestUsd": 0.004
           }
-        ]
+        ],
+        "since": "2026-12-31T08:32:05.804Z"
       },
       "input": [
         {
@@ -24806,7 +25920,7 @@
         "PRODUCTS",
         "RUN"
       ],
-      "usersRank": 6,
+      "usersRank": 7,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -24816,10 +25930,11 @@
             "description": "Charge per vehicle successfully extracted and saved to the dataset.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.005,
-            "priceLowestUsd": 0.0015
+            "priceFreePlanUsd": 0.00015,
+            "priceLowestUsd": 0.00012
           }
-        ]
+        ],
+        "since": "2026-12-31T08:18:49.921Z"
       },
       "input": [
         {
@@ -25422,7 +26537,8 @@
             "priceFreePlanUsd": 0.05,
             "priceLowestUsd": 0.01
           }
-        ]
+        ],
+        "since": "2026-09-10T22:46:59.078Z"
       },
       "input": [
         {
@@ -25517,7 +26633,7 @@
         "REVIEWS",
         "RUN"
       ],
-      "usersRank": 164,
+      "usersRank": 171,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -25539,7 +26655,8 @@
             "priceFreePlanUsd": 0.0014,
             "priceLowestUsd": 0.00095
           }
-        ]
+        ],
+        "since": "2026-12-28T18:50:55.487Z"
       },
       "input": [
         {
@@ -25865,18 +26982,18 @@
         "REVIEWS",
         "RUN"
       ],
-      "usersRank": 2,
+      "usersRank": 4,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.005,
-            "priceLowestUsd": 0.005
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "app",
@@ -25884,8 +27001,8 @@
             "description": "One Shopify App Store app delivered to your dataset: name, rating, reviews count, pricing summary, Built for Shopify badge and, with Full app details on (the default), the developer (name, link,…",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.002
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           },
           {
             "id": "review",
@@ -25893,10 +27010,11 @@
             "description": "One merchant review delivered to your dataset (only when Merchant reviews is on): rating, text, date, store name, country, time using the app and the developer's reply.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.0004,
-            "priceLowestUsd": 0.00025
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           }
-        ]
+        ],
+        "since": "2026-12-31T08:00:32.016Z"
       },
       "input": [
         {
@@ -26315,7 +27433,7 @@
         "PROFILES",
         "RUN"
       ],
-      "usersRank": 37,
+      "usersRank": 39,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -26325,10 +27443,11 @@
             "description": "Charged each time a community member's location and profile data is extracted and delivered (to dataset in normal mode, or streamed in standby mode).",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.005,
-            "priceLowestUsd": 0.0015
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           }
-        ]
+        ],
+        "since": "2026-12-31T07:51:36.991Z"
       },
       "input": [
         {
@@ -26617,7 +27736,7 @@
         "VIDEOS",
         "RUN"
       ],
-      "usersRank": 728,
+      "usersRank": 731,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -26684,7 +27803,8 @@
             "priceFreePlanUsd": 0.008,
             "priceLowestUsd": 0.0022
           }
-        ]
+        ],
+        "since": "2026-09-09T21:26:23.985Z"
       },
       "input": [
         {
@@ -27158,7 +28278,8 @@
             "priceFreePlanUsd": 0.002,
             "priceLowestUsd": 0.0014
           }
-        ]
+        ],
+        "since": "2026-12-10T20:35:46.549Z"
       },
       "input": [
         {
@@ -27556,18 +28677,18 @@
         "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 1,
+      "usersRank": 2,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.0015
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "tax-delinquent-lead",
@@ -27575,10 +28696,11 @@
             "description": "One property with unpaid property taxes delivered with its full record: the year taxes went unpaid, amount billed, assessed and market values, owner and mailing address, equity, mortgages and last…",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.0013,
-            "priceLowestUsd": 0.00095
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           }
-        ]
+        ],
+        "since": "2026-12-31T08:24:07.255Z"
       },
       "input": [
         {
@@ -27789,18 +28911,18 @@
         "OTHER",
         "RUN"
       ],
-      "usersRank": 2,
+      "usersRank": 3,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.003,
-            "priceLowestUsd": 0.002
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "match",
@@ -27808,8 +28930,8 @@
             "description": "One match of a player delivered to your dataset: date, tournament, surface, level, round, result, score, ranks at the time, opponent details and the match statistics the site lists.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.0014
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           },
           {
             "id": "player-profile",
@@ -27817,8 +28939,8 @@
             "description": "One player profile delivered to your dataset: country, birth date, height, plays, current and peak rank, and the Elo block (overall, hard, clay, grass and peak Elo with ranks).",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.0014
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           },
           {
             "id": "ranking-row",
@@ -27826,10 +28948,11 @@
             "description": "One player row of an Elo, season yElo or official ranking table delivered to your dataset.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.0014
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           }
-        ]
+        ],
+        "since": "2026-12-31T08:04:15.100Z"
       },
       "input": [
         {
@@ -28470,18 +29593,18 @@
         "SERVER_ACTOR",
         "SINGLE_TENANT_SERVER"
       ],
-      "usersRank": 5,
+      "usersRank": 6,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.003,
-            "priceLowestUsd": 0.002
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "entity-found",
@@ -28489,8 +29612,8 @@
             "description": "One Texas business delivered to your results with its name, taxpayer number, status and address.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.001,
-            "priceLowestUsd": 0.0007
+            "priceFreePlanUsd": 0.00025,
+            "priceLowestUsd": 0.0002
           },
           {
             "id": "entity-details",
@@ -28498,8 +29621,8 @@
             "description": "Add-on per business whose record was read: registered agent, registered office, officers and directors.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.0014
+            "priceFreePlanUsd": 0.00025,
+            "priceLowestUsd": 0.0002
           },
           {
             "id": "entity-locations",
@@ -28507,10 +29630,11 @@
             "description": "Add-on per business with at least one business location found (name, address, industry code, first-sales date).",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.001,
-            "priceLowestUsd": 0.0007
+            "priceFreePlanUsd": 0.00025,
+            "priceLowestUsd": 0.0002
           }
-        ]
+        ],
+        "since": "2026-12-31T08:37:15.129Z"
       },
       "input": [
         {
@@ -28939,7 +30063,8 @@
             "priceFreePlanUsd": 0.005,
             "priceLowestUsd": 0.003
           }
-        ]
+        ],
+        "since": "2026-09-04T17:38:14.075Z"
       },
       "input": [
         {
@@ -29295,7 +30420,8 @@
             "priceFreePlanUsd": 0.0025,
             "priceLowestUsd": 0.0016
           }
-        ]
+        ],
+        "since": "2026-10-15T21:35:03.042Z"
       },
       "input": [
         {
@@ -29531,7 +30657,7 @@
         "VIDEOS",
         "RUN"
       ],
-      "usersRank": 255,
+      "usersRank": 260,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -29541,8 +30667,8 @@
             "description": "Charged once per TikTok video successfully scraped, for the full 58-field record: video metadata, engagement stats, hashtags, music and creator profile data.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.001,
-            "priceLowestUsd": 0.0003
+            "priceFreePlanUsd": 0.00035,
+            "priceLowestUsd": 0.00028
           },
           {
             "id": "transcript-extracted",
@@ -29550,8 +30676,8 @@
             "description": "Charged only when a transcript is actually returned, as plain text plus timestamped segments and optional SRT or WebVTT.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.0012,
-            "priceLowestUsd": 0.0007
+            "priceFreePlanUsd": 0.00015,
+            "priceLowestUsd": 0.00012
           },
           {
             "id": "video-downloaded",
@@ -29559,19 +30685,20 @@
             "description": "Charged only when a watermark-free MP4 is downloaded and stored with a permanent link.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.0014
+            "priceFreePlanUsd": 0.0005,
+            "priceLowestUsd": 0.0004
           },
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.005,
-            "priceLowestUsd": 0.002
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           }
-        ]
+        ],
+        "since": "2026-12-31T08:24:02.264Z"
       },
       "input": [
         {
@@ -30010,18 +31137,18 @@
         "REVIEWS",
         "RUN"
       ],
-      "usersRank": 2,
+      "usersRank": 3,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.005,
-            "priceLowestUsd": 0.005
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "review",
@@ -30029,8 +31156,8 @@
             "description": "One Trustpilot review delivered to your dataset: stars, title, full text, dates, language, company reply, reviewer name, country and review count, verification and source labels, and useful votes.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.0004,
-            "priceLowestUsd": 0.00025
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           },
           {
             "id": "company-profile",
@@ -30038,10 +31165,11 @@
             "description": "One company row per company (when the company row is on): profile, TrustScore, categories, reply behaviour, published contact details, Trustpilot's AI summary and topic summaries, similar companies,…",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.002
+            "priceFreePlanUsd": 0.00025,
+            "priceLowestUsd": 0.0002
           }
-        ]
+        ],
+        "since": "2026-12-31T08:40:43.396Z"
       },
       "input": [
         {
@@ -30319,12 +31447,12 @@
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.003,
-            "priceLowestUsd": 0.002
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "entity-found",
@@ -30332,8 +31460,8 @@
             "description": "One UK company delivered to your dataset with its company number, name, status, type, incorporation and dissolution dates, SIC codes and registered office address, as Companies House's advanced…",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.001,
-            "priceLowestUsd": 0.0007
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           },
           {
             "id": "entity-details",
@@ -30341,10 +31469,11 @@
             "description": "Add-on per company whose pages were read: full registered office, accounts and confirmation statement dates, SIC descriptions, previous names, officers, persons with significant control and recent…",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.0014
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           }
-        ]
+        ],
+        "since": "2026-12-31T08:13:52.587Z"
       },
       "input": [
         {
@@ -30565,18 +31694,18 @@
         "COMPANY_DATA",
         "RUN"
       ],
-      "usersRank": 2,
+      "usersRank": 3,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.003,
-            "priceLowestUsd": 0.002
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "entity-found",
@@ -30584,10 +31713,11 @@
             "description": "One UK public-sector notice (tender, contract notice or award) delivered to your dataset from Find a Tender or Contracts Finder, with its buyer and contact, title, description, values, deadlines,…",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.0014
+            "priceFreePlanUsd": 0.0001,
+            "priceLowestUsd": 0.00008
           }
-        ]
+        ],
+        "since": "2026-12-31T08:15:16.408Z"
       },
       "input": [
         {
@@ -31005,7 +32135,8 @@
             "priceFreePlanUsd": 0.00035,
             "priceLowestUsd": 0.00025
           }
-        ]
+        ],
+        "since": "2026-10-16T16:18:49.032Z"
       },
       "input": [
         {
@@ -31438,7 +32569,7 @@
         "SERVER_ACTOR",
         "SINGLE_TENANT_SERVER"
       ],
-      "usersRank": 1134,
+      "usersRank": 1139,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -31451,7 +32582,8 @@
             "priceFreePlanUsd": 0.009,
             "priceLowestUsd": 0.004
           }
-        ]
+        ],
+        "since": "2026-03-24T07:30:52.869Z"
       },
       "input": [
         {
@@ -31633,18 +32765,18 @@
         "COMPANY_DATA",
         "RUN"
       ],
-      "usersRank": 1,
+      "usersRank": 2,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.003,
-            "priceLowestUsd": 0.002
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "ucc-filing-found",
@@ -31652,8 +32784,8 @@
             "description": "One Wisconsin UCC lien (financing statement or federal tax lien) delivered to your dataset with its IFS number, type, status, filing and lapse dates, debtor names and location, and secured party.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.001,
-            "priceLowestUsd": 0.0007
+            "priceFreePlanUsd": 0.00025,
+            "priceLowestUsd": 0.0002
           },
           {
             "id": "ucc-filing-details",
@@ -31661,10 +32793,11 @@
             "description": "Add-on per lien whose page was read: debtor address, lien type, purge and termination dates, and the full filing history (initial statement, continuations, amendments, assignments, terminations).",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.0014
+            "priceFreePlanUsd": 0.00025,
+            "priceLowestUsd": 0.0002
           }
-        ]
+        ],
+        "since": "2026-12-31T08:12:45.461Z"
       },
       "input": [
         {
@@ -31915,7 +33048,7 @@
         "SEARCH_RESULTS",
         "RUN"
       ],
-      "usersRank": 65,
+      "usersRank": 66,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -31928,7 +33061,8 @@
             "priceFreePlanUsd": 0.0019,
             "priceLowestUsd": 0.0013
           }
-        ]
+        ],
+        "since": "2026-12-28T18:15:58.916Z"
       },
       "input": [
         {
@@ -32254,7 +33388,7 @@
         "MULTI_TENANT_SERVER",
         "SERVER_ACTOR"
       ],
-      "usersRank": 109,
+      "usersRank": 110,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -32285,7 +33419,8 @@
             "priceFreePlanUsd": 0.0005,
             "priceLowestUsd": 0.0005
           }
-        ]
+        ],
+        "since": "2026-12-28T21:49:13.917Z"
       },
       "input": [
         {
@@ -32521,18 +33656,18 @@
         "SERVER_ACTOR",
         "SINGLE_TENANT_SERVER"
       ],
-      "usersRank": 6,
+      "usersRank": 7,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.003,
-            "priceLowestUsd": 0.001
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "video-result",
@@ -32540,10 +33675,11 @@
             "description": "Charged once per video/short successfully extracted with metadata and saved to the dataset.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.0025,
-            "priceLowestUsd": 0.0013
+            "priceFreePlanUsd": 0.0003,
+            "priceLowestUsd": 0.00024
           }
-        ]
+        ],
+        "since": "2026-12-31T08:22:45.249Z"
       },
       "input": [
         {
@@ -32725,7 +33861,8 @@
             "priceFreePlanUsd": 0.005,
             "priceLowestUsd": 0.001
           }
-        ]
+        ],
+        "since": "2026-09-08T08:34:12.952Z"
       },
       "input": [
         {
@@ -32882,7 +34019,7 @@
         "AI_TOOLS",
         "RUN"
       ],
-      "usersRank": 172,
+      "usersRank": 173,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -32904,7 +34041,8 @@
             "priceFreePlanUsd": 0.0035,
             "priceLowestUsd": 0.0015
           }
-        ]
+        ],
+        "since": "2026-09-20T01:00:41.075Z"
       },
       "input": [
         {
@@ -33225,12 +34363,12 @@
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.005,
-            "priceLowestUsd": 0.001
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "short-result",
@@ -33238,10 +34376,11 @@
             "description": "Charged once per YouTube Short saved to the dataset, with its exact view, like and comment counts, publish date, views per day, viral score and engagement rate.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.004,
-            "priceLowestUsd": 0.002
+            "priceFreePlanUsd": 0.0006,
+            "priceLowestUsd": 0.00048
           }
-        ]
+        ],
+        "since": "2026-12-31T08:25:23.030Z"
       },
       "input": [
         {
@@ -33504,7 +34643,8 @@
             "priceFreePlanUsd": 0.00001,
             "priceLowestUsd": 0.00001
           }
-        ]
+        ],
+        "since": "2026-12-28T04:12:35.705Z"
       },
       "input": [
         {
@@ -33653,7 +34793,8 @@
             "priceFreePlanUsd": 0.009,
             "priceLowestUsd": 0.0005
           }
-        ]
+        ],
+        "since": "2026-12-27T21:24:40.071Z"
       },
       "input": [
         {
@@ -33941,7 +35082,8 @@
             "priceFreePlanUsd": 0.005,
             "priceLowestUsd": 0.005
           }
-        ]
+        ],
+        "since": "2026-09-02T21:24:50.710Z"
       },
       "input": [
         {
@@ -34664,7 +35806,8 @@
             "priceFreePlanUsd": 0.008,
             "priceLowestUsd": 0.003
           }
-        ]
+        ],
+        "since": "2026-04-14T00:41:16.533Z"
       },
       "input": [
         {
@@ -34865,18 +36008,18 @@
         "VIDEOS",
         "RUN"
       ],
-      "usersRank": 348,
+      "usersRank": 349,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.008,
-            "priceLowestUsd": 0.008
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           },
           {
             "id": "apify-default-dataset-item",
@@ -34884,10 +36027,11 @@
             "description": "Single result in the default dataset.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.003,
-            "priceLowestUsd": 0.003
+            "priceFreePlanUsd": 0.00095,
+            "priceLowestUsd": 0.00076
           }
-        ]
+        ],
+        "since": "2026-12-31T08:54:12.685Z"
       },
       "input": [
         {

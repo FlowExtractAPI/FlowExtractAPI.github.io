@@ -57,7 +57,7 @@ const money = (n) => {
   if (n == null) return '';
   if (n >= 1) return '$' + n.toFixed(2);
   if (n >= 0.01) return '$' + n.toFixed(2);
-  return '$' + n.toFixed(4).replace(/0+$/, '');
+  return '$' + n.toFixed(n < 0.001 ? 6 : 4).replace(/0+$/, ''); // a start fee can be $0.00005
 };
 export function priceRows(a) {
   const p = a.facts.pricing;
