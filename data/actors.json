@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T22:19:10.508Z",
+  "fetchedAt": "2027-01-01T11:36:11.025Z",
   "owner": "dz_omar",
   "actors": [
     {
@@ -980,7 +980,7 @@
         "AI_TOOLS",
         "RUN"
       ],
-      "usersRank": 193,
+      "usersRank": 194,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -990,8 +990,8 @@
             "description": "Charged per page when extraction runs without AI (regex contact extraction only).",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.03,
-            "priceLowestUsd": 0.008
+            "priceFreePlanUsd": 0.0015,
+            "priceLowestUsd": 0.0012
           },
           {
             "id": "ai-extraction-result",
@@ -999,20 +999,20 @@
             "description": "Charged per page when AI extraction is enabled.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.045,
-            "priceLowestUsd": 0.012
+            "priceFreePlanUsd": 0.0025,
+            "priceLowestUsd": 0.002
           },
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.005,
-            "priceLowestUsd": 0.005
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           }
         ],
-        "since": "2026-07-20T21:21:45.525Z"
+        "since": "2027-01-01T11:23:50.249Z"
       },
       "input": [
         {
@@ -1740,21 +1740,21 @@
         "SEO_ANALYTICS",
         "RUN"
       ],
-      "usersRank": 8,
+      "usersRank": 9,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
           {
             "id": "push-ai-answer",
             "title": "AI Answer Returned",
-            "description": "Charged per Bing AI Mode answer successfully extracted and saved to the dataset.",
+            "description": "Charged per Bing AI Mode answer extracted and saved to the dataset.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.006,
-            "priceLowestUsd": 0.0045
+            "priceFreePlanUsd": 0.0012,
+            "priceLowestUsd": 0.00096
           }
         ],
-        "since": "2026-11-12T14:12:28.000Z"
+        "since": "2027-01-01T11:29:36.480Z"
       },
       "input": [
         {
@@ -1890,8 +1890,8 @@
             "description": "Charged once per search Bing returns rows for: one route and date in one market, one Explore origin, or one price-calendar route.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.005,
-            "priceLowestUsd": 0.0025
+            "priceFreePlanUsd": 0.001,
+            "priceLowestUsd": 0.0008
           },
           {
             "id": "result-returned",
@@ -1899,11 +1899,11 @@
             "description": "Charged per row delivered: one flight itinerary, one Explore destination or one calendar day.",
             "oneTime": false,
             "primary": false,
-            "priceFreePlanUsd": 0.002,
-            "priceLowestUsd": 0.001
+            "priceFreePlanUsd": 0.00025,
+            "priceLowestUsd": 0.0002
           }
         ],
-        "since": "2026-11-11T11:07:45.000Z"
+        "since": "2027-01-01T11:30:48.828Z"
       },
       "input": [
         {
@@ -5286,7 +5286,7 @@
         "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 108,
+      "usersRank": 109,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -5788,7 +5788,7 @@
         "REVIEWS",
         "RUN"
       ],
-      "usersRank": 163,
+      "usersRank": 164,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -9369,7 +9369,7 @@
         "SERVER_ACTOR",
         "SINGLE_TENANT_SERVER"
       ],
-      "usersRank": 1651,
+      "usersRank": 1653,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -16957,7 +16957,7 @@
         "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 11,
+      "usersRank": 12,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -17384,7 +17384,7 @@
         "PROFILES",
         "RUN"
       ],
-      "usersRank": 711,
+      "usersRank": 712,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -22054,7 +22054,7 @@
         "SOCIAL_POSTS",
         "RUN"
       ],
-      "usersRank": 18,
+      "usersRank": 19,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -23435,20 +23435,20 @@
             "description": "Each Quora question delivered to the dataset, with its counts, topics, top answers and related questions.",
             "oneTime": false,
             "primary": true,
-            "priceFreePlanUsd": 0.005,
-            "priceLowestUsd": 0.0035
+            "priceFreePlanUsd": 0.0026,
+            "priceLowestUsd": 0.00208
           },
           {
             "id": "apify-actor-start",
-            "title": "Actor Start",
+            "title": "Actor start",
             "description": "Charged when the Actor starts running.",
             "oneTime": true,
             "primary": false,
-            "priceFreePlanUsd": 0.0005,
-            "priceLowestUsd": 0.0005
+            "priceFreePlanUsd": 0.00005,
+            "priceLowestUsd": 0.00005
           }
         ],
-        "since": "2026-11-17T21:17:17.288Z"
+        "since": "2027-01-01T11:32:54.945Z"
       },
       "input": [
         {
@@ -24636,7 +24636,7 @@
         "REAL_ESTATE_LISTINGS",
         "RUN"
       ],
-      "usersRank": 69,
+      "usersRank": 71,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -26633,7 +26633,7 @@
         "REVIEWS",
         "RUN"
       ],
-      "usersRank": 171,
+      "usersRank": 184,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -27736,7 +27736,7 @@
         "VIDEOS",
         "RUN"
       ],
-      "usersRank": 731,
+      "usersRank": 733,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -30657,7 +30657,7 @@
         "VIDEOS",
         "RUN"
       ],
-      "usersRank": 260,
+      "usersRank": 269,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -31694,7 +31694,7 @@
         "COMPANY_DATA",
         "RUN"
       ],
-      "usersRank": 3,
+      "usersRank": 4,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -32569,7 +32569,7 @@
         "SERVER_ACTOR",
         "SINGLE_TENANT_SERVER"
       ],
-      "usersRank": 1139,
+      "usersRank": 1141,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -33839,7 +33839,7 @@
         "VIDEOS",
         "RUN"
       ],
-      "usersRank": 613,
+      "usersRank": 614,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
@@ -36008,7 +36008,7 @@
         "VIDEOS",
         "RUN"
       ],
-      "usersRank": 349,
+      "usersRank": 351,
       "pricing": {
         "model": "PAY_PER_EVENT",
         "events": [
